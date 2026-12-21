@@ -19,7 +19,7 @@ permissions:
 jobs:
   regenerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
 
     steps:
       - name: Checkout do repositorio
