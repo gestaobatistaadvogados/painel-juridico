@@ -968,7 +968,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 08:24</div>
+            <div class="data">21/12/2026 12:16</div>
             <div><span class="ativos">0</span> processos ativos</div>
         </div>
     </div>
@@ -1058,7 +1058,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
                 <h3>Criminal</h3>
                 <div class="area-contador">
-                    1 processo
+                    2 processos
                 </div>
                 <div class="area-tags">
                     
@@ -1069,31 +1069,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 </div>
                 <div class="area-resumo">
                     0 ativos
-                    e 1 arquivado.
-                </div>
-                <div class="area-explorar">explorar painel →</div>
-            </article>
-            
-            <article class="card-area"
-                     data-area-id="publico"
-                     role="button" tabindex="0"
-                     onclick="entrarArea('publico')"
-                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('publico');}">
-                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-                <h3>Público</h3>
-                <div class="area-contador">
-                    1 processo
-                </div>
-                <div class="area-tags">
-                    
-                    
-                    
-                    <span class="area-tag ok">✓ sem pendências</span>
-                    
-                </div>
-                <div class="area-resumo">
-                    0 ativos
-                    e 1 arquivado.
+                    e 2 arquivados.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
@@ -1110,10 +1086,10 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <div>
                 <h2>Criminal</h2>
                 <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
+                    Total da área: <strong>2</strong>
+                    processos
                     · 0 ativos
-                    · 1 arquivado
+                    · 2 arquivados
                 </div>
             </div>
             <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
@@ -1124,7 +1100,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-kpis">
             <div class="card-kpi">
                 <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">processos cadastrados</div>
             </div>
             <div class="card-kpi ativos">
@@ -1139,7 +1115,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi favoravel">
                 <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">com encerramento registrado</div>
             </div>
             <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
@@ -1178,13 +1154,18 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟢</span>
                     <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
+                    <span class="contador">2</span>
                 </div>
                 
                 
                 <div class="card-alerta" onclick="abrirModalProcesso('13414508')">
                     <div class="card-alerta-numero">5567318-96.2025.8.09.0051</div>
                     <div class="card-alerta-descricao">Analisado E Não Distribuído</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13414509')">
+                    <div class="card-alerta-numero">5607424-03.2025.8.09.0051</div>
+                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
                 </div>
                 
                 
@@ -1225,209 +1206,6 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="card-grafico-canvas-container">
                     
                     <canvas id="grafico-status-criminal"></canvas>
-                    
-                </div>
-            </div>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
-        <div class="timeline-wrap">
-            
-            <div class="timeline-vazia">Sem andamentos cadastrados nesta área.</div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
-        <div class="tabela-container">
-            <div class="tabela-controles">
-                <input type="search" class="pesquisa-input"
-                       placeholder="Buscar por número, parte ou ação"
-                       data-area="criminal"
-                       oninput="aplicarFiltros('criminal')">
-                <div class="filtros" data-area="criminal">
-                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('criminal', '', this)">Todos</button>
-                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('criminal', 'conhecimento', this)">Conhecimento</button>
-                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('criminal', 'execucao', this)">Execução</button>
-                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('criminal', 'recursal', this)">Recursal</button>
-                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('criminal', 'arquivados', this)">Arquivados</button>
-                </div>
-            </div>
-            <div class="tabela-wrap">
-                <table class="tabela-relacao" data-area="criminal">
-                    <thead>
-                        <tr>
-                            <th onclick="ordenarTabela('criminal', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('criminal', 'partes')">Partes <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('criminal', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('criminal', 'acao')">Ação <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('criminal', 'fase')">Fase <span class="seta">⇅</span></th>
-                            <th>Último Andamento</th>
-                        </tr>
-                    </thead>
-                    <tbody id="tbody-criminal">
-                        
-                        
-                        
-                        <tr data-id="13414508"
-                            data-fase-grupo="conhecimento"
-                            data-busca="5567318-96.2025.8.09.0051 medidas protetivas de urgência rafael de almeida silva parte sob sigilo legal"
-                            onclick="abrirModalProcesso('13414508')">
-                            <td class="cnj-cell">5567318-96.2025.8.09.0051</td>
-                            <td class="partes-cell">
-                                <span class="cliente-side">RAFAEL DE ALMEIDA SILVA</span>
-                                
-                                <span class="vs">vs.</span>
-                                <span class="adv-side">
-                                    
-                                    
-                                    Parte sob sigilo legal
-                                    
-                                </span>
-                                
-                            </td>
-                            <td class="tribunal-cell">TJGO</td>
-                            <td class="acao-cell">Medidas Protetivas De Urgência</td>
-                            <td><span class="badge badge-fase-conhecimento">Analisado E Não Distribuído</span></td>
-                            <td class="ultimo-cell">
-                                
-                                <span class="vazio">Sem andamento recente</span>
-                                
-                            </td>
-                        </tr>
-                        
-                    </tbody>
-                </table>
-            </div>
-            <div class="relacao-rodape">
-                <span id="rodape-criminal">Mostrando 1 de 1 processos da área</span>
-            </div>
-        </div>
-    </section>
-    
-    <section class="area-detalhe" id="area-publico" data-area="publico">
-
-        <div class="area-cabecalho">
-            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-            <div>
-                <h2>Público</h2>
-                <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
-                    · 0 ativos
-                    · 1 arquivado
-                </div>
-            </div>
-            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Indicadores</h3></div>
-        <div class="grade-kpis">
-            <div class="card-kpi">
-                <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
-                <div class="card-kpi-detalhe">processos cadastrados</div>
-            </div>
-            <div class="card-kpi ativos">
-                <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">em andamento</div>
-            </div>
-            <div class="card-kpi urgente">
-                <div class="card-kpi-rotulo">Ação Urgente</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">processos sinalizados</div>
-            </div>
-            <div class="card-kpi favoravel">
-                <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">1</div>
-                <div class="card-kpi-detalhe">com encerramento registrado</div>
-            </div>
-            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
-        <div class="alertas-grid">
-            
-            
-            <div class="coluna-alerta urgente">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🔴</span>
-                    <h4>Ação Urgente</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta atencao">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟡</span>
-                    <h4>Atenção</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta favoravel">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟢</span>
-                    <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
-                </div>
-                
-                
-                <div class="card-alerta" onclick="abrirModalProcesso('13414509')">
-                    <div class="card-alerta-numero">5607424-03.2025.8.09.0051</div>
-                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
-                </div>
-                
-                
-                
-            </div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Distribuição</h3></div>
-        <div class="grade-graficos">
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Fase Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-fase-publico"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tribunal</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tribunal-publico"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tipo de Ação</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tipo-publico"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Status Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-status-publico"></canvas>
                     
                 </div>
             </div>
@@ -1479,7 +1257,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Juntada de Documento -
+                        Juntada de Documento
                     </div>
                 </div>
                 
@@ -1490,7 +1268,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Juntada de Documento
+                        Juntada de Documento -
                     </div>
                 </div>
                 
@@ -1559,37 +1337,37 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <div class="tabela-controles">
                 <input type="search" class="pesquisa-input"
                        placeholder="Buscar por número, parte ou ação"
-                       data-area="publico"
-                       oninput="aplicarFiltros('publico')">
-                <div class="filtros" data-area="publico">
-                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('publico', '', this)">Todos</button>
-                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('publico', 'conhecimento', this)">Conhecimento</button>
-                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('publico', 'execucao', this)">Execução</button>
-                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('publico', 'recursal', this)">Recursal</button>
-                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('publico', 'arquivados', this)">Arquivados</button>
+                       data-area="criminal"
+                       oninput="aplicarFiltros('criminal')">
+                <div class="filtros" data-area="criminal">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('criminal', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('criminal', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('criminal', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('criminal', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('criminal', 'arquivados', this)">Arquivados</button>
                 </div>
             </div>
             <div class="tabela-wrap">
-                <table class="tabela-relacao" data-area="publico">
+                <table class="tabela-relacao" data-area="criminal">
                     <thead>
                         <tr>
-                            <th onclick="ordenarTabela('publico', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'partes')">Partes <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'acao')">Ação <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('criminal', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('criminal', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('criminal', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('criminal', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('criminal', 'fase')">Fase <span class="seta">⇅</span></th>
                             <th>Último Andamento</th>
                         </tr>
                     </thead>
-                    <tbody id="tbody-publico">
+                    <tbody id="tbody-criminal">
                         
                         
                         
-                        <tr data-id="13414509"
+                        <tr data-id="13414508"
                             data-fase-grupo="conhecimento"
-                            data-busca="5607424-03.2025.8.09.0051 termo circunstanciado rafael de almeida silva parte sob sigilo legal"
-                            onclick="abrirModalProcesso('13414509')">
-                            <td class="cnj-cell">5607424-03.2025.8.09.0051</td>
+                            data-busca="5567318-96.2025.8.09.0051 medidas protetivas de urgência rafael de almeida silva parte sob sigilo legal"
+                            onclick="abrirModalProcesso('13414508')">
+                            <td class="cnj-cell">5567318-96.2025.8.09.0051</td>
                             <td class="partes-cell">
                                 <span class="cliente-side">RAFAEL DE ALMEIDA SILVA</span>
                                 
@@ -1599,6 +1377,35 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                                     
                                     Parte sob sigilo legal
                                     
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Medidas Protetivas De Urgência</td>
+                            <td><span class="badge badge-fase-conhecimento">Analisado E Não Distribuído</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="13414509"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5607424-03.2025.8.09.0051 termo circunstanciado rafael de almeida silva parte sob sigilo legal ministerio publico do estado de goias parte sob sigilo legal"
+                            onclick="abrirModalProcesso('13414509')">
+                            <td class="cnj-cell">5607424-03.2025.8.09.0051</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">RAFAEL DE ALMEIDA SILVA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    Parte sob sigilo legal, MINISTERIO PUBLICO DO ESTADO DE GOIAS
+                                    <span class="mais-partes"> ...e 1 outra parte</span>
                                 </span>
                                 
                             </td>
@@ -1621,7 +1428,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 </table>
             </div>
             <div class="relacao-rodape">
-                <span id="rodape-publico">Mostrando 1 de 1 processos da área</span>
+                <span id="rodape-criminal">Mostrando 2 de 2 processos da área</span>
             </div>
         </div>
     </section>
@@ -1666,15 +1473,14 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 08:24 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 12:16 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"13414508": {"cliente_name": "RAFAEL DE ALMEIDA SILVA", "created_at": "2025-09-10 00:00:00", "fase_grupo": "conhecimento", "folder": "3684", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-07-17", "process_number": "5567318-96.2025.8.09.0051", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2025-09-10 00:00:00", "tribunal": "TJGO", "type": "MEDIDAS PROTETIVAS DE URG\u00caNCIA"}, "13414509": {"cliente_name": "RAFAEL DE ALMEIDA SILVA", "created_at": "2025-08-27 00:00:00", "fase_grupo": "conhecimento", "folder": "3558", "movements_top5": [{"date": "2026-05-11", "header": "TJGO", "title": "Decis\u00e3o -\u003e Determina\u00e7\u00e3o -\u003e Distribui\u00e7\u00e3o"}, {"date": "2026-05-08", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-05-05", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o -\u003e Den\u00fancia"}, {"date": "2026-04-30", "header": "TJGO", "title": "Juntada de Documento -"}, {"date": "2026-04-30", "header": "TJGO", "title": "Juntada de Documento"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-07-31", "process_number": "5607424-03.2025.8.09.0051", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-08-27 00:00:00", "tribunal": "TJGO", "type": "TERMO CIRCUNSTANCIADO"}}</script>
+<script type="application/json" id="dados-processos-modal">{"13414508": {"cliente_name": "RAFAEL DE ALMEIDA SILVA", "created_at": "2025-09-10 00:00:00", "fase_grupo": "conhecimento", "folder": "3684", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-07-17", "process_number": "5567318-96.2025.8.09.0051", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2025-09-10 00:00:00", "tribunal": "TJGO", "type": "MEDIDAS PROTETIVAS DE URG\u00caNCIA"}, "13414509": {"cliente_name": "RAFAEL DE ALMEIDA SILVA", "created_at": "2025-08-27 00:00:00", "fase_grupo": "conhecimento", "folder": "3558", "movements_top5": [{"date": "2026-05-11", "header": "TJGO", "title": "Decis\u00e3o -\u003e Determina\u00e7\u00e3o -\u003e Distribui\u00e7\u00e3o"}, {"date": "2026-05-08", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-05-05", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o -\u003e Den\u00fancia"}, {"date": "2026-04-30", "header": "TJGO", "title": "Juntada de Documento"}, {"date": "2026-04-30", "header": "TJGO", "title": "Juntada de Documento -"}], "partes_adversarias": ["Parte sob sigilo legal", "MINISTERIO PUBLICO DO ESTADO DE GOIAS", "Parte sob sigilo legal"], "process_date": "2025-07-31", "process_number": "5607424-03.2025.8.09.0051", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-08-27 00:00:00", "tribunal": "TJGO", "type": "TERMO CIRCUNSTANCIADO"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"criminal": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Medidas Protetivas De Urg\u00eancia"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}},
-"publico": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Termo Circunstanciado"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}}
+"criminal": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Medidas Protetivas De Urg\u00eancia", "Termo Circunstanciado"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}}
 }</script>
 
 <script>

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:24:46-03:00",
-    "gerado_em_humano": "28/06/2026 08:24",
+    "gerado_em": "2026-12-21T12:16:50-03:00",
+    "gerado_em_humano": "21/12/2026 12:16",
     "slug_url": "painel-pc-valdomirogoncalves-2026-ojyc",
     "departamento": "direito_criminal"
   },
@@ -18,15 +18,66 @@
       "process_number": "5593859-45.2025.8.09.0156",
       "protocol_number": null,
       "folder": "3875",
-      "stage": "ELABORAÇÃO DE CÁLCULO",
-      "step": "EXECUÇÃO/COBRANÇA",
+      "stage": "AGUARDANDO JULGAMENTO DO RECURSO",
+      "step": "RECURSAL",
       "type": "CUMPRIMENTO DE SENTENÇA",
       "group": "CÍVEL",
       "status_closure": "2025-11-11 00:00:00",
       "created_at": "2025-11-11 00:00:00",
       "process_date": "2025-07-28",
       "responsible": "MYREYA ALVES DOS SANTOS",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Decisão -> Outras Decisões - Prosseguimento do cumprimento de sentença."
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valtenir Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valdomiro Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Paulo Roberto Barbosa Silva (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valtenir Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 21:19:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valdomiro Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 21:19:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Paulo Roberto Barbosa Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 21:19:35))"
+        },
+        {
+          "date": "2026-12-02",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-12-01",
+          "header": "TJGO",
+          "title": "Transitado em Julgado"
+        },
+        {
+          "date": "2026-12-01",
+          "header": "TJGO",
+          "title": "Autos Devolvidos da Instância Superior"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "Parte sob sigilo legal"
@@ -35,7 +86,7 @@
           "name": "Parte sob sigilo legal"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "recursal",
       "tribunal": "TJGO"
     },
     {
@@ -43,34 +94,85 @@
       "process_number": "0600525-72.2024.6.09.0020",
       "protocol_number": null,
       "folder": "2354",
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
       "type": "PRESTAÇÃO DE CONTAS",
       "group": "ELEITORAL",
       "status_closure": "2025-03-14 00:00:00",
       "created_at": "2025-03-14 00:00:00",
       "process_date": null,
       "responsible": "FELLIPE LOPES",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2025-07-02",
+          "header": "TRE-GO",
+          "title": "Juntada de Certidão"
+        },
+        {
+          "date": "2025-07-02",
+          "header": "TRE-GO",
+          "title": "Baixa Definitiva"
+        },
+        {
+          "date": "2025-07-02",
+          "header": "TRE-GO",
+          "title": "Arquivado Definitivamente"
+        },
+        {
+          "date": "2025-06-24",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de PROMOTOR ELEITORAL DO ESTADO DE GOIÁS em 23/06/2025 23:59."
+        },
+        {
+          "date": "2025-06-24",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de VALDOMIRO GONCALVES DA SILVA em 23/06/2025 23:59."
+        },
+        {
+          "date": "2025-06-24",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de ELEICAO 2024 PAULO ROBERTO BARBOSA SILVA VICE-PREFEITO em 23/06/2025 23:59."
+        },
+        {
+          "date": "2025-06-24",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de PAULO ROBERTO BARBOSA SILVA em 23/06/2025 23:59."
+        },
+        {
+          "date": "2025-06-24",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de ELEICAO 2024 VALDOMIRO GONCALVES DA SILVA PREFEITO em 23/06/2025 23:59."
+        },
+        {
+          "date": "2025-06-17",
+          "header": "TRE-GO",
+          "title": "Disponibilizado no DJ Eletrônico em 16/06/2025"
+        },
+        {
+          "date": "2025-06-17",
+          "header": "TRE-GO",
+          "title": "Publicado Intimação em 17/06/2025."
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "PROMOTOR ELEITORAL DO ESTADO DE GOIÁS"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "arquivados",
       "tribunal": "—"
     }
   ],
   "atividade_90d": {
-    "total": 2,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-06-09"
+    "ultima_data": null
   }
 }

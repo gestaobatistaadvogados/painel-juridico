@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 08:22</div>
-            <div><span class="ativos">2</span> processos ativos</div>
+            <div class="data">21/12/2026 12:13</div>
+            <div><span class="ativos">0</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -988,7 +988,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <h2>Trabalho realizado nos últimos 90 dias</h2>
 
             <div class="produtividade-numero-grande">
-                <span class="valor">5</span>
+                <span class="valor">0</span>
                 <span class="legenda">Tarefas Realizadas</span>
             </div>
 
@@ -996,7 +996,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 
                 <div class="produtividade-categoria">
-                    <div class="num">1</div>
+                    <div class="num">0</div>
                     <div class="lbl">Peças</div>
                 </div>
                 
@@ -1017,7 +1017,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 
                 <div class="produtividade-categoria">
-                    <div class="num">3</div>
+                    <div class="num">0</div>
                     <div class="lbl">Acompanhamento</div>
                 </div>
                 
@@ -1030,18 +1030,9 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 
                 
-                <div class="produtividade-categoria">
-                    <div class="num">1</div>
-                    <div class="lbl">Outras</div>
-                </div>
-                
                 
             </div>
 
-            
-            <div class="produtividade-rodape">
-                ▸ Última atividade: <strong>25/06/2026</strong>
-            </div>
             
         </div>
 
@@ -1075,8 +1066,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     
                 </div>
                 <div class="area-resumo">
-                    1 ativo
-                    e 1 arquivado.
+                    0 ativos
+                    e 2 arquivados.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
@@ -1093,14 +1084,14 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 </div>
                 <div class="area-tags">
                     
-                    <span class="area-tag urgente">⚡ 1 urgente</span>
                     
                     
+                    <span class="area-tag ok">✓ sem pendências</span>
                     
                 </div>
                 <div class="area-resumo">
-                    1 ativo
-                    e 0 arquivados.
+                    0 ativos
+                    e 1 arquivado.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
@@ -1119,8 +1110,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="total-area">
                     Total da área: <strong>2</strong>
                     processos
-                    · 1 ativo
-                    · 1 arquivado
+                    · 0 ativos
+                    · 2 arquivados
                 </div>
             </div>
             <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
@@ -1136,7 +1127,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">0</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
@@ -1146,7 +1137,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi favoravel">
                 <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">com encerramento registrado</div>
             </div>
             <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
@@ -1185,13 +1176,18 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟢</span>
                     <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
+                    <span class="contador">2</span>
                 </div>
                 
                 
                 <div class="card-alerta" onclick="abrirModalProcesso('13410937')">
                     <div class="card-alerta-numero">5532954-35.2025.8.09.0072</div>
                     <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13506134')">
+                    <div class="card-alerta-numero">5166330-40.2026.8.09.0073</div>
+                    <div class="card-alerta-descricao">Aguardando Audiência</div>
                 </div>
                 
                 
@@ -1325,7 +1321,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             </td>
                             <td class="tribunal-cell">TJGO</td>
                             <td class="acao-cell">Processo Em Segredo De Justiça</td>
-                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td><span class="badge badge-fase-conhecimento">Aguardando Audiência</span></td>
                             <td class="ultimo-cell">
                                 
                                 <span class="vazio">Sem andamento recente</span>
@@ -1351,8 +1347,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="total-area">
                     Total da área: <strong>1</strong>
                     processo
-                    · 1 ativo
-                    · 0 arquivados
+                    · 0 ativos
+                    · 1 arquivado
                 </div>
             </div>
             <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
@@ -1368,17 +1364,17 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">0</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
                 <div class="card-kpi-rotulo">Ação Urgente</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">0</div>
                 <div class="card-kpi-detalhe">processos sinalizados</div>
             </div>
             <div class="card-kpi favoravel">
                 <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-numero">1</div>
                 <div class="card-kpi-detalhe">com encerramento registrado</div>
             </div>
             <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
@@ -1393,16 +1389,10 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🔴</span>
                     <h4>Ação Urgente</h4>
-                    <span class="contador">1</span>
+                    <span class="contador">0</span>
                 </div>
                 
-                
-                <div class="card-alerta" onclick="abrirModalProcesso('13314038')">
-                    <div class="card-alerta-numero">5558321-58.2025.8.09.0073</div>
-                    <div class="card-alerta-descricao">Aguardando Audiência</div>
-                </div>
-                
-                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
                 
             </div>
             
@@ -1423,10 +1413,16 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟢</span>
                     <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">0</span>
+                    <span class="contador">1</span>
                 </div>
                 
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13314038')">
+                    <div class="card-alerta-numero">5558321-58.2025.8.09.0073</div>
+                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
+                </div>
+                
+                
                 
             </div>
             
@@ -1473,7 +1469,119 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
         <div class="timeline-wrap">
             
-            <div class="timeline-vazia">Sem andamentos cadastrados nesta área.</div>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">13/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Conclusos
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição - MANIFESTAÇÃO EM FACE DA PETIÇÃO DO MOV. 119
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição - MANIFESTAÇÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Movimentação Bloqueada
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Movimentação Bloqueada
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Gabriel Vitor Albino Indalecio - Polo Passivo (Referente à Mov. Juntada -&gt; Petição - 04/11/2026 16:32:20)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/11/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Gabriel Vitor Albino Indalecio (Referente à Mov. Juntada -&gt; Petição (04/11/2026 16:32:20))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">22/10/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decorrido Prazo - para Alana Luisa De Jesus Rocha em 21/10/2026 23:59:59 (Referente à Mov. Ato Ordinatório (09/10/2026 11:43:33))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/10/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decorrido Prazo - para Alana Luisa De Jesus Rocha em 08/10/2026 23:59:59 (Referente à Mov. Decisão -&gt; Outras Decisões (21/08/2026 18:01:57))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/10/2026</div>
+                    <div class="timeline-cnj">5558321-58.2025.8.09.0073</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Ato Ordinatório - Planilha de Cálculo Atualizada
+                    </div>
+                </div>
+                
+            </div>
             
         </div>
 
@@ -1528,10 +1636,15 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             </td>
                             <td class="tribunal-cell">TJGO</td>
                             <td class="acao-cell">Reclamação</td>
-                            <td><span class="badge badge-fase-conhecimento">Aguardando Audiência</span></td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
                             <td class="ultimo-cell">
                                 
-                                <span class="vazio">Sem andamento recente</span>
+                                <div class="data">13/11/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Autos Conclusos
+                                </div>
                                 
                             </td>
                         </tr>
@@ -1585,15 +1698,15 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 08:22 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 12:13 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"13314038": {"cliente_name": "ALANA LUISA DE JESUS ROCHA", "created_at": "2026-02-23 11:28:39", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": null, "process_number": "5558321-58.2025.8.09.0073", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "AGUARDANDO AUDI\u00caNCIA", "status_closure": "", "tribunal": "TJGO", "type": "RECLAMA\u00c7\u00c3O"}, "13410937": {"cliente_name": "ALANA LUISA DE JESUS ROCHA", "created_at": "2025-10-09 00:00:00", "fase_grupo": "conhecimento", "folder": "3776", "movements_top5": [], "partes_adversarias": ["MINISTERIO PUBLICO"], "process_date": null, "process_number": "5532954-35.2025.8.09.0072", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-10-09 00:00:00", "tribunal": "TJGO", "type": "LEI MARIA DA PENHA"}, "13506134": {"cliente_name": "ALANA LUISA DE JESUS ROCHA", "created_at": "2026-03-04 14:14:37", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": null, "process_number": "5166330-40.2026.8.09.0073", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "", "tribunal": "TJGO", "type": "PROCESSO EM SEGREDO DE JUSTI\u00c7A"}}</script>
+<script type="application/json" id="dados-processos-modal">{"13314038": {"cliente_name": "ALANA LUISA DE JESUS ROCHA", "created_at": "2026-02-23 11:28:39", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-11-13", "header": "TJGO", "title": "Autos Conclusos"}, {"date": "2026-11-12", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o - MANIFESTA\u00c7\u00c3O EM FACE DA PETI\u00c7\u00c3O DO MOV. 119"}, {"date": "2026-11-04", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o - MANIFESTA\u00c7\u00c3O"}, {"date": "2026-11-04", "header": "TJGO", "title": "Movimenta\u00e7\u00e3o Bloqueada"}, {"date": "2026-11-04", "header": "TJGO", "title": "Movimenta\u00e7\u00e3o Bloqueada"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": null, "process_number": "5558321-58.2025.8.09.0073", "responsible": "FELLIPE LOPES", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2026-08-20 16:51:49", "tribunal": "TJGO", "type": "RECLAMA\u00c7\u00c3O"}, "13410937": {"cliente_name": "ALANA LUISA DE JESUS ROCHA", "created_at": "2025-10-09 00:00:00", "fase_grupo": "conhecimento", "folder": "3776", "movements_top5": [], "partes_adversarias": ["MINISTERIO PUBLICO"], "process_date": null, "process_number": "5532954-35.2025.8.09.0072", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-10-09 00:00:00", "tribunal": "TJGO", "type": "LEI MARIA DA PENHA"}, "13506134": {"cliente_name": "ALANA LUISA DE JESUS ROCHA", "created_at": "2026-03-04 14:14:37", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": null, "process_number": "5166330-40.2026.8.09.0073", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "AGUARDANDO AUDI\u00caNCIA", "status_closure": "2026-11-25 15:53:22", "tribunal": "TJGO", "type": "PROCESSO EM SEGREDO DE JUSTI\u00c7A"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"criminal": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Lei Maria Da Penha", "Processo Em Segredo De Justi\u00e7a"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
-"civel": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Reclama\u00e7\u00e3o"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}}
+"criminal": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Lei Maria Da Penha", "Processo Em Segredo De Justi\u00e7a"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
+"civel": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Reclama\u00e7\u00e3o"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}}
 }</script>
 
 <script>

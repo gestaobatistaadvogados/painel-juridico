@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:09:26-03:00",
-    "gerado_em_humano": "28/06/2026 08:09",
+    "gerado_em": "2026-12-21T11:54:53-03:00",
+    "gerado_em_humano": "21/12/2026 11:54",
     "slug_url": "painel-municipio-marzagao-2026-qpem",
     "departamento": "direito_publico"
   },
@@ -48,18 +48,36 @@
       "partes_adversarias": [],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
+    },
+    {
+      "id": 18291897,
+      "process_number": null,
+      "protocol_number": "6802/26",
+      "folder": null,
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
+      "step": "RECURSAL",
+      "type": "TCM",
+      "group": "PÚBLICO",
+      "status_closure": "2026-09-17 09:41:36",
+      "created_at": "2026-09-16 08:54:45",
+      "process_date": "2026-09-01",
+      "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
+      "movements": [],
+      "partes_adversarias": [],
+      "fase_grupo": "recursal",
+      "tribunal": "—"
     }
   ],
   "atividade_90d": {
-    "total": 1,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 1,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-06-01"
+    "ultima_data": null
   }
 }

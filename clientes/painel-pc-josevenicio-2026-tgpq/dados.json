@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:24:59-03:00",
-    "gerado_em_humano": "28/06/2026 08:24",
+    "gerado_em": "2026-12-21T12:17:04-03:00",
+    "gerado_em_humano": "21/12/2026 12:17",
     "slug_url": "painel-pc-josevenicio-2026-tgpq",
     "departamento": "direito_criminal"
   },
@@ -18,8 +18,8 @@
       "process_number": "5726723-67.2025.8.09.0117",
       "protocol_number": null,
       "folder": null,
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
+      "stage": "RECURSO JULGADO (ENTRE EM CONTATO CONOSCO)",
+      "step": "RECURSAL",
       "type": "AÇÃO DECLARATÓRIA E ANULATÓRIA C/C OBRIGAÇÃO DE FAZER",
       "group": "CRIMINAL",
       "status_closure": "2026-04-20 17:33:29",
@@ -28,54 +28,54 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
-          "date": "2026-06-19",
+          "date": "2026-12-11",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Estado De Goias (Referente à Mov. Despacho -> Pauta -> Pedido de Inclusão em Pauta de Sessão Virtual (09/06/2026 18:08:47))"
+          "title": "Juntada de Documento - Ofício Comunicatório"
         },
         {
-          "date": "2026-06-10",
+          "date": "2026-11-05",
           "header": "TJGO",
-          "title": "Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - (Sessão do dia 29/06/2026 10:00:00 (Virtual) - PROCESSO CÍVEL E DO TRABALHO -> Recursos -> Agravos -> Agravo Interno Cível - PROCESSO CÍVEL E DO TRABALHO -> Recursos -> Agravos -> Agravo Interno Cível - Cabe Pedido de Sustentação Oral )"
+          "title": "Juntada -> Petição"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-11-05",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Jose Venicio Mendes Da Silva (Referente à Mov. Despacho -> Pauta -> Pedido de Inclusão em Pauta de Sessão Virtual (CNJ:12313) - )"
+          "title": "Autos Conclusos - P/ DESPACHO"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Jose Venicio Mendes Da Silva (Referente à Mov. Despacho -> Pauta -> Pedido de Inclusão em Pauta de Sessão Virtual (09/06/2026 18:08:47))"
+          "title": "Juntada -> Petição - MANIFESTAÇÃO DE DESCUMPRIMENTO DE DECISÃO JUDICIAL COM PEDIDO DE FIXAÇÃO DE MULT"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-10-09",
           "header": "TJGO",
-          "title": "Despacho -> Pauta -> Pedido de Inclusão em Pauta de Sessão Virtual"
+          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Estado De Goias (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Acolhimento em parte de Embargos de Declaração (25/08/2026 12:43:22))"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-10-06",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Adv(s). de Estado De Goias (Referente Ã Mov. Despacho -> Pauta -> Pedido de Inclusão em Pauta de Sessão Virtual (CNJ:12313) - )"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Jose Venicio Mendes Da Silva - Polo Ativo (Referente à Mov. Juntada -> Petição - 01/10/2026 10:00:35)"
         },
         {
-          "date": "2026-05-26",
+          "date": "2026-10-06",
           "header": "TJGO",
-          "title": "Decorrido Prazo - para Estado De Goias em 25/05/2026 23:59:59 (Referente à Mov. Certidão - Agravo Interno autuado (22/04/2026 14:59:47))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Jose Venicio Mendes Da Silva (Referente à Mov. Juntada -> Petição (01/10/2026 10:00:35))"
         },
         {
-          "date": "2026-05-26",
+          "date": "2026-10-01",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ O RELATOR"
+          "title": "Juntada -> Petição"
         },
         {
-          "date": "2026-05-04",
+          "date": "2026-09-29",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Estado De Goias (Referente à Mov. Certidão - Agravo Interno autuado (22/04/2026 14:59:47))"
+          "title": "Recurso Excluído - (Recurso PROCESSO CÍVEL E DO TRABALHO -> Recursos -> Embargos -> Embargos de Declaração Cível)"
         },
         {
-          "date": "2026-04-27",
+          "date": "2026-09-29",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Estado De Goias (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento Monocrático (16/04/2026 16:01:50))"
+          "title": "Transitado em Julgado - para Estado De Goias em 28/09/2026 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Acolhimento em parte de Embargos de Declaração (25/08/2026 12:43:22))"
         }
       ],
       "partes_adversarias": [
@@ -83,20 +83,20 @@
           "name": "ESTADO DE GOIAS"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "recursal",
       "tribunal": "TJGO"
     }
   ],
   "atividade_90d": {
-    "total": 3,
+    "total": 0,
     "categorias": {
       "Peças": 0,
-      "Audiências": 1,
+      "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-06-15"
+    "ultima_data": null
   }
 }

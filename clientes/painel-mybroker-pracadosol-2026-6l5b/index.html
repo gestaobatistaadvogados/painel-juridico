@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 07:49</div>
-            <div><span class="ativos">1</span> processos ativos</div>
+            <div class="data">21/12/2026 11:30</div>
+            <div><span class="ativos">3</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -1049,6 +1049,54 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-areas">
             
             <article class="card-area"
+                     data-area-id="imobiliario"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('imobiliario')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('imobiliario');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                <h3>Imobiliário</h3>
+                <div class="area-contador">
+                    2 processos
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    1 ativo
+                    e 1 arquivado.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
+            
+            <article class="card-area"
+                     data-area-id="administrativo"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('administrativo')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('administrativo');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10h18M3 10l9-7 9 7M9 14v4M12 14v4M15 14v4"/></svg></div>
+                <h3>Administrativo</h3>
+                <div class="area-contador">
+                    2 processos
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    2 ativos
+                    e 0 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
+            
+            <article class="card-area"
                      data-area-id="civel"
                      role="button" tabindex="0"
                      onclick="entrarArea('civel')"
@@ -1072,378 +1120,10 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="area-explorar">explorar painel →</div>
             </article>
             
-            <article class="card-area"
-                     data-area-id="imobiliario"
-                     role="button" tabindex="0"
-                     onclick="entrarArea('imobiliario')"
-                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('imobiliario');}">
-                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-                <h3>Imobiliário</h3>
-                <div class="area-contador">
-                    1 processo
-                </div>
-                <div class="area-tags">
-                    
-                    
-                    
-                    <span class="area-tag ok">✓ sem pendências</span>
-                    
-                </div>
-                <div class="area-resumo">
-                    0 ativos
-                    e 1 arquivado.
-                </div>
-                <div class="area-explorar">explorar painel →</div>
-            </article>
-            
-            <article class="card-area"
-                     data-area-id="administrativo"
-                     role="button" tabindex="0"
-                     onclick="entrarArea('administrativo')"
-                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('administrativo');}">
-                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10h18M3 10l9-7 9 7M9 14v4M12 14v4M15 14v4"/></svg></div>
-                <h3>Administrativo</h3>
-                <div class="area-contador">
-                    1 processo
-                </div>
-                <div class="area-tags">
-                    
-                    
-                    
-                    <span class="area-tag ok">✓ sem pendências</span>
-                    
-                </div>
-                <div class="area-resumo">
-                    1 ativo
-                    e 0 arquivados.
-                </div>
-                <div class="area-explorar">explorar painel →</div>
-            </article>
-            
         </div>
     </section>
 
     
-    
-    <section class="area-detalhe" id="area-civel" data-area="civel">
-
-        <div class="area-cabecalho">
-            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-            <div>
-                <h2>Cível</h2>
-                <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
-                    · 0 ativos
-                    · 1 arquivado
-                </div>
-            </div>
-            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Indicadores</h3></div>
-        <div class="grade-kpis">
-            <div class="card-kpi">
-                <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
-                <div class="card-kpi-detalhe">processos cadastrados</div>
-            </div>
-            <div class="card-kpi ativos">
-                <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">em andamento</div>
-            </div>
-            <div class="card-kpi urgente">
-                <div class="card-kpi-rotulo">Ação Urgente</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">processos sinalizados</div>
-            </div>
-            <div class="card-kpi favoravel">
-                <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">1</div>
-                <div class="card-kpi-detalhe">com encerramento registrado</div>
-            </div>
-            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
-        <div class="alertas-grid">
-            
-            
-            <div class="coluna-alerta urgente">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🔴</span>
-                    <h4>Ação Urgente</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta atencao">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟡</span>
-                    <h4>Atenção</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta favoravel">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟢</span>
-                    <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
-                </div>
-                
-                
-                <div class="card-alerta" onclick="abrirModalProcesso('13413552')">
-                    <div class="card-alerta-numero">5286401-31.2024.8.09.0012</div>
-                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
-                </div>
-                
-                
-                
-            </div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Distribuição</h3></div>
-        <div class="grade-graficos">
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Fase Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-fase-civel"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tribunal</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tribunal-civel"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tipo de Ação</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tipo-civel"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Status Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-status-civel"></canvas>
-                    
-                </div>
-            </div>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
-        <div class="timeline-wrap">
-            
-            <div class="timeline">
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Arquivado -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Arquivado
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Baixa Definitiva
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Baixa Definitiva -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Decorrido Prazo - para My Broker Imoveis Bougainville Ltda em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento (14/10/2025 15:09:17))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Decorrido Prazo - para Lorrayne Silva Lima em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento (14/10/2025 15:09:17))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Decorrido Prazo - para Anderson Lencioni Barbosa em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento (14/10/2025 15:09:17))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Autos Devolvidos da Instância Superior
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Autos Devolvidos da Instância Superior -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/11/2025</div>
-                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Transitado em Julgado - Transito em Julgado - Devolução Juízo de Origem
-                    </div>
-                </div>
-                
-            </div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
-        <div class="tabela-container">
-            <div class="tabela-controles">
-                <input type="search" class="pesquisa-input"
-                       placeholder="Buscar por número, parte ou ação"
-                       data-area="civel"
-                       oninput="aplicarFiltros('civel')">
-                <div class="filtros" data-area="civel">
-                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('civel', '', this)">Todos</button>
-                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('civel', 'conhecimento', this)">Conhecimento</button>
-                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('civel', 'execucao', this)">Execução</button>
-                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('civel', 'recursal', this)">Recursal</button>
-                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('civel', 'arquivados', this)">Arquivados</button>
-                </div>
-            </div>
-            <div class="tabela-wrap">
-                <table class="tabela-relacao" data-area="civel">
-                    <thead>
-                        <tr>
-                            <th onclick="ordenarTabela('civel', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('civel', 'partes')">Partes <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('civel', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('civel', 'acao')">Ação <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('civel', 'fase')">Fase <span class="seta">⇅</span></th>
-                            <th>Último Andamento</th>
-                        </tr>
-                    </thead>
-                    <tbody id="tbody-civel">
-                        
-                        
-                        
-                        <tr data-id="13413552"
-                            data-fase-grupo="conhecimento"
-                            data-busca="5286401-31.2024.8.09.0012 indenização por dano material my broker imoveis praça do sol ltda anderson lencioni barbosa"
-                            onclick="abrirModalProcesso('13413552')">
-                            <td class="cnj-cell">5286401-31.2024.8.09.0012</td>
-                            <td class="partes-cell">
-                                <span class="cliente-side">MY BROKER IMOVEIS PRAÇA DO SOL LTDA</span>
-                                
-                                <span class="vs">vs.</span>
-                                <span class="adv-side">
-                                    
-                                    
-                                    ANDERSON LENCIONI BARBOSA
-                                    
-                                </span>
-                                
-                            </td>
-                            <td class="tribunal-cell">TJGO</td>
-                            <td class="acao-cell">Indenização Por Dano Material</td>
-                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
-                            <td class="ultimo-cell">
-                                
-                                <div class="data">24/11/2025</div>
-                                <div class="desc">
-                                    <strong>Tjgo</strong>
-                                     — 
-                                    Processo Arquivado -
-                                </div>
-                                
-                            </td>
-                        </tr>
-                        
-                    </tbody>
-                </table>
-            </div>
-            <div class="relacao-rodape">
-                <span id="rodape-civel">Mostrando 1 de 1 processos da área</span>
-            </div>
-        </div>
-    </section>
     
     <section class="area-detalhe" id="area-imobiliario" data-area="imobiliario">
 
@@ -1452,9 +1132,9 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <div>
                 <h2>Imobiliário</h2>
                 <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
-                    · 0 ativos
+                    Total da área: <strong>2</strong>
+                    processos
+                    · 1 ativo
                     · 1 arquivado
                 </div>
             </div>
@@ -1466,12 +1146,12 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-kpis">
             <div class="card-kpi">
                 <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">processos cadastrados</div>
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-numero">1</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
@@ -1520,13 +1200,18 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟢</span>
                     <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
+                    <span class="contador">2</span>
                 </div>
                 
                 
                 <div class="card-alerta" onclick="abrirModalProcesso('13413554')">
                     <div class="card-alerta-numero">5272381-78.2025.8.09.0051</div>
                     <div class="card-alerta-descricao">Analisado E Não Distribuído</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('17043763')">
+                    <div class="card-alerta-numero">5567291-17.2026.8.09.0007</div>
+                    <div class="card-alerta-descricao">Arquivado/encerrado</div>
                 </div>
                 
                 
@@ -1639,11 +1324,40 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             </td>
                         </tr>
                         
+                        
+                        
+                        <tr data-id="17043763"
+                            data-fase-grupo="arquivados"
+                            data-busca="5567291-17.2026.8.09.0007 incidente de desconsideração da personalidade jurídica my broker imoveis praça do sol ltda lvd gestão imobiliária ltda my broker alphamall ltda my broker araes ltda my broker educacao ltda my broker expansão ltda my broker franchising ltda my broker imobiliária ltda my broker imoveis areiao ltda my broker imoveis belo horizonte ltda my broker imoveis buena vista ltda my broker imoveis campo grande my broker imoveis floripa ltda my broker imoveis garavelo ltda my broker imoveis maringa ltda my broker parque amazonia ltda | l v gestão imobiliária ltda (my brooker) my broker setor sul ltda my broker store ltda my broker vila brasilia ltda diego moura boaventura priscila maria de jesus rodrigues"
+                            onclick="abrirModalProcesso('17043763')">
+                            <td class="cnj-cell">5567291-17.2026.8.09.0007</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS PRAÇA DO SOL LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    LVD GESTÃO IMOBILIÁRIA LTDA, MY BROKER ALPHAMALL LTDA
+                                    <span class="mais-partes"> ...e 18 outras partes</span>
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Incidente De Desconsideração Da Personalidade Jurídica</td>
+                            <td><span class="badge badge-fase-arquivados">Arquivado/encerrado</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
                     </tbody>
                 </table>
             </div>
             <div class="relacao-rodape">
-                <span id="rodape-imobiliario">Mostrando 1 de 1 processos da área</span>
+                <span id="rodape-imobiliario">Mostrando 2 de 2 processos da área</span>
             </div>
         </div>
     </section>
@@ -1655,9 +1369,9 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <div>
                 <h2>Administrativo</h2>
                 <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
-                    · 1 ativo
+                    Total da área: <strong>2</strong>
+                    processos
+                    · 2 ativos
                     · 0 arquivados
                 </div>
             </div>
@@ -1669,12 +1383,12 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-kpis">
             <div class="card-kpi">
                 <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">processos cadastrados</div>
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
@@ -1828,11 +1542,360 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             </td>
                         </tr>
                         
+                        
+                        
+                        <tr data-id="20288589"
+                            data-fase-grupo="conhecimento"
+                            data-busca=" administrativo my broker imoveis praça do sol ltda elber oliveira bastos matos"
+                            onclick="abrirModalProcesso('20288589')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS PRAÇA DO SOL LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    ELBER OLIVEIRA BASTOS MATOS
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Administrativo</td>
+                            <td><span class="badge badge-fase-conhecimento">Análise Do Caso</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
                     </tbody>
                 </table>
             </div>
             <div class="relacao-rodape">
-                <span id="rodape-administrativo">Mostrando 1 de 1 processos da área</span>
+                <span id="rodape-administrativo">Mostrando 2 de 2 processos da área</span>
+            </div>
+        </div>
+    </section>
+    
+    <section class="area-detalhe" id="area-civel" data-area="civel">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+            <div>
+                <h2>Cível</h2>
+                <div class="total-area">
+                    Total da área: <strong>1</strong>
+                    processo
+                    · 0 ativos
+                    · 1 arquivado
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">1</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13413552')">
+                    <div class="card-alerta-numero">5286401-31.2024.8.09.0012</div>
+                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
+                </div>
+                
+                
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-civel"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-civel"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-civel"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-civel"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">24/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Baixa Definitiva
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">24/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Processo Arquivado
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decorrido Prazo - para Anderson Lencioni Barbosa em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento (14/10/2025 15:09:17))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decorrido Prazo - para Lorrayne Silva Lima em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento (14/10/2025 15:09:17))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decorrido Prazo - para My Broker Imoveis Bougainville Ltda em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento (14/10/2025 15:09:17))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Transitado em Julgado - Transito em Julgado - Devolução Juízo de Origem
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Devolvidos da Instância Superior
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">14/10/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição - Substabelecimento
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">14/10/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Extrato da Ata de Julgamento Inserido - (Sessão do dia 14/10/2025 13:30)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">14/10/2025</div>
+                    <div class="timeline-cnj">5286401-31.2024.8.09.0012</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Julgamento -&gt; Com Resolução do Mérito -&gt; Não-Provimento - (Sessão do dia 14/10/2025 13:30)
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="civel"
+                       oninput="aplicarFiltros('civel')">
+                <div class="filtros" data-area="civel">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('civel', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('civel', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('civel', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('civel', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('civel', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="civel">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('civel', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-civel">
+                        
+                        
+                        
+                        <tr data-id="13413552"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5286401-31.2024.8.09.0012 indenização por dano material my broker imoveis praça do sol ltda anderson lencioni barbosa"
+                            onclick="abrirModalProcesso('13413552')">
+                            <td class="cnj-cell">5286401-31.2024.8.09.0012</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS PRAÇA DO SOL LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    ANDERSON LENCIONI BARBOSA
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Indenização Por Dano Material</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">24/11/2025</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Baixa Definitiva
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-civel">Mostrando 1 de 1 processos da área</span>
             </div>
         </div>
     </section>
@@ -1877,16 +1940,16 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 07:49 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 11:30 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"13413552": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2024-04-24 00:00:00", "fase_grupo": "conhecimento", "folder": "761", "movements_top5": [{"date": "2025-11-24", "header": "TJGO", "title": "Processo Arquivado -"}, {"date": "2025-11-24", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2025-11-24", "header": "TJGO", "title": "Baixa Definitiva"}, {"date": "2025-11-24", "header": "TJGO", "title": "Baixa Definitiva -"}, {"date": "2025-11-12", "header": "TJGO", "title": "Decorrido Prazo - para My Broker Imoveis Bougainville Ltda em 11/11/2025 23:59:59 (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e N\u00e3o-Provimento (14/10/2025 15:09:17))"}], "partes_adversarias": ["ANDERSON LENCIONI BARBOSA"], "process_date": "2024-04-15", "process_number": "5286401-31.2024.8.09.0012", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2024-04-24 00:00:00", "tribunal": "TJGO", "type": "INDENIZA\u00c7\u00c3O POR DANO MATERIAL"}, "13413554": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2025-04-08 00:00:00", "fase_grupo": "conhecimento", "folder": "2620", "movements_top5": [], "partes_adversarias": ["MEIRE ALVES DE FREITAS"], "process_date": "2025-04-08", "process_number": "5272381-78.2025.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2025-04-08 00:00:00", "tribunal": "TJGO", "type": "CORRETAGEM"}, "14442220": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2026-04-23 15:31:21", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "\u2014", "responsible": "LEONARDO VASCONCELOS", "stage": "AN\u00c1LISE DO CASO", "status_closure": "", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
+<script type="application/json" id="dados-processos-modal">{"13413552": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2024-04-24 00:00:00", "fase_grupo": "conhecimento", "folder": "761", "movements_top5": [{"date": "2025-11-24", "header": "TJGO", "title": "Baixa Definitiva"}, {"date": "2025-11-24", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2025-11-12", "header": "TJGO", "title": "Decorrido Prazo - para Anderson Lencioni Barbosa em 11/11/2025 23:59:59 (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e N\u00e3o-Provimento (14/10/2025 15:09:17))"}, {"date": "2025-11-12", "header": "TJGO", "title": "Decorrido Prazo - para Lorrayne Silva Lima em 11/11/2025 23:59:59 (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e N\u00e3o-Provimento (14/10/2025 15:09:17))"}, {"date": "2025-11-12", "header": "TJGO", "title": "Decorrido Prazo - para My Broker Imoveis Bougainville Ltda em 11/11/2025 23:59:59 (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e N\u00e3o-Provimento (14/10/2025 15:09:17))"}], "partes_adversarias": ["ANDERSON LENCIONI BARBOSA"], "process_date": "2024-04-15", "process_number": "5286401-31.2024.8.09.0012", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2024-04-24 00:00:00", "tribunal": "TJGO", "type": "INDENIZA\u00c7\u00c3O POR DANO MATERIAL"}, "13413554": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2025-04-08 00:00:00", "fase_grupo": "conhecimento", "folder": "2620", "movements_top5": [], "partes_adversarias": ["MEIRE ALVES DE FREITAS"], "process_date": "2025-04-08", "process_number": "5272381-78.2025.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2025-04-08 00:00:00", "tribunal": "TJGO", "type": "CORRETAGEM"}, "14442220": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2026-04-23 15:31:21", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "\u2014", "responsible": "LEONARDO VASCONCELOS", "stage": "AN\u00c1LISE DO CASO", "status_closure": "", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}, "17043763": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2026-07-30 09:49:47", "fase_grupo": "arquivados", "folder": "", "movements_top5": [], "partes_adversarias": ["LVD GEST\u00c3O IMOBILI\u00c1RIA LTDA", "MY BROKER ALPHAMALL LTDA", "MY BROKER ARAES LTDA", "MY BROKER EDUCACAO LTDA", "MY BROKER EXPANS\u00c3O LTDA", "MY BROKER FRANCHISING LTDA", "MY BROKER IMOBILI\u00c1RIA LTDA", "MY BROKER IMOVEIS AREIAO LTDA", "MY BROKER IMOVEIS BELO HORIZONTE LTDA", "MY BROKER IMOVEIS BUENA VISTA LTDA", "MY BROKER IMOVEIS CAMPO GRANDE", "MY BROKER IMOVEIS FLORIPA LTDA", "MY BROKER IMOVEIS GARAVELO LTDA", "MY BROKER IMOVEIS MARINGA LTDA", "MY BROKER PARQUE AMAZONIA LTDA | L V GEST\u00c3O IMOBILI\u00c1RIA LTDA (MY BROOKER)", "MY BROKER SETOR SUL LTDA", "MY BROKER STORE LTDA", "MY BROKER VILA BRASILIA LTDA", "DIEGO MOURA BOAVENTURA", "PRISCILA MARIA DE JESUS RODRIGUES"], "process_date": "2026-07-30", "process_number": "5567291-17.2026.8.09.0007", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ARQUIVADO/ENCERRADO", "status_closure": "", "tribunal": "TJGO", "type": "INCIDENTE DE DESCONSIDERA\u00c7\u00c3O DA PERSONALIDADE JUR\u00cdDICA"}, "20288589": {"cliente_name": "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "created_at": "2026-12-15 12:03:33", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["ELBER OLIVEIRA BASTOS MATOS"], "process_date": null, "process_number": "\u2014", "responsible": "GEOVANA FREITAS ALEXANDRE", "stage": "AN\u00c1LISE DO CASO", "status_closure": "", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"civel": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Indeniza\u00e7\u00e3o Por Dano Material"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}},
-"imobiliario": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Corretagem"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}},
-"administrativo": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Administrativo"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}}
+"imobiliario": {"fase": {"colors": ["#2874a6", "#6c3483"], "data": [1, 1], "labels": ["Conhecimento", "Arquivados"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Corretagem", "Incidente De Desconsidera\u00e7\u00e3o Da Personalidade Jur\u00eddica"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
+"administrativo": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [2, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [2], "labels": ["Administrativo"]}, "tribunal": {"data": [2], "labels": ["\u2014"]}},
+"civel": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Indeniza\u00e7\u00e3o Por Dano Material"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}}
 }</script>
 
 <script>

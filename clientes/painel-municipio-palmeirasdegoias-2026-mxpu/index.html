@@ -968,8 +968,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 08:03</div>
-            <div><span class="ativos">0</span> processos ativos</div>
+            <div class="data">21/12/2026 11:46</div>
+            <div><span class="ativos">5</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -990,7 +990,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <h2>Trabalho realizado nos últimos 90 dias</h2>
 
             <div class="produtividade-numero-grande">
-                <span class="valor">0</span>
+                <span class="valor">2</span>
                 <span class="legenda">Tarefas Realizadas</span>
             </div>
 
@@ -1019,7 +1019,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 
                 <div class="produtividade-categoria">
-                    <div class="num">0</div>
+                    <div class="num">2</div>
                     <div class="lbl">Acompanhamento</div>
                 </div>
                 
@@ -1036,6 +1036,10 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
 
             
+            <div class="produtividade-rodape">
+                ▸ Última atividade: <strong>14/10/2026</strong>
+            </div>
+            
         </div>
 
         
@@ -1049,6 +1053,54 @@ table.tabela-relacao tbody tr.escondido { display: none; }
 
         
         <div class="grade-areas">
+            
+            <article class="card-area"
+                     data-area-id="publico"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('publico')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('publico');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                <h3>Público</h3>
+                <div class="area-contador">
+                    7 processos
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    3 ativos
+                    e 4 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
+            
+            <article class="card-area"
+                     data-area-id="civel"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('civel')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('civel');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                <h3>Cível</h3>
+                <div class="area-contador">
+                    2 processos
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    <span class="area-tag atencao">2 atenção</span>
+                    
+                    
+                </div>
+                <div class="area-resumo">
+                    2 ativos
+                    e 0 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
             
             <article class="card-area"
                      data-area-id="eleitoral"
@@ -1074,34 +1126,958 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="area-explorar">explorar painel →</div>
             </article>
             
-            <article class="card-area"
-                     data-area-id="publico"
-                     role="button" tabindex="0"
-                     onclick="entrarArea('publico')"
-                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('publico');}">
-                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-                <h3>Público</h3>
-                <div class="area-contador">
-                    1 processo
-                </div>
-                <div class="area-tags">
-                    
-                    
-                    
-                    <span class="area-tag ok">✓ sem pendências</span>
-                    
-                </div>
-                <div class="area-resumo">
-                    0 ativos
-                    e 1 arquivado.
-                </div>
-                <div class="area-explorar">explorar painel →</div>
-            </article>
-            
         </div>
     </section>
 
     
+    
+    <section class="area-detalhe" id="area-publico" data-area="publico">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+            <div>
+                <h2>Público</h2>
+                <div class="total-area">
+                    Total da área: <strong>7</strong>
+                    processos
+                    · 3 ativos
+                    · 4 arquivados
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">7</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">3</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">4</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">5</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13719585')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Processos Administrativos Público</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('16285792')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Arquivado/encerrado</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('16604432')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Processos Administrativos Público</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('16605141')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Arquivado/encerrado</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('16766284')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Análise De Resultados</div>
+                </div>
+                
+                
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-publico"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-publico"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-publico"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-publico"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">16/12/2026</div>
+                    <div class="timeline-cnj">5985111-42.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Transitado em Julgado - CERTIDÃO DE TRANSITO EM JULGADO 15/12/2026
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">16/12/2026</div>
+                    <div class="timeline-cnj">5985111-42.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Processo Arquivado
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">23/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Transitado em Julgado (20/10/2026 15:23:26))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">23/10/2026</div>
+                    <div class="timeline-cnj">5985111-42.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Conhecimento em Parte e Não-Provimento ou Denegação (11/10/2026 15:00:45))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Transitado em Julgado - transitado em julgado no dia 20/10/2026
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Processo baixado à origem/devolvido
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Wilian Fernandes Gomes (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Levy Miguel Dos Santos (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Gilsilon Moreira Da Silva (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Renato Mariano De Oliveira (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Gabriel Gonçalves Borges Neto (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Daniel Pereira Da Silva (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/10/2026</div>
+                    <div class="timeline-cnj">5429191-53.2020.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de EQUATORIAL GOIÁS DISTRIBUIDORA DE ENERGIA S.A. (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">16/10/2026</div>
+                    <div class="timeline-cnj">5985111-42.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Por (Polo Ativo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Conhecimento em Parte e Não-Provimento ou Denegação (11/10/2026 15:00:45))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">14/10/2026</div>
+                    <div class="timeline-cnj">5985111-42.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Conhecimento em Parte e Não-Provimento ou Denegação (11/10/2026 15:00:45))
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="publico"
+                       oninput="aplicarFiltros('publico')">
+                <div class="filtros" data-area="publico">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('publico', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('publico', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('publico', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('publico', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('publico', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="publico">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('publico', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('publico', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('publico', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('publico', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('publico', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-publico">
+                        
+                        
+                        
+                        <tr data-id="13719585"
+                            data-fase-grupo="conhecimento"
+                            data-busca=" administrativo municipio de palmeiras de goias "
+                            onclick="abrirModalProcesso('13719585')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Administrativo</td>
+                            <td><span class="badge badge-fase-conhecimento">Processos Administrativos Público</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="16285792"
+                            data-fase-grupo="arquivados"
+                            data-busca=" tcm municipio de palmeiras de goias "
+                            onclick="abrirModalProcesso('16285792')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Tcm</td>
+                            <td><span class="badge badge-fase-arquivados">Arquivado/encerrado</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="16604432"
+                            data-fase-grupo="conhecimento"
+                            data-busca=" tcm municipio de palmeiras de goias "
+                            onclick="abrirModalProcesso('16604432')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Tcm</td>
+                            <td><span class="badge badge-fase-conhecimento">Processos Administrativos Público</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="16605141"
+                            data-fase-grupo="arquivados"
+                            data-busca=" tcm municipio de palmeiras de goias "
+                            onclick="abrirModalProcesso('16605141')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Tcm</td>
+                            <td><span class="badge badge-fase-arquivados">Arquivado/encerrado</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="16669503"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5429191-53.2020.8.09.0117 ação anulatória municipio de palmeiras de goias daniel pereira da silva equatorial goiás distribuidora de energia s.a. gabriel gonçalves borges neto gilsilon moreira da silva jose orlando forzani levy miguel dos santos renato mariano de oliveira wilian fernandes gomes"
+                            onclick="abrirModalProcesso('16669503')">
+                            <td class="cnj-cell">5429191-53.2020.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    DANIEL PEREIRA DA SILVA, EQUATORIAL GOIÁS DISTRIBUIDORA DE ENERGIA S.A.
+                                    <span class="mais-partes"> ...e 6 outras partes</span>
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Ação Anulatória</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">23/10/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Intimação Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Transitado em Julgado (20/10/2026 15:23:26))
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="16766284"
+                            data-fase-grupo="conhecimento"
+                            data-busca=" tcm municipio de palmeiras de goias "
+                            onclick="abrirModalProcesso('16766284')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Tcm</td>
+                            <td><span class="badge badge-fase-conhecimento">Análise De Resultados</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="18679176"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5985111-42.2026.8.09.0117 agravo de instrumento municipio de palmeiras de goias ministerio publico do estado de goias"
+                            onclick="abrirModalProcesso('18679176')">
+                            <td class="cnj-cell">5985111-42.2026.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    MINISTERIO PUBLICO DO ESTADO DE GOIAS
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Agravo De Instrumento</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">16/12/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Transitado em Julgado - CERTIDÃO DE TRANSITO EM JULGADO 15/12/2026
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-publico">Mostrando 7 de 7 processos da área</span>
+            </div>
+        </div>
+    </section>
+    
+    <section class="area-detalhe" id="area-civel" data-area="civel">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+            <div>
+                <h2>Cível</h2>
+                <div class="total-area">
+                    Total da área: <strong>2</strong>
+                    processos
+                    · 2 ativos
+                    · 0 arquivados
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">2</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">2</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">2</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('18973805')">
+                    <div class="card-alerta-numero">6012204-77.2026.8.09.0117</div>
+                    <div class="card-alerta-descricao">Aguardando Julgamento Do Recurso</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('19051339')">
+                    <div class="card-alerta-numero">5859318-93.2026.8.09.0117</div>
+                    <div class="card-alerta-descricao">Aguardando Julgamento</div>
+                </div>
+                
+                
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-civel"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-civel"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-civel"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-civel"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento (09/12/2026 14:13:53))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Habilitação Responsável - Promotor Responsável Habilitado: Flavian Cristiane Viga da Silveira
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Desabilitação de Responsável - Promotor Responsável Desabilitado: Cyro Terra Peres
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - (Sessão do dia 01/02/2027 10:00:00 (Virtual) - PROCESSO CÍVEL E DO TRABALHO -&gt; Recursos -&gt; Agravos -&gt; Agravo Interno Cível - Cabe Pedido de Sustentação Oral )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - 09/12/2026 14:13:53)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - On-line para Procuradoria Geral de Justiça - Cível (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - 09/12/2026 14:13:53)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - On-line para Superintendência Judiciária do 1° Grau - MP/GO (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - 09/12/2026 14:13:53)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento (09/12/2026 14:13:53))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">05/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Relatório -&gt; Pauta -&gt; Pedido de inclusão em pauta - Providência.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">19/11/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Despacho -&gt; Mero Expediente (11/11/2026 20:57:20))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">5859318-93.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Certidão Expedida - CERTIDÃO DE MANIFESTAÇÃO E CONCLUSÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">5859318-93.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Conclusos - P/ DECISÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">06/11/2026</div>
+                    <div class="timeline-cnj">5859318-93.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada de Documento - Ofício Comunicatório
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">28/10/2026</div>
+                    <div class="timeline-cnj">5859318-93.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Certidão Expedida (20/10/2026 10:47:27))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">23/10/2026</div>
+                    <div class="timeline-cnj">5859318-93.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="civel"
+                       oninput="aplicarFiltros('civel')">
+                <div class="filtros" data-area="civel">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('civel', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('civel', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('civel', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('civel', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('civel', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="civel">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('civel', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('civel', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-civel">
+                        
+                        
+                        
+                        <tr data-id="18973805"
+                            data-fase-grupo="recursal"
+                            data-busca="6012204-77.2026.8.09.0117 agravo de instrumento municipio de palmeiras de goias osvaldo cassiano de faria ministério público do estado de goiás"
+                            onclick="abrirModalProcesso('18973805')">
+                            <td class="cnj-cell">6012204-77.2026.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    OSVALDO CASSIANO DE FARIA, MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Agravo De Instrumento</td>
+                            <td><span class="badge badge-fase-recursal">Aguardando Julgamento Do Recurso</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">10/12/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento (09/12/2026 14:13:53))
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="19051339"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5859318-93.2026.8.09.0117 ação civil de improbidade administrativa municipio de palmeiras de goias osvaldo cassiano de faria goias mp procuradoria geral de justiça"
+                            onclick="abrirModalProcesso('19051339')">
+                            <td class="cnj-cell">5859318-93.2026.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    OSVALDO CASSIANO DE FARIA, GOIAS MP PROCURADORIA GERAL DE JUSTIÇA
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Ação Civil De Improbidade Administrativa</td>
+                            <td><span class="badge badge-fase-conhecimento">Aguardando Julgamento</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">09/11/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Certidão Expedida - CERTIDÃO DE MANIFESTAÇÃO E CONCLUSÃO
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-civel">Mostrando 2 de 2 processos da área</span>
+            </div>
+        </div>
+    </section>
     
     <section class="area-detalhe" id="area-eleitoral" data-area="eleitoral">
 
@@ -1234,7 +2210,119 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
         <div class="timeline-wrap">
             
-            <div class="timeline-vazia">Sem andamentos cadastrados nesta área.</div>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">18/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Transitado em Julgado em 16/11/2024
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">18/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Baixa Definitiva
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">18/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Arquivado Definitivamente
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">17/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Decorrido prazo de PARTIDO LIBERAL (PL) - PALMEIRAS DE GOIÁS - GO em 16/11/2024 23:59.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">17/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Decorrido prazo de TAIS CARDOSO LOPES em 16/11/2024 23:59.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">17/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Decorrido prazo de MUNICIPIO DE PALMEIRAS DE GOIAS em 16/11/2024 23:59.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">15/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Decorrido prazo de PROMOTOR ELEITORAL DO ESTADO DE GOIÁS em 14/11/2024 23:59.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">13/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Disponibilizado no DJ Eletrônico em 12/11/2024
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">13/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Publicado Intimação em 13/11/2024.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">13/11/2024</div>
+                    <div class="timeline-cnj">0600170-62.2024.6.09.0020</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tre-Go</span>
+                         — 
+                        Juntada de certidão
+                    </div>
+                </div>
+                
+            </div>
             
         </div>
 
@@ -1292,7 +2380,12 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
                             <td class="ultimo-cell">
                                 
-                                <span class="vazio">Sem andamento recente</span>
+                                <div class="data">18/11/2024</div>
+                                <div class="desc">
+                                    <strong>Tre-Go</strong>
+                                     — 
+                                    Transitado em Julgado em 16/11/2024
+                                </div>
                                 
                             </td>
                         </tr>
@@ -1302,201 +2395,6 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="relacao-rodape">
                 <span id="rodape-eleitoral">Mostrando 1 de 1 processos da área</span>
-            </div>
-        </div>
-    </section>
-    
-    <section class="area-detalhe" id="area-publico" data-area="publico">
-
-        <div class="area-cabecalho">
-            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-            <div>
-                <h2>Público</h2>
-                <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
-                    · 0 ativos
-                    · 1 arquivado
-                </div>
-            </div>
-            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Indicadores</h3></div>
-        <div class="grade-kpis">
-            <div class="card-kpi">
-                <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
-                <div class="card-kpi-detalhe">processos cadastrados</div>
-            </div>
-            <div class="card-kpi ativos">
-                <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">em andamento</div>
-            </div>
-            <div class="card-kpi urgente">
-                <div class="card-kpi-rotulo">Ação Urgente</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">processos sinalizados</div>
-            </div>
-            <div class="card-kpi favoravel">
-                <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">1</div>
-                <div class="card-kpi-detalhe">com encerramento registrado</div>
-            </div>
-            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
-        <div class="alertas-grid">
-            
-            
-            <div class="coluna-alerta urgente">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🔴</span>
-                    <h4>Ação Urgente</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta atencao">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟡</span>
-                    <h4>Atenção</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta favoravel">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟢</span>
-                    <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
-                </div>
-                
-                
-                <div class="card-alerta" onclick="abrirModalProcesso('13719585')">
-                    <div class="card-alerta-numero">—</div>
-                    <div class="card-alerta-descricao">Processos Administrativos Público</div>
-                </div>
-                
-                
-                
-            </div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Distribuição</h3></div>
-        <div class="grade-graficos">
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Fase Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-fase-publico"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tribunal</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tribunal-publico"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tipo de Ação</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tipo-publico"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Status Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-status-publico"></canvas>
-                    
-                </div>
-            </div>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
-        <div class="timeline-wrap">
-            
-            <div class="timeline-vazia">Sem andamentos cadastrados nesta área.</div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
-        <div class="tabela-container">
-            <div class="tabela-controles">
-                <input type="search" class="pesquisa-input"
-                       placeholder="Buscar por número, parte ou ação"
-                       data-area="publico"
-                       oninput="aplicarFiltros('publico')">
-                <div class="filtros" data-area="publico">
-                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('publico', '', this)">Todos</button>
-                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('publico', 'conhecimento', this)">Conhecimento</button>
-                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('publico', 'execucao', this)">Execução</button>
-                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('publico', 'recursal', this)">Recursal</button>
-                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('publico', 'arquivados', this)">Arquivados</button>
-                </div>
-            </div>
-            <div class="tabela-wrap">
-                <table class="tabela-relacao" data-area="publico">
-                    <thead>
-                        <tr>
-                            <th onclick="ordenarTabela('publico', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'partes')">Partes <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'acao')">Ação <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('publico', 'fase')">Fase <span class="seta">⇅</span></th>
-                            <th>Último Andamento</th>
-                        </tr>
-                    </thead>
-                    <tbody id="tbody-publico">
-                        
-                        
-                        
-                        <tr data-id="13719585"
-                            data-fase-grupo="conhecimento"
-                            data-busca=" administrativo municipio de palmeiras de goias "
-                            onclick="abrirModalProcesso('13719585')">
-                            <td class="cnj-cell">—</td>
-                            <td class="partes-cell">
-                                <span class="cliente-side">MUNICIPIO DE PALMEIRAS DE GOIAS</span>
-                                
-                            </td>
-                            <td class="tribunal-cell">—</td>
-                            <td class="acao-cell">Administrativo</td>
-                            <td><span class="badge badge-fase-conhecimento">Processos Administrativos Público</span></td>
-                            <td class="ultimo-cell">
-                                
-                                <span class="vazio">Sem andamento recente</span>
-                                
-                            </td>
-                        </tr>
-                        
-                    </tbody>
-                </table>
-            </div>
-            <div class="relacao-rodape">
-                <span id="rodape-publico">Mostrando 1 de 1 processos da área</span>
             </div>
         </div>
     </section>
@@ -1541,15 +2439,16 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 08:03 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 11:46 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"13414414": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2024-04-03 00:00:00", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["PALMEIRAS DE GOI\u00c1S GO", "PARTIDO LIBERAL", "TAIS CARDOSO LOPES", "ZONA ELEITORAL DE PALMEIRAS DE GOI\u00c1S GO"], "process_date": "2024-08-01", "process_number": "0600170-62.2024.6.09.0020", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2024-06-02 00:00:00", "tribunal": "\u2014", "type": "ABUSO DE PODER POL\u00cdTICO / AUTORIDADE"}, "13719585": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-03-17 12:40:59", "fase_grupo": "conhecimento", "folder": "PALMEIRAS DE GOI\u00c1S", "movements_top5": [], "partes_adversarias": [], "process_date": "2026-03-17", "process_number": "\u2014", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "2026-03-17 12:58:50", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
+<script type="application/json" id="dados-processos-modal">{"13414414": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2024-04-03 00:00:00", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2024-11-18", "header": "TRE-GO", "title": "Transitado em Julgado em 16/11/2024"}, {"date": "2024-11-18", "header": "TRE-GO", "title": "Baixa Definitiva"}, {"date": "2024-11-18", "header": "TRE-GO", "title": "Arquivado Definitivamente"}, {"date": "2024-11-17", "header": "TRE-GO", "title": "Decorrido prazo de PARTIDO LIBERAL (PL) - PALMEIRAS DE GOI\u00c1S - GO em 16/11/2024 23:59."}, {"date": "2024-11-17", "header": "TRE-GO", "title": "Decorrido prazo de TAIS CARDOSO LOPES em 16/11/2024 23:59."}], "partes_adversarias": ["PALMEIRAS DE GOI\u00c1S GO", "PARTIDO LIBERAL", "TAIS CARDOSO LOPES", "ZONA ELEITORAL DE PALMEIRAS DE GOI\u00c1S GO"], "process_date": "2024-08-01", "process_number": "0600170-62.2024.6.09.0020", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2024-06-02 00:00:00", "tribunal": "\u2014", "type": "ABUSO DE PODER POL\u00cdTICO / AUTORIDADE"}, "13719585": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-03-17 12:40:59", "fase_grupo": "conhecimento", "folder": "PALMEIRAS DE GOI\u00c1S", "movements_top5": [], "partes_adversarias": [], "process_date": "2026-03-17", "process_number": "\u2014", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "2026-03-17 12:58:50", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}, "16285792": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-07-01 16:07:48", "fase_grupo": "arquivados", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": "2026-07-01", "process_number": "\u2014", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "ARQUIVADO/ENCERRADO", "status_closure": "", "tribunal": "\u2014", "type": "TCM"}, "16604432": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-07-14 15:27:23", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": "2026-07-03", "process_number": "\u2014", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "2026-08-27 11:24:39", "tribunal": "\u2014", "type": "TCM"}, "16605141": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-07-14 15:46:07", "fase_grupo": "arquivados", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": "2026-07-10", "process_number": "\u2014", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "ARQUIVADO/ENCERRADO", "status_closure": "2026-08-10 16:44:36", "tribunal": "\u2014", "type": "TCM"}, "16669503": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-07-16 17:17:37", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-10-23", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente \u00e0 Mov. Transitado em Julgado (20/10/2026 15:23:26))"}, {"date": "2026-10-20", "header": "TJGO", "title": "Transitado em Julgado - transitado em julgado no dia 20/10/2026"}, {"date": "2026-10-20", "header": "TJGO", "title": "Processo baixado \u00e0 origem/devolvido"}, {"date": "2026-10-20", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Wilian Fernandes Gomes (Referente \u00e0 Mov. Transitado em Julgado - 20/10/2026 15:23:26)"}, {"date": "2026-10-20", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Levy Miguel Dos Santos (Referente \u00e0 Mov. Transitado em Julgado - 20/10/2026 15:23:26)"}], "partes_adversarias": ["DANIEL PEREIRA DA SILVA", "EQUATORIAL GOI\u00c1S DISTRIBUIDORA DE ENERGIA S.A.", "GABRIEL GON\u00c7ALVES BORGES NETO", "GILSILON MOREIRA DA SILVA", "JOSE ORLANDO FORZANI", "LEVY MIGUEL DOS SANTOS", "RENATO MARIANO DE OLIVEIRA", "WILIAN FERNANDES GOMES"], "process_date": "2026-07-16", "process_number": "5429191-53.2020.8.09.0117", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "", "tribunal": "TJGO", "type": "A\u00c7\u00c3O ANULAT\u00d3RIA"}, "16766284": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-07-21 13:15:11", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": "2026-07-21", "process_number": "\u2014", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "AN\u00c1LISE DE RESULTADOS", "status_closure": "2026-08-26 14:40:20", "tribunal": "\u2014", "type": "TCM"}, "18679176": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-10-02 15:52:40", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-12-16", "header": "TJGO", "title": "Transitado em Julgado - CERTID\u00c3O DE TRANSITO EM JULGADO 15/12/2026"}, {"date": "2026-12-16", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2026-10-23", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Automaticamente para Minist\u00e9rio P\u00fablico (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e Conhecimento em Parte e N\u00e3o-Provimento ou Denega\u00e7\u00e3o (11/10/2026 15:00:45))"}, {"date": "2026-10-16", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por (Polo Ativo) JAKELINY DE SOUSA AMARAL (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e Conhecimento em Parte e N\u00e3o-Provimento ou Denega\u00e7\u00e3o (11/10/2026 15:00:45))"}, {"date": "2026-10-14", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por R\u00fabian Corr\u00eaa Coutinho (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e Conhecimento em Parte e N\u00e3o-Provimento ou Denega\u00e7\u00e3o (11/10/2026 15:00:45))"}], "partes_adversarias": ["MINISTERIO PUBLICO DO ESTADO DE GOIAS"], "process_date": "2026-09-30", "process_number": "5985111-42.2026.8.09.0117", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "", "tribunal": "TJGO", "type": "AGRAVO DE INSTRUMENTO"}, "18973805": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-10-20 11:55:12", "fase_grupo": "recursal", "folder": "", "movements_top5": [{"date": "2026-12-10", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por R\u00fabian Corr\u00eaa Coutinho (Referente \u00e0 Mov. Pauta -\u003e Inclus\u00e3o em Pauta de Sess\u00e3o -\u003e Para Julgamento (09/12/2026 14:13:53))"}, {"date": "2026-12-10", "header": "TJGO", "title": "Habilita\u00e7\u00e3o Respons\u00e1vel - Promotor Respons\u00e1vel Habilitado: Flavian Cristiane Viga da Silveira"}, {"date": "2026-12-10", "header": "TJGO", "title": "Desabilita\u00e7\u00e3o de Respons\u00e1vel - Promotor Respons\u00e1vel Desabilitado: Cyro Terra Peres"}, {"date": "2026-12-09", "header": "TJGO", "title": "Pauta -\u003e Inclus\u00e3o em Pauta de Sess\u00e3o -\u003e Para Julgamento - (Sess\u00e3o do dia 01/02/2027 10:00:00 (Virtual) - PROCESSO C\u00cdVEL E DO TRABALHO -\u003e Recursos -\u003e Agravos -\u003e Agravo Interno C\u00edvel - Cabe Pedido de Sustenta\u00e7\u00e3o Oral )"}, {"date": "2026-12-09", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente \u00e0 Mov. Pauta -\u003e Inclus\u00e3o em Pauta de Sess\u00e3o -\u003e Para Julgamento - 09/12/2026 14:13:53)"}], "partes_adversarias": ["OSVALDO CASSIANO DE FARIA", "MINIST\u00c9RIO P\u00daBLICO DO ESTADO DE GOI\u00c1S"], "process_date": "2026-10-07", "process_number": "6012204-77.2026.8.09.0117", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "AGUARDANDO JULGAMENTO DO RECURSO", "status_closure": "", "tribunal": "TJGO", "type": "AGRAVO DE INSTRUMENTO"}, "19051339": {"cliente_name": "MUNICIPIO DE PALMEIRAS DE GOIAS", "created_at": "2026-10-23 11:07:17", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-11-09", "header": "TJGO", "title": "Certid\u00e3o Expedida - CERTID\u00c3O DE MANIFESTA\u00c7\u00c3O E CONCLUS\u00c3O"}, {"date": "2026-11-09", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-11-06", "header": "TJGO", "title": "Juntada de Documento - Of\u00edcio Comunicat\u00f3rio"}, {"date": "2026-10-28", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente \u00e0 Mov. Certid\u00e3o Expedida (20/10/2026 10:47:27))"}, {"date": "2026-10-23", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o"}], "partes_adversarias": ["OSVALDO CASSIANO DE FARIA", "GOIAS MP PROCURADORIA GERAL DE JUSTI\u00c7A"], "process_date": "2026-09-09", "process_number": "5859318-93.2026.8.09.0117", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "AGUARDANDO JULGAMENTO", "status_closure": "", "tribunal": "TJGO", "type": "A\u00c7\u00c3O CIVIL DE IMPROBIDADE ADMINISTRATIVA"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"eleitoral": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Abuso De Poder Pol\u00edtico / Autoridade"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}},
-"publico": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Administrativo"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}}
+"publico": {"fase": {"colors": ["#2874a6", "#6c3483"], "data": [5, 2], "labels": ["Conhecimento", "Arquivados"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [3, 4], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [4, 1, 1, 1], "labels": ["Tcm", "Administrativo", "A\u00e7\u00e3o Anulat\u00f3ria", "Agravo De Instrumento"]}, "tribunal": {"data": [5, 2], "labels": ["\u2014", "TJGO"]}},
+"civel": {"fase": {"colors": ["#2874a6", "#884ea0"], "data": [1, 1], "labels": ["Conhecimento", "Recursal"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [2, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Agravo De Instrumento", "A\u00e7\u00e3o Civil De Improbidade Administrativa"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
+"eleitoral": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Abuso De Poder Pol\u00edtico / Autoridade"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}}
 }</script>
 
 <script>

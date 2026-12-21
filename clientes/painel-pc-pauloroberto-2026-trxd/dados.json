@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:24:53-03:00",
-    "gerado_em_humano": "28/06/2026 08:24",
+    "gerado_em": "2026-12-21T12:16:57-03:00",
+    "gerado_em_humano": "21/12/2026 12:16",
     "slug_url": "painel-pc-pauloroberto-2026-trxd",
     "departamento": "direito_criminal"
   },
@@ -18,15 +18,66 @@
       "process_number": "5593859-45.2025.8.09.0156",
       "protocol_number": null,
       "folder": "3875",
-      "stage": "ELABORAÇÃO DE CÁLCULO",
-      "step": "EXECUÇÃO/COBRANÇA",
+      "stage": "AGUARDANDO JULGAMENTO DO RECURSO",
+      "step": "RECURSAL",
       "type": "CUMPRIMENTO DE SENTENÇA",
       "group": "CÍVEL",
       "status_closure": "2025-11-11 00:00:00",
       "created_at": "2025-11-11 00:00:00",
       "process_date": "2025-07-28",
       "responsible": "MYREYA ALVES DOS SANTOS",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Decisão -> Outras Decisões - Prosseguimento do cumprimento de sentença."
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valtenir Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valdomiro Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Paulo Roberto Barbosa Silva (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valtenir Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 21:19:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valdomiro Goncalves Da Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 21:19:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Paulo Roberto Barbosa Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 21:19:35))"
+        },
+        {
+          "date": "2026-12-02",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-12-01",
+          "header": "TJGO",
+          "title": "Transitado em Julgado"
+        },
+        {
+          "date": "2026-12-01",
+          "header": "TJGO",
+          "title": "Autos Devolvidos da Instância Superior"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "Parte sob sigilo legal"
@@ -35,7 +86,7 @@
           "name": "Parte sob sigilo legal"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "recursal",
       "tribunal": "TJGO"
     },
     {
@@ -55,32 +106,12 @@
         {
           "date": "2025-07-07",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-07-07",
-          "header": "TJGO",
           "title": "Transitado em Julgado"
         },
         {
           "date": "2025-07-07",
           "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2025-07-07",
-          "header": "TJGO",
-          "title": "Transitado em Julgado -"
-        },
-        {
-          "date": "2025-07-03",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valtenir Goncalves Da Silva (Referente à Mov. Decisão -> Indeferimento (02/07/2025 15:58:32))"
-        },
-        {
-          "date": "2025-07-03",
-          "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Varjão - Promotoria dos Juizados (Referente à Mov. Decisão -> Indeferimento - 02/07/2025 15:58:32)"
         },
         {
           "date": "2025-07-03",
@@ -90,17 +121,37 @@
         {
           "date": "2025-07-03",
           "header": "TJGO",
-          "title": "Juntada -> Petição"
+          "title": "Intimação Expedida - On-line para Varjão - Promotoria dos Juizados (Referente à Mov. Decisão -> Indeferimento - 02/07/2025 15:58:32)"
         },
         {
           "date": "2025-07-03",
           "header": "TJGO",
-          "title": "Juntada -> Petição -"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valtenir Goncalves Da Silva (Referente à Mov. Decisão -> Indeferimento (02/07/2025 15:58:32))"
         },
         {
           "date": "2025-07-03",
           "header": "TJGO",
           "title": "Intimação Lida - Por PAULO DE THARSO BRONDI DE PAULA RODRIGUES (Referente à Mov. Decisão -> Indeferimento (02/07/2025 15:58:32))"
+        },
+        {
+          "date": "2025-07-03",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
+        {
+          "date": "2025-07-02",
+          "header": "TJGO",
+          "title": "Decisão -> Indeferimento"
+        },
+        {
+          "date": "2025-06-09",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por PAULO DE THARSO BRONDI DE PAULA RODRIGUES (Referente à Mov. Juntada -> Petição (30/05/2025 17:16:29))"
+        },
+        {
+          "date": "2025-06-09",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
         }
       ],
       "partes_adversarias": [
@@ -113,15 +164,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 2,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-06-09"
+    "ultima_data": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:21:52-03:00",
-    "gerado_em_humano": "28/06/2026 08:21",
+    "gerado_em": "2026-12-21T12:13:34-03:00",
+    "gerado_em_humano": "21/12/2026 12:13",
     "slug_url": "painel-pc-maidalcione-2026-h38g",
     "departamento": "direito_criminal"
   },
@@ -28,9 +28,34 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
-          "date": "2026-05-25",
+          "date": "2026-10-22",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Ato Ordinatório (25/05/2026 11:19:46))"
+          "title": "Decorrido Prazo - para Maid Alcione Macedo E Silva Faria em 29/09/2026 23:59:59 (Referente à Mov. Certidão Expedida (18/09/2026 14:30:48))"
+        },
+        {
+          "date": "2026-10-22",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Maid Alcione Macedo E Silva Faria em 19/06/2026 23:59:59 (Referente à Mov. Ato Ordinatório (25/05/2026 11:19:46))"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Certidão Expedida - PROVIDENCIAR ANDAMENTO DO FEITO"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria - Polo Ativo (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Certidão Expedida (18/09/2026 14:30:48))"
         },
         {
           "date": "2026-05-25",
@@ -43,42 +68,96 @@
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
         },
         {
-          "date": "2026-04-09",
+          "date": "2026-05-25",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (CNJ:15164) - )"
-        },
-        {
-          "date": "2026-04-09",
-          "header": "TJGO",
-          "title": "Decisão -> Não Acolhimento de Embargos de Declaração -"
-        },
-        {
-          "date": "2026-04-09",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Facebook Servicos Online Do Brasil Ltda. (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (09/04/2026 10:04:00))"
-        },
-        {
-          "date": "2026-04-09",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (09/04/2026 10:04:00))"
-        },
-        {
-          "date": "2026-04-09",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de FSOBL (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (CNJ:15164) - )"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Ato Ordinatório (25/05/2026 11:19:46))"
         },
         {
           "date": "2026-04-09",
           "header": "TJGO",
           "title": "Decisão -> Não Acolhimento de Embargos de Declaração"
-        },
-        {
-          "date": "2026-01-26",
-          "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
         }
       ],
       "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 19131635,
+      "process_number": "5047362-16.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "DIFAMAÇÃO E INJÚRIA",
+      "group": "CRIMINAL",
+      "status_closure": null,
+      "created_at": "2026-10-27 13:45:15",
+      "process_date": "2026-01-21",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-11-16",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - JULGAMENTO ANTECIPADO"
+        },
+        {
+          "date": "2026-10-27",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Impugnação - Impugnação às contestações"
+        },
+        {
+          "date": "2026-10-07",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Procuração/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO"
+        },
+        {
+          "date": "2026-10-07",
+          "header": "TJGO",
+          "title": "Habilitação Admitida pela Serventia - Advogado Habilitado: SOFIA ROCHA RAMOS - Parte: Maid Alcione Macedo E Silva Faria (Polo Ativo)"
+        },
+        {
+          "date": "2026-09-24",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Maid Alcione Macedo E Silva Faria em 23/09/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (04/09/2026 11:02:16))"
+        },
+        {
+          "date": "2026-09-24",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DESPACHO"
+        },
+        {
+          "date": "2026-09-04",
+          "header": "TJGO",
+          "title": "Despacho -> Mero Expediente"
+        },
+        {
+          "date": "2026-09-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria - Polo Ativo (Referente à Mov. Despacho -> Mero Expediente - 04/09/2026 11:02:16)"
+        },
+        {
+          "date": "2026-09-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Despacho -> Mero Expediente (04/09/2026 11:02:16))"
+        },
+        {
+          "date": "2026-06-08",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Contestação - CONTESTAÇÃO COM PEDIDO DE EXTINÇÃO DO FEITO"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        },
+        {
+          "name": "Parte sob sigilo legal"
+        },
         {
           "name": "Parte sob sigilo legal"
         }

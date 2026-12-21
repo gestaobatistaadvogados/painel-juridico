@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:38:08-03:00",
-    "gerado_em_humano": "28/06/2026 07:38",
+    "gerado_em": "2026-12-21T11:15:44-03:00",
+    "gerado_em_humano": "21/12/2026 11:15",
     "slug_url": "painel-mybroker-2026-vox2",
     "departamento": "direito_imobiliario"
   },
@@ -25,57 +25,57 @@
       "status_closure": "2026-03-12 10:52:18",
       "created_at": "2026-02-05 08:58:12",
       "process_date": null,
-      "responsible": "MATEUS TRAVASSOS DE AMORIM ARAUJO",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
-          "date": "2026-06-19",
+          "date": "2026-12-16",
           "header": "TJGO",
-          "title": "Juntada de Documento - Devolução Central Sisbajud - Penhora integral - Com transferência"
+          "title": "Juntada -> Petição - Petição Interlocutória"
         },
         {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Walkiria Gonçalves Ferreira (Referente à Mov. Juntada de Documento (19/06/2026 08:50:05))"
-        },
-        {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária Ltdame (Referente à Mov. Juntada de Documento (19/06/2026 08:50:05))"
-        },
-        {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Incorporadora Spe 11 Padre Pereira Goiânia (Referente à Mov. Juntada de Documento (19/06/2026 08:50:05))"
-        },
-        {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Walkiria Gonçalves Ferreira (Referente à Mov. Juntada de Documento - 19/06/2026 08:50:05)"
-        },
-        {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltdame (Referente à Mov. Juntada de Documento - 19/06/2026 08:50:05)"
-        },
-        {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Incorporadora Spe 11 Padre Pereira Goiânia (Referente à Mov. Juntada de Documento - 19/06/2026 08:50:05)"
-        },
-        {
-          "date": "2026-06-19",
-          "header": "TJGO",
-          "title": "Troca de Responsável - Troca de Responsável - Proad 202605000744740 Novo responsável: PAULO ROBERTO PALUDO"
-        },
-        {
-          "date": "2026-05-28",
+          "date": "2026-12-07",
           "header": "TJGO",
           "title": "Juntada -> Petição - MANIFESTAÇÃO"
         },
         {
-          "date": "2026-05-27",
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Certidão Expedida - Regularizar a representação processual (sociedade de advogados)"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Walkiria Gonçalves Ferreira (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-11-26",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltdame (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Incorporadora Spe 11 Padre Pereira Goiânia (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Walkiria Gonçalves Ferreira (Referente à Mov. Certidão Expedida (26/11/2026 10:15:53))"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária Ltdame (Referente à Mov. Certidão Expedida (26/11/2026 10:15:53))"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Incorporadora Spe 11 Padre Pereira Goiânia (Referente à Mov. Certidão Expedida (26/11/2026 10:15:53))"
+        },
+        {
+          "date": "2026-11-25",
+          "header": "TJGO",
+          "title": "Decisão -> Outras Decisões"
         }
       ],
       "partes_adversarias": [
@@ -94,15 +94,25 @@
       "process_number": "5480281-31.2025.8.09.0051",
       "protocol_number": null,
       "folder": null,
-      "stage": "RECURSO PROTOCOLADO/INICIADO",
-      "step": "RECURSAL",
-      "type": "AÇÃO REVISIONAL DE DÉBITO",
-      "group": "IMOBILIÁRIO",
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "AÇÃO DE INDENIZAÇÃO POR DANOS MORAIS",
+      "group": "PRIVADO",
       "status_closure": null,
       "created_at": "2026-02-05 10:26:19",
       "process_date": null,
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
+        {
+          "date": "2026-06-25",
+          "header": "TJGO",
+          "title": "Alvará Entregue - (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (18/06/2026 16:25:04))"
+        },
+        {
+          "date": "2026-06-25",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
         {
           "date": "2026-06-24",
           "header": "TJGO",
@@ -116,22 +126,7 @@
         {
           "date": "2026-06-18",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (CNJ:196) - )"
-        },
-        {
-          "date": "2026-06-18",
-          "header": "TJGO",
           "title": "Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença - Extinção por pagamento l Expedir alvarás l Arquivar"
-        },
-        {
-          "date": "2026-06-18",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Rafael Goncalves Santana Borges (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (CNJ:196) - )"
-        },
-        {
-          "date": "2026-06-18",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Rafael Goncalves Santana Borges (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (18/06/2026 16:25:04))"
         },
         {
           "date": "2026-06-18",
@@ -141,7 +136,12 @@
         {
           "date": "2026-06-18",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (18/06/2026 16:25:04))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Rafael Goncalves Santana Borges (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (CNJ:196) - )"
+        },
+        {
+          "date": "2026-06-18",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (CNJ:196) - )"
         },
         {
           "date": "2026-06-18",
@@ -149,9 +149,9 @@
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Crisley Donizete Da Silva (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (18/06/2026 16:25:04))"
         },
         {
-          "date": "2026-05-08",
+          "date": "2026-06-18",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Rafael Goncalves Santana Borges (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (18/06/2026 16:25:04))"
         }
       ],
       "partes_adversarias": [
@@ -159,7 +159,7 @@
           "name": "CRISLEY DONIZETE DA SILVA"
         }
       ],
-      "fase_grupo": "recursal",
+      "fase_grupo": "arquivados",
       "tribunal": "TJGO"
     },
     {
@@ -177,54 +177,54 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
-          "date": "2026-06-02",
+          "date": "2026-12-02",
           "header": "TJGO",
-          "title": "Ato Ordinatório - PEDIDO CACE"
+          "title": "Autos Conclusos - P/ DECISÃO"
         },
         {
-          "date": "2026-05-22",
+          "date": "2026-10-23",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Pagamento guia custas do Ato de Constrição"
+          "title": "Juntada -> Petição - petição"
         },
         {
-          "date": "2026-05-04",
+          "date": "2026-10-22",
           "header": "TJGO",
-          "title": "Ato Ordinatório - PARA A PARTE AUTORA COMPROVAR O PAGAMENTO DAS CUSTAS PARA PESQUISA"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Mandado Não Cumprido - 18/10/2026 16:48:27)"
         },
         {
-          "date": "2026-05-04",
+          "date": "2026-10-22",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME - Polo Ativo (Referente à Mov. Despacho -> Mero Expediente - 29/04/2026 17:18:55)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Mandado Não Cumprido (18/10/2026 16:48:27))"
         },
         {
-          "date": "2026-05-04",
+          "date": "2026-10-18",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Despacho -> Mero Expediente (29/04/2026 17:18:55))"
+          "title": "Mandado Não Cumprido - Para FIANZA CAUÇÃO S.A. (Mandado nº 8299158 / Referente à Mov. Juntada -> Petição (13/07/2026 17:33:51))"
         },
         {
-          "date": "2026-04-29",
+          "date": "2026-09-02",
           "header": "TJGO",
-          "title": "Despacho -> Mero Expediente -"
+          "title": "Mandado Expedido - Para Aparecida de Goiânia - Central de Mandados (Mandado nº 8299158 / Para: FIANZA CAUÇÃO S.A.)"
         },
         {
-          "date": "2026-04-29",
+          "date": "2026-08-27",
           "header": "TJGO",
-          "title": "Despacho -> Mero Expediente"
+          "title": "Juntada -> Petição - GUIA + BOLETO"
         },
         {
-          "date": "2026-03-16",
+          "date": "2026-08-21",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DESPACHO"
+          "title": "Ato Ordinatório - CEM - Intimação para pagar guia de locomoção complementar"
         },
         {
-          "date": "2026-03-05",
-          "header": "TJGO",
-          "title": "Juntada -> Petição - Manifestação"
-        },
-        {
-          "date": "2026-02-27",
+          "date": "2026-08-21",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME - Polo Ativo (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
+        },
+        {
+          "date": "2026-08-21",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Ato Ordinatório (21/08/2026 11:42:42))"
         }
       ],
       "partes_adversarias": [
@@ -250,54 +250,54 @@
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
-          "date": "2026-06-23",
+          "date": "2026-11-11",
           "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença - homologa acordo."
+          "title": "Cálculo de Custas"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-11-03",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (CNJ:14099) - )"
+          "title": "Processo Arquivado"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de TS3 PARTICIPAÇÕES E EMPREENDIMENTOS LTDA (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (CNJ:14099) - )"
+          "title": "Decorrido Prazo - para Valério De Faria Machado em 20/10/2026 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (24/09/2026 18:08:54))"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valério De Faria Machado (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (CNJ:14099) - )"
+          "title": "Decorrido Prazo - para Alessandra Soares Araújo Machado em 20/10/2026 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (24/09/2026 18:08:54))"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (23/06/2026 09:47:12))"
+          "title": "Decorrido Prazo - para TS3 PARTICIPAÇÕES E EMPREENDIMENTOS LTDA em 20/10/2026 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (24/09/2026 18:08:54))"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de TS3 PARTICIPAÇÕES E EMPREENDIMENTOS LTDA (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (23/06/2026 09:47:12))"
+          "title": "Certidão Expedida - Certidão - Trânsito em Julgado"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Valério De Faria Machado (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (23/06/2026 09:47:12))"
+          "title": "Certidão Expedida - *CCSC - Arquivamento - serventia de origem - Custas Finais"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Alessandra Soares Araújo Machado (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (23/06/2026 09:47:12))"
+          "title": "Diligência Concluída – Processo Devolvido - Goiânia - 5ª UPJ Varas Cíveis: 12ª, 20ª, 21ª, 22ª, 23ª e 25ª (Retornado para: LÍLIA MARIA DE SOUZA)"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-09-24",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Alessandra Soares Araújo Machado (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (CNJ:14099) - )"
+          "title": "Decorrido Prazo - para Valério De Faria Machado em 21/09/2026 23:59:59 (Referente à Mov. Ato Ordinatório (10/09/2026 08:26:35))"
         },
         {
-          "date": "2026-06-22",
+          "date": "2026-09-24",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Decorrido Prazo - para Alessandra Soares Araújo Machado em 21/09/2026 23:59:59 (Referente à Mov. Ato Ordinatório (10/09/2026 08:26:35))"
         }
       ],
       "partes_adversarias": [
@@ -321,7 +321,58 @@
       "created_at": "2026-02-11 12:08:46",
       "process_date": "2025-04-03",
       "responsible": "LUCAS MARINHO DA SILVA",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2026-04-16",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Hugo Queiroz Alves em 14/04/2026 23:59:59 (Referente à Mov. Juntada -> Petição (30/03/2026 11:04:02))"
+        },
+        {
+          "date": "2026-04-16",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
+          "date": "2026-04-10",
+          "header": "TJGO",
+          "title": "Intimação Lida - Para (Polo Passivo) BIL (Referente à Mov. Decisão -> Outras Decisões (18/03/2026 20:25:32))"
+        },
+        {
+          "date": "2026-04-04",
+          "header": "TJGO",
+          "title": "Intimação Lida - Para (Polo Passivo) Fabricio De Deus Calaca (Referente à Mov. Decisão -> Outras Decisões (18/03/2026 20:25:32))"
+        },
+        {
+          "date": "2026-03-31",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Hugo Queiroz Alves - Polo Ativo (Referente à Mov. Juntada -> Petição - 30/03/2026 11:04:02)"
+        },
+        {
+          "date": "2026-03-31",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Hugo Queiroz Alves (Referente à Mov. Juntada -> Petição (30/03/2026 11:04:02))"
+        },
+        {
+          "date": "2026-03-30",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Manifestação"
+        },
+        {
+          "date": "2026-03-24",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Para (Polo Passivo) BIL - Código de Rastreamento Correios: YH096630748BR idPendenciaCorreios109787655432015873960904228idPendenciaCorreios"
+        },
+        {
+          "date": "2026-03-24",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Para (Polo Passivo) Fabricio De Deus Calaca - Código de Rastreamento Correios: YH096630751BR idPendenciaCorreios109687605432015873960904223idPendenciaCorreios"
+        },
+        {
+          "date": "2026-03-18",
+          "header": "TJGO",
+          "title": "Decisão -> Outras Decisões - Cumprir ob. fazer 2 dias - multa R$ 200,00"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "HUGO QUEIROZ ALVES"
@@ -399,22 +450,17 @@
         {
           "date": "2026-04-30",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2026-04-30",
-          "header": "TJGO",
           "title": "Processo Arquivado"
         },
         {
           "date": "2026-04-24",
           "header": "TJGO",
-          "title": "Diligência Concluída  Processo Devolvido - Goiânia - 5ª UPJ Varas Cíveis: 12ª, 20ª, 21ª, 22ª, 23ª e 25ª (Retornado para: Cristian Battaglia de Medeiros)"
+          "title": "Ato Ordinatório - *CCSC - Arquivamento - serventia de origem - Custas Finais"
         },
         {
           "date": "2026-04-24",
           "header": "TJGO",
-          "title": "Ato Ordinatório - *CCSC - Arquivamento - serventia de origem - Custas Finais"
+          "title": "Diligência Concluída – Processo Devolvido - Goiânia - 5ª UPJ Varas Cíveis: 12ª, 20ª, 21ª, 22ª, 23ª e 25ª (Retornado para: Cristian Battaglia de Medeiros)"
         },
         {
           "date": "2026-04-13",
@@ -424,12 +470,12 @@
         {
           "date": "2026-04-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Spe Praça T-19 Incorporações Imobiliárias LTDA. (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (09/04/2026 23:33:32))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária LTDA. (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (09/04/2026 23:33:32))"
         },
         {
           "date": "2026-04-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária LTDA. (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (09/04/2026 23:33:32))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Spe Praça T-19 Incorporações Imobiliárias LTDA. (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (09/04/2026 23:33:32))"
         },
         {
           "date": "2026-04-10",
@@ -440,6 +486,11 @@
           "date": "2026-04-10",
           "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Humanae Incorporadora LTDA. (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (09/04/2026 23:33:32))"
+        },
+        {
+          "date": "2026-04-10",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Marta Silva De Oliveira (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (09/04/2026 23:33:32))"
         }
       ],
       "partes_adversarias": [
@@ -455,64 +506,64 @@
       "process_number": "5238538-59.2024.8.09.0051",
       "protocol_number": null,
       "folder": null,
-      "stage": "ELABORAÇÃO DE CÁLCULO",
-      "step": "EXECUÇÃO/COBRANÇA",
-      "type": "AÇÃO DE EXECUÇÃO DE SENTENÇA ARBITRAL",
-      "group": "IMOBILIÁRIO",
+      "stage": "DESABILITADO - NÃO É MAIS CLIENTE",
+      "step": "ARQUIVAMENTO",
+      "type": "EXECUÇÃO DE TÍTULO EXTRAJUDICIAL",
+      "group": "PRIVADO",
       "status_closure": null,
       "created_at": "2026-02-25 11:55:59",
       "process_date": null,
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
-          "date": "2026-06-15",
+          "date": "2026-12-01",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Rita Maria Cavalcanti Daher (Referente à Mov. Juntada -> Petição - 27/05/2026 14:09:05)"
+          "title": "Processo Arquivado"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Juliana D Orville Daher Ferreira (Referente à Mov. Juntada -> Petição - 27/05/2026 14:09:05)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Rita Maria Cavalcanti Daher (Referente à Mov. Juntada -> Petição (27/05/2026 14:09:05))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Miriam Seir Rogerio Carmanhan (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Paulo Roberto Daher (Referente à Mov. Juntada -> Petição - 27/05/2026 14:09:05)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Paulo Cesar Magalhaes Ferreira (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Paulo Cesar Magalhaes Ferreira (Referente à Mov. Juntada -> Petição - 27/05/2026 14:09:05)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Juliana D Orville Daher Ferreira (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Miriam Seir Rogerio Carmanhan (Referente à Mov. Juntada -> Petição - 27/05/2026 14:09:05)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Paulo Roberto Daher (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Paulo Roberto Daher Junior (Referente à Mov. Juntada -> Petição - 27/05/2026 14:09:05)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Rita Maria Cavalcanti Daher (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Miriam Seir Rogerio Carmanhan (Referente à Mov. Juntada -> Petição (27/05/2026 14:09:05))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Paulo Roberto Daher Junior (Referente à Mov. Juntada de Documento (28/10/2026 17:53:14))"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-28",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Juliana D Orville Daher Ferreira (Referente à Mov. Juntada -> Petição (27/05/2026 14:09:05))"
+          "title": "Juntada de Documento - Juntada de extratos do SISBAJUD"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-10-28",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Paulo Roberto Daher Junior (Referente à Mov. Juntada -> Petição (27/05/2026 14:09:05))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Juntada de Documento - 28/10/2026 17:53:14)"
         }
       ],
       "partes_adversarias": [
@@ -1033,57 +1084,57 @@
       "status_closure": "2024-12-26 00:00:00",
       "created_at": "2024-12-26 00:00:00",
       "process_date": "2024-12-09",
-      "responsible": "MATEUS TRAVASSOS DE AMORIM ARAUJO",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
-          "date": "2026-06-24",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de DENER RODRIGUES DE SOUZA (Referente à Mov. Ato Ordinatório (24/06/2026 16:40:02))"
+          "title": "Despacho -> Mero Expediente"
         },
         {
-          "date": "2026-06-24",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Ato Ordinatório - ATO_ORDINATÓRIO"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de DENER RODRIGUES DE SOUZA - Polo Ativo (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
         },
         {
-          "date": "2026-06-24",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de DENER RODRIGUES DE SOUZA - Polo Ativo (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de DENER RODRIGUES DE SOUZA (Referente à Mov. Despacho -> Mero Expediente (10/12/2026 13:31:18))"
         },
         {
-          "date": "2026-06-22",
+          "date": "2026-12-02",
           "header": "TJGO",
-          "title": "Ato Ordinatório - LINK E ORIENTAÇÕES AUDIÊNCIA ZOOM"
+          "title": "Juntada -> Petição -> Pedido de reconsideração - Pedido de Reconsideração"
         },
         {
-          "date": "2026-06-20",
+          "date": "2026-11-30",
           "header": "TJGO",
-          "title": "Citação Não Efetivada - (Referente à Mov. Ato Ordinatório (08/05/2026 12:52:18))"
+          "title": "Decorrido Prazo - para DENER RODRIGUES DE SOUZA em 27/11/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (17/11/2026 18:22:31))"
         },
         {
-          "date": "2026-06-20",
+          "date": "2026-11-30",
           "header": "TJGO",
-          "title": "Citação Não Efetivada - (Referente à Mov. Ato Ordinatório (08/05/2026 12:52:18))"
+          "title": "Autos Conclusos - P/ DECISÃO"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIARIA LTDA (Referente à Mov. AUDIÃNCIA DE CONCILIAÃÃO CEJUSC MARCADA)"
+          "title": "Audiência de Conciliação Cejusc - Realizada sem Acordo - 17/11/2026 17:00"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-11-17",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de DENER RODRIGUES DE SOUZA (Referente à Mov. Audiência de Conciliação Cejusc (18/06/2026 17:05:47))"
+          "title": "Despacho -> Mero Expediente"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-11-17",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIARIA LTDA (Referente à Mov. Audiência de Conciliação Cejusc (18/06/2026 17:05:47))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de DENER RODRIGUES DE SOUZA - Polo Ativo (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-11-17",
           "header": "TJGO",
-          "title": "Audiência de Conciliação Cejusc - (Agendada para 06/08/2026 16:00:00)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de DENER RODRIGUES DE SOUZA (Referente à Mov. Despacho -> Mero Expediente (17/11/2026 18:22:31))"
         }
       ],
       "partes_adversarias": [
@@ -1139,22 +1190,12 @@
         {
           "date": "2025-01-15",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-01-15",
-          "header": "TJGO",
           "title": "Transitado em Julgado - Em 10/01/2025."
         },
         {
           "date": "2025-01-15",
           "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2025-01-10",
-          "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Homologação de Transação -"
         },
         {
           "date": "2025-01-10",
@@ -1179,12 +1220,22 @@
         {
           "date": "2024-12-16",
           "header": "TJGO",
-          "title": "Decisão -> Não Conhecimento de Embargos de Declaração -"
+          "title": "Decisão -> Não Conhecimento de Embargos de Declaração"
         },
         {
           "date": "2024-12-16",
           "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária Ltda-me (Referente à Mov. Decisão -> Não Conhecimento de Embargos de Declaração (CNJ:15409) - )"
+        },
+        {
+          "date": "2024-12-09",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2024-12-05",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Embargos de Declaração"
         }
       ],
       "partes_adversarias": [
@@ -1244,8 +1295,8 @@
       "process_number": "5270070-56.2021.8.09.0051",
       "protocol_number": null,
       "folder": "603",
-      "stage": "RECURSO PROTOCOLADO/INICIADO",
-      "step": "RECURSAL",
+      "stage": "DESABILITADO - NÃO É MAIS CLIENTE",
+      "step": "ARQUIVAMENTO",
       "type": "RESCISÃO / RESOLUÇÃO",
       "group": "CÍVEL",
       "status_closure": "2024-03-11 00:00:00",
@@ -1254,54 +1305,54 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
-          "date": "2026-03-25",
+          "date": "2026-12-17",
           "header": "TJGO",
-          "title": "Autos Conclusos -"
+          "title": "Juntada -> Petição - Manifestação Ev 224 229"
         },
         {
-          "date": "2026-03-25",
+          "date": "2026-12-17",
           "header": "TJGO",
-          "title": "Autos Conclusos"
+          "title": "Juntada -> Petição - Manifestação Ev 209 e 213"
         },
         {
-          "date": "2026-03-17",
+          "date": "2026-12-11",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Pedido de prestação de contas + cumprimento de sentença"
+          "title": "Juntada -> Petição - Alvará"
         },
         {
-          "date": "2026-03-07",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Helga Stein (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+          "title": "Juntada de Documento - comprovante de extrato BB"
         },
         {
-          "date": "2026-03-07",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Helga Stein (Referente à Mov. Decisão -> Outras Decisões (07/03/2026 00:40:22))"
+          "title": "Ato Ordinatório - intimar partes valor divergente"
         },
         {
-          "date": "2026-03-07",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Decisão -> Outras Decisões - adequação do pedido de cumprimento de sentença"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Helga Stein (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
         },
         {
-          "date": "2025-11-25",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Autos Conclusos -"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
         },
         {
-          "date": "2025-11-17",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Diligência Concluída  Processo Devolvido - Goiânia - 4ª UPJ Varas Cíveis e Ambientais: 13ª, 14ª, 15ª e 16ª (Retornado para: VIVIANE ATALLAH)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Helga Stein (Referente à Mov. Ato Ordinatório (10/12/2026 10:37:27))"
         },
         {
-          "date": "2025-10-27",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Helga Stein (Referente à Mov. Decisão -> Determinação -> Devolução dos autos à origem (CNJ:12472) - )"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Ato Ordinatório (10/12/2026 10:37:27))"
         },
         {
-          "date": "2025-10-27",
+          "date": "2026-12-09",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Helga Stein (Referente à Mov. Decisão -> Determinação -> Devolução dos autos à origem (27/10/2025 15:56:30))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Juntada -> Petição - 10/08/2026 18:04:50)"
         }
       ],
       "partes_adversarias": [
@@ -1309,7 +1360,7 @@
           "name": "HELGA STEIN"
         }
       ],
-      "fase_grupo": "recursal",
+      "fase_grupo": "conhecimento",
       "tribunal": "TJGO"
     },
     {
@@ -1373,22 +1424,12 @@
         {
           "date": "2025-01-10",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-01-10",
-          "header": "TJGO",
           "title": "Transitado em Julgado - 19.12.2024 - TRÂNSITO- ARQUIVAMENTO/PETICIONAMENTO NORMAL"
         },
         {
           "date": "2025-01-10",
           "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2024-12-04",
-          "header": "TJGO",
-          "title": "Movimentação Bloqueada -"
         },
         {
           "date": "2024-12-04",
@@ -1403,22 +1444,32 @@
         {
           "date": "2024-11-26",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de BIL - Polo Ativo (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Procedência em Parte (CNJ:221) - )"
-        },
-        {
-          "date": "2024-11-26",
-          "header": "TJGO",
           "title": "Julgamento -> Com Resolução do Mérito -> Procedência em Parte"
         },
         {
           "date": "2024-11-26",
           "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Procedência em Parte -"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de BIL - Polo Ativo (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Procedência em Parte (CNJ:221) - )"
+        },
+        {
+          "date": "2024-10-29",
+          "header": "TJGO",
+          "title": "Certidão Expedida - Prazo decorrido in albis p/ Mybroker Gold Imobiliaria"
         },
         {
           "date": "2024-10-29",
           "header": "TJGO",
           "title": "Autos Conclusos - P/ SENTENÇA"
+        },
+        {
+          "date": "2024-10-02",
+          "header": "TJGO",
+          "title": "Citação Efetivada - Citação EFETIVADA (WhatsApp) Requerido"
+        },
+        {
+          "date": "2024-09-23",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Petição Interlocutoria"
         }
       ],
       "partes_adversarias": [
@@ -1684,16 +1735,6 @@
         {
           "date": "2025-05-06",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-05-06",
-          "header": "TJGO",
-          "title": "Transitado em Julgado -"
-        },
-        {
-          "date": "2025-05-06",
-          "header": "TJGO",
           "title": "Citação Não Efetivada - JULIANA MEIRELES BEZERRA"
         },
         {
@@ -1725,6 +1766,16 @@
           "date": "2025-02-11",
           "header": "TJGO",
           "title": "Juntada -> Petição - petição interlocutória"
+        },
+        {
+          "date": "2025-02-03",
+          "header": "TJGO",
+          "title": "Citação Não Efetivada - Citação não Efetivada (WHATSAPP) Executado / Fornecer novo endereço"
+        },
+        {
+          "date": "2025-02-03",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Sinara Lopes Vilela (Referente à Mov. Citação Não Efetivada (CNJ:581) - )"
         },
         {
           "date": "2025-02-03",
@@ -1823,27 +1874,12 @@
         {
           "date": "2026-02-06",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
+          "title": "Certidão Expedida - CERTIDÃO DE TRANSITO"
         },
         {
           "date": "2026-02-06",
           "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2026-02-06",
-          "header": "TJGO",
-          "title": "Certidão Expedida - CERTIDÃO DE TRANSITO"
-        },
-        {
-          "date": "2026-01-13",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Edinalva Piedade Gouveia Da Silva (Referente à Mov. - )"
-        },
-        {
-          "date": "2026-01-13",
-          "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença - AGUARDANDO DECURSO DO PRAZO RECURSAL - 10 DIAS"
         },
         {
           "date": "2026-01-13",
@@ -1853,22 +1889,37 @@
         {
           "date": "2026-01-13",
           "header": "TJGO",
+          "title": "Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença - AGUARDANDO DECURSO DO PRAZO RECURSAL - 10 DIAS"
+        },
+        {
+          "date": "2026-01-13",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Edinalva Piedade Gouveia Da Silva (Referente à Mov. - )"
+        },
+        {
+          "date": "2026-01-13",
+          "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Edinalva Piedade Gouveia Da Silva (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença (13/01/2026 17:25:54))"
         },
         {
           "date": "2025-11-13",
           "header": "TJGO",
-          "title": "Movimentação Bloqueada -"
+          "title": "Movimentação Bloqueada"
         },
         {
           "date": "2025-11-13",
           "header": "TJGO",
-          "title": "Movimentação Bloqueada -"
+          "title": "Movimentação Bloqueada"
         },
         {
           "date": "2025-11-03",
           "header": "TJGO",
           "title": "Juntada -> Petição - Petição Interlocutoria"
+        },
+        {
+          "date": "2025-11-02",
+          "header": "TJGO",
+          "title": "Certidão Expedida - CERTIDÃO INTIMAÇÃO PARTE AUTORA"
         }
       ],
       "partes_adversarias": [
@@ -1984,12 +2035,12 @@
         {
           "date": "2026-03-09",
           "header": "TRF01",
-          "title": "Arquivado Definitivamente"
+          "title": "Expedição de Certidão de Decurso de Prazo."
         },
         {
           "date": "2026-03-09",
           "header": "TRF01",
-          "title": "Expedição de Certidão de Decurso de Prazo."
+          "title": "Arquivado Definitivamente"
         },
         {
           "date": "2026-03-07",
@@ -1999,12 +2050,17 @@
         {
           "date": "2026-02-12",
           "header": "TRF01",
-          "title": "Decorrido prazo de IGOR DE ANDRADE COELHO em 11/02/2026 23:59."
+          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 11/02/2026 23:59."
         },
         {
           "date": "2026-02-12",
           "header": "TRF01",
-          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 11/02/2026 23:59."
+          "title": "Decorrido prazo de IGOR DE ANDRADE COELHO em 11/02/2026 23:59."
+        },
+        {
+          "date": "2026-01-22",
+          "header": "TRF01",
+          "title": "Disponibilizado no DJ Eletrônico em 13/01/2026"
         },
         {
           "date": "2026-01-22",
@@ -2020,11 +2076,6 @@
           "date": "2026-01-22",
           "header": "TRF01",
           "title": "Publicado Intimação em 21/01/2026."
-        },
-        {
-          "date": "2026-01-22",
-          "header": "TRF01",
-          "title": "Disponibilizado no DJ Eletrônico em 13/01/2026"
         },
         {
           "date": "2026-01-16",
@@ -2145,22 +2196,17 @@
         {
           "date": "2026-02-27",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2026-02-27",
-          "header": "TJGO",
           "title": "Processo Arquivado"
         },
         {
           "date": "2026-02-26",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda - Polo Ativo (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis (CNJ:11375) - )"
+          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis - Indefere penhora cota consórcio - Extinção- art. 53, § 4º da Lei 9.099/95"
         },
         {
           "date": "2026-02-26",
           "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis - Indefere penhora cota consórcio - Extinção- art. 53, § 4º da Lei 9.099/95"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda - Polo Ativo (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis (CNJ:11375) - )"
         },
         {
           "date": "2026-02-26",
@@ -2180,17 +2226,22 @@
         {
           "date": "2026-01-27",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda - Polo Ativo (Referente à Mov. Decisão -> Deferimento em Parte (CNJ:15086) - )"
-        },
-        {
-          "date": "2026-01-27",
-          "header": "TJGO",
           "title": "Decisão -> Deferimento em Parte - Exequente indicar bens à penhora"
         },
         {
           "date": "2026-01-27",
           "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda - Polo Ativo (Referente à Mov. Decisão -> Deferimento em Parte (CNJ:15086) - )"
+        },
+        {
+          "date": "2026-01-27",
+          "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Decisão -> Deferimento em Parte (27/01/2026 11:46:02))"
+        },
+        {
+          "date": "2026-01-24",
+          "header": "TJGO",
+          "title": "Juntada de Documento - PREVJUD: Consulta CNIS | Dados Executada"
         }
       ],
       "partes_adversarias": [
@@ -2218,11 +2269,6 @@
         {
           "date": "2025-11-25",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-11-25",
-          "header": "TJGO",
           "title": "Transitado em Julgado - para Vera Lucia Lopes Lima em 19/11/2025 23:59:59 (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis (03/11/2025 16:13:35))"
         },
         {
@@ -2233,17 +2279,12 @@
         {
           "date": "2025-11-03",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Vera Lucia Lopes Lima (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis (CNJ:11375) - )"
-        },
-        {
-          "date": "2025-11-03",
-          "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis -"
-        },
-        {
-          "date": "2025-11-03",
-          "header": "TJGO",
           "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis"
+        },
+        {
+          "date": "2025-11-03",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Vera Lucia Lopes Lima (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Inexistência de bens penhoráveis (CNJ:11375) - )"
         },
         {
           "date": "2025-11-03",
@@ -2263,7 +2304,17 @@
         {
           "date": "2025-10-24",
           "header": "TJGO",
+          "title": "Decisão -> Indeferimento"
+        },
+        {
+          "date": "2025-10-24",
+          "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Vera Lucia Lopes Lima (Referente à Mov. Decisão -> Indeferimento (CNJ:12455) - )"
+        },
+        {
+          "date": "2025-10-24",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Vera Lucia Lopes Lima (Referente à Mov. Decisão -> Indeferimento (24/10/2025 06:33:20))"
         }
       ],
       "partes_adversarias": [
@@ -2291,11 +2342,6 @@
         {
           "date": "2025-08-28",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-08-28",
-          "header": "TJGO",
           "title": "Certidão Expedida - Alvará assinado/pago"
         },
         {
@@ -2311,12 +2357,12 @@
         {
           "date": "2025-08-13",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valdecir Luiz Ferrari (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (CNJ:14099) - )"
+          "title": "Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença - Expedir alvará para levantamento/transferência de dinheiro."
         },
         {
           "date": "2025-08-13",
           "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença - Expedir alvará para levantamento/transferência de dinheiro."
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valdecir Luiz Ferrari (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Acordo em Execução ou em Cumprimento de Sentença (CNJ:14099) - )"
         },
         {
           "date": "2025-08-13",
@@ -2337,6 +2383,11 @@
           "date": "2025-07-31",
           "header": "TJGO",
           "title": "Juntada -> Petição - Interlocutória"
+        },
+        {
+          "date": "2025-07-17",
+          "header": "TJGO",
+          "title": "Juntada de Documento - Resposta da busca de endereço - SISBAJUD"
         }
       ],
       "partes_adversarias": [
@@ -2386,7 +2437,7 @@
         {
           "date": "2025-10-29",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
+          "title": "Juntada de Documento - Comprovante de pagamento de alvará - SISCONDJ (ev. 101)"
         },
         {
           "date": "2025-10-29",
@@ -2396,7 +2447,7 @@
         {
           "date": "2025-10-29",
           "header": "TJGO",
-          "title": "Juntada de Documento - Comprovante de pagamento de alvará - SISCONDJ (ev. 101)"
+          "title": "Arquivado Definitivamente - Arquivamento dos presentes autos"
         },
         {
           "date": "2025-10-29",
@@ -2404,14 +2455,9 @@
           "title": "Processo Arquivado"
         },
         {
-          "date": "2025-10-29",
-          "header": "TJGO",
-          "title": "Arquivado Definitivamente - Arquivamento dos presentes autos"
-        },
-        {
           "date": "2025-10-13",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ana Leda Lopes Da Silva - Polo Ativo (Referente à Mov. Expedição de Documento (CNJ:60) - )"
+          "title": "Juntada de Documento - OAB do escritório jurídico"
         },
         {
           "date": "2025-10-13",
@@ -2421,7 +2467,7 @@
         {
           "date": "2025-10-13",
           "header": "TJGO",
-          "title": "Juntada de Documento - OAB do escritório jurídico"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ana Leda Lopes Da Silva - Polo Ativo (Referente à Mov. Expedição de Documento (CNJ:60) - )"
         },
         {
           "date": "2025-10-13",
@@ -2432,6 +2478,11 @@
           "date": "2025-10-07",
           "header": "TJGO",
           "title": "Juntada de Documento - SISBAJUD - desbloqueio - sentença ev. 96"
+        },
+        {
+          "date": "2025-10-02",
+          "header": "TJGO",
+          "title": "Julgamento -> Com Resolução do Mérito -> Extinção da execução ou do cumprimento da sentença"
         }
       ],
       "partes_adversarias": [
@@ -2457,9 +2508,29 @@
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
       "movements": [
         {
+          "date": "2026-07-03",
+          "header": "TJGO",
+          "title": "Decisão -> Determinação -> Arquivamento"
+        },
+        {
+          "date": "2026-07-03",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Bruna Cardoso Braga (Referente à Mov. Decisão -> Determinação -> Arquivamento (CNJ:12430) - )"
+        },
+        {
+          "date": "2026-07-03",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Bruna Cardoso Braga (Referente à Mov. Decisão -> Determinação -> Arquivamento (03/07/2026 12:21:01))"
+        },
+        {
+          "date": "2026-07-03",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
           "date": "2026-05-29",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Autos Conclusos - P/ DECISÃƒO"
         },
         {
           "date": "2026-05-27",
@@ -2469,12 +2540,12 @@
         {
           "date": "2026-05-19",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Bruna Cardoso Braga (Referente à Mov. Juntada -> Petição (13/05/2026 20:14:49))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Bruna Cardoso Braga - Polo Ativo (Referente à Mov. Juntada -> Petição - 13/05/2026 20:14:49)"
         },
         {
           "date": "2026-05-19",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Bruna Cardoso Braga - Polo Ativo (Referente à Mov. Juntada -> Petição - 13/05/2026 20:14:49)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Bruna Cardoso Braga (Referente à Mov. Juntada -> Petição (13/05/2026 20:14:49))"
         },
         {
           "date": "2026-05-13",
@@ -2485,26 +2556,6 @@
           "date": "2026-05-07",
           "header": "TJGO",
           "title": "Juntada de Documento - reenvio de ofício"
-        },
-        {
-          "date": "2025-11-28",
-          "header": "TJGO",
-          "title": "Ofício(s) Expedido(s) -"
-        },
-        {
-          "date": "2025-11-28",
-          "header": "TJGO",
-          "title": "Ofício(s) Expedido(s)"
-        },
-        {
-          "date": "2025-11-27",
-          "header": "TJGO",
-          "title": "Juntada de Documento - REMANESCENTE DA PENHORA DO EVENTO 29 - R$ 29,80 - CEF"
-        },
-        {
-          "date": "2025-11-27",
-          "header": "TJGO",
-          "title": "Juntada de Documento - Consulta de depósitos judiciais no Banco do Brasil - sem saldo"
         }
       ],
       "partes_adversarias": [
@@ -2554,17 +2605,12 @@
         {
           "date": "2025-09-22",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
+          "title": "Transitado em Julgado - 19/09/2025"
         },
         {
           "date": "2025-09-22",
           "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2025-09-22",
-          "header": "TJGO",
-          "title": "Transitado em Julgado - 19/09/2025"
         },
         {
           "date": "2025-09-03",
@@ -2579,16 +2625,6 @@
         {
           "date": "2025-09-02",
           "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> abandono da causa"
-        },
-        {
-          "date": "2025-09-02",
-          "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> abandono da causa -"
-        },
-        {
-          "date": "2025-09-02",
-          "header": "TJGO",
           "title": "Prazo Decorrido - P/ autor/exequente manifestar"
         },
         {
@@ -2597,9 +2633,24 @@
           "title": "Autos Conclusos - P/ SENTENÇA"
         },
         {
+          "date": "2025-09-02",
+          "header": "TJGO",
+          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Abandono da causa"
+        },
+        {
           "date": "2025-08-22",
           "header": "TJGO",
-          "title": "Decisão -> Determinação -> Emenda à Inicial - Justificar conexão / Litispendência"
+          "title": "Peticão Enviada"
+        },
+        {
+          "date": "2025-08-22",
+          "header": "TJGO",
+          "title": "Processo Distribuído - Goiânia - 2ª UPJ Juizados Especiais Cíveis: 6º, 7º, 8º, 9º, 10º e 11º (Normal) - Distribuído para: ROBERTO BUENO OLINTO NETO"
+        },
+        {
+          "date": "2025-08-22",
+          "header": "TJGO",
+          "title": "Autos Conclusos"
         }
       ],
       "partes_adversarias": [
@@ -2627,11 +2678,6 @@
         {
           "date": "2025-11-27",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-11-27",
-          "header": "TJGO",
           "title": "Transitado em Julgado - para My Office Gestao Imobiliaria Ltda em 25/11/2025 23:59:59 (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (05/11/2025 16:19:28))"
         },
         {
@@ -2642,12 +2688,12 @@
         {
           "date": "2025-11-05",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de OGIL - Polo Ativo (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (CNJ:15164) - )"
+          "title": "Decisão -> Não Acolhimento de Embargos de Declaração - Arquivar."
         },
         {
           "date": "2025-11-05",
           "header": "TJGO",
-          "title": "Decisão -> Não Acolhimento de Embargos de Declaração - Arquivar."
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de OGIL - Polo Ativo (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (CNJ:15164) - )"
         },
         {
           "date": "2025-11-05",
@@ -2673,6 +2719,11 @@
           "date": "2025-08-27",
           "header": "TJGO",
           "title": "Juntada -> Petição - Embargos de Declaração"
+        },
+        {
+          "date": "2025-08-26",
+          "header": "TJGO",
+          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Perempção, litispendência ou coisa julgada"
         }
       ],
       "partes_adversarias": [
@@ -2698,54 +2749,54 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
-          "date": "2026-05-15",
+          "date": "2026-12-01",
           "header": "TJDFT",
-          "title": "Publicado Certidão em 14/05/2026."
+          "title": "Juntada de certidão"
         },
         {
-          "date": "2026-05-14",
+          "date": "2026-12-01",
           "header": "TJDFT",
-          "title": "Disponibilizado no DJ Eletrônico em 13/05/2026"
+          "title": "Arquivado Definitivamente"
         },
         {
-          "date": "2026-03-31",
+          "date": "2026-11-30",
           "header": "TJDFT",
-          "title": "Juntada de Petição de petição"
+          "title": "Transitado em Julgado em 25/09/2026"
         },
         {
-          "date": "2026-03-24",
-          "header": "TJDFT",
-          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 23/03/2026 23:59."
-        },
-        {
-          "date": "2026-03-06",
-          "header": "TJDFT",
-          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 05/03/2026 23:59."
-        },
-        {
-          "date": "2026-02-18",
-          "header": "TJDFT",
-          "title": "Expedição de Outros documentos."
-        },
-        {
-          "date": "2026-02-18",
-          "header": "TJDFT",
-          "title": "Expedição de Certidão."
-        },
-        {
-          "date": "2026-02-04",
+          "date": "2026-11-03",
           "header": "TJDFT",
           "title": "Juntada de Petição de petição"
         },
         {
-          "date": "2026-02-04",
+          "date": "2026-09-26",
+          "header": "TJDFT",
+          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 24/09/2026 23:59."
+        },
+        {
+          "date": "2026-09-05",
+          "header": "TJDFT",
+          "title": "Publicado Decisão em 02/09/2026."
+        },
+        {
+          "date": "2026-09-05",
+          "header": "TJDFT",
+          "title": "Disponibilizado no DJ Eletrônico em 01/09/2026"
+        },
+        {
+          "date": "2026-08-31",
           "header": "TJDFT",
           "title": "Juntada de Petição de petição"
         },
         {
-          "date": "2026-01-30",
+          "date": "2026-08-31",
           "header": "TJDFT",
           "title": "Recebidos os autos"
+        },
+        {
+          "date": "2026-08-31",
+          "header": "TJDFT",
+          "title": "Outras decisões"
         }
       ],
       "partes_adversarias": [
@@ -2800,12 +2851,12 @@
         {
           "date": "2024-02-26",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Mariana Ataíde Pinto (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+          "title": "Certidão Expedida - Guia de custas - atualizada a data de vencimento - Intimação p/pagar"
         },
         {
           "date": "2024-02-26",
           "header": "TJGO",
-          "title": "Certidão Expedida - Guia de custas - atualizada a data de vencimento - Intimação p/pagar"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Mariana Ataíde Pinto (Referente à Mov. Certidão Expedida (CNJ:60) - )"
         },
         {
           "date": "2024-02-22",
@@ -2815,12 +2866,12 @@
         {
           "date": "2024-02-20",
           "header": "TJGO",
-          "title": "Certidão Expedida - Remessa à Contadoria."
+          "title": "Processo Desarquivado"
         },
         {
           "date": "2024-02-20",
           "header": "TJGO",
-          "title": "Processo Desarquivado"
+          "title": "Certidão Expedida - Remessa à Contadoria."
         },
         {
           "date": "2024-02-10",
@@ -2910,9 +2961,39 @@
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
-          "date": "2026-06-24",
+          "date": "2026-07-16",
           "header": "TJGO",
-          "title": "Evolução da Classe Processual - Houve uma mudança da classe \"162-PROCESSO CÍVEL E DO TRABALHO -> Processo de Conhecimento -> Procedimento de Conhecimento -> Procedimento do Juizado Especial Cível\" para a classe \"112-PROCESSO CÍVEL E DO TRABALHO -> Processo de Conhecimento -> Procedimento de Cumprimento de Sentença/Decisão -> Cumprimento de sentença\""
+          "title": "Certidão Expedida - Alvará Finalizado"
+        },
+        {
+          "date": "2026-07-16",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
+          "date": "2026-07-11",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
+        {
+          "date": "2026-07-08",
+          "header": "TJGO",
+          "title": "Certidão Expedida - CERTIDÃO - DEPÓSITO VOLUNTÁRIO INTIMA PARTE AUTORA"
+        },
+        {
+          "date": "2026-07-08",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Marina Pereira Lima Stein - Polo Ativo (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-07-08",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Marina Pereira Lima Stein (Referente à Mov. Certidão Expedida (08/07/2026 10:47:15))"
+        },
+        {
+          "date": "2026-07-06",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Extinção do Feito"
         },
         {
           "date": "2026-06-24",
@@ -2920,44 +3001,14 @@
           "title": "Transitado em Julgado - CERTIDÃO - TRÂNSITO EM JULGADO - 1ª UPJ"
         },
         {
-          "date": "2026-06-01",
+          "date": "2026-06-24",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Vega Construtora Xxvi Ltda. (Referente à Mov. Decisão -> Acolhimento em Parte de Embargos de Declaração (01/06/2026 14:45:57))"
-        },
-        {
-          "date": "2026-06-01",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Marina Pereira Lima Stein (Referente à Mov. Decisão -> Acolhimento em Parte de Embargos de Declaração (01/06/2026 14:45:57))"
+          "title": "Evolução da Classe Processual - Houve uma mudança da classe \"162-PROCESSO CÍVEL E DO TRABALHO -> Processo de Conhecimento -> Procedimento de Conhecimento -> Procedimento do Juizado Especial Cível\" para a classe \"112-PROCESSO CÍVEL E DO TRABALHO -> Processo de Conhecimento -> Procedimento de Cumprimento de Sentença/Decisão -> Cumprimento de sentença\""
         },
         {
           "date": "2026-06-01",
           "header": "TJGO",
           "title": "Decisão -> Acolhimento em Parte de Embargos de Declaração"
-        },
-        {
-          "date": "2026-06-01",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Marina Pereira Lima Stein (Referente à Mov. Decisão -> Acolhimento em Parte de Embargos de Declaração (CNJ:15163) - )"
-        },
-        {
-          "date": "2026-06-01",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de VCXL (Referente à Mov. Decisão -> Acolhimento em Parte de Embargos de Declaração (CNJ:15163) - )"
-        },
-        {
-          "date": "2026-06-01",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL (Referente à Mov. Decisão -> Acolhimento em Parte de Embargos de Declaração (CNJ:15163) - )"
-        },
-        {
-          "date": "2026-06-01",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Decisão -> Acolhimento em Parte de Embargos de Declaração (01/06/2026 14:45:57))"
-        },
-        {
-          "date": "2026-04-30",
-          "header": "TJGO",
-          "title": "Autos Conclusos - P/ SENTENÇA"
         }
       ],
       "partes_adversarias": [
@@ -2985,11 +3036,6 @@
         {
           "date": "2025-08-29",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-08-29",
-          "header": "TJGO",
           "title": "Transitado em Julgado"
         },
         {
@@ -2998,29 +3044,9 @@
           "title": "Processo Arquivado"
         },
         {
-          "date": "2025-08-29",
-          "header": "TJGO",
-          "title": "Transitado em Julgado -"
-        },
-        {
-          "date": "2025-07-31",
-          "header": "TJGO",
-          "title": "Decisão -> Não Acolhimento de Embargos de Declaração -"
-        },
-        {
-          "date": "2025-07-31",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (31/07/2025 18:11:33))"
-        },
-        {
           "date": "2025-07-31",
           "header": "TJGO",
           "title": "Decisão -> Não Acolhimento de Embargos de Declaração"
-        },
-        {
-          "date": "2025-07-31",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Tp Capital S/a (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (31/07/2025 18:11:33))"
         },
         {
           "date": "2025-07-31",
@@ -3031,6 +3057,31 @@
           "date": "2025-07-31",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de CS (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (CNJ:15164) - )"
+        },
+        {
+          "date": "2025-07-31",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (CNJ:15164) - )"
+        },
+        {
+          "date": "2025-07-31",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Guilherme Alves De Lima (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (31/07/2025 18:11:33))"
+        },
+        {
+          "date": "2025-07-31",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Tp Capital S/a (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (31/07/2025 18:11:33))"
+        },
+        {
+          "date": "2025-07-31",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Decisão -> Não Acolhimento de Embargos de Declaração (31/07/2025 18:11:33))"
+        },
+        {
+          "date": "2025-07-10",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
         }
       ],
       "partes_adversarias": [],
@@ -3042,15 +3093,50 @@
       "process_number": "1040649-63.2021.4.01.3500",
       "protocol_number": null,
       "folder": "1534",
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
-      "type": "PROCEDIMENTO DO JUIZADO ESPECIAL",
-      "group": "IMOBILIÁRIO",
+      "stage": "DESABILITADO - NÃO É MAIS CLIENTE",
+      "step": "ARQUIVAMENTO",
+      "type": "EXECUÇÃO DE TÍTULO EXECUTIVO EXTRAJUDICIAL",
+      "group": "PRIVADO",
       "status_closure": "2024-07-29 00:00:00",
       "created_at": "2024-07-29 00:00:00",
       "process_date": "2024-06-17",
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
+        {
+          "date": "2026-09-25",
+          "header": "TRF01",
+          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 24/09/2026 23:59."
+        },
+        {
+          "date": "2026-09-21",
+          "header": "TRF01",
+          "title": "Juntada de impugnação"
+        },
+        {
+          "date": "2026-09-17",
+          "header": "TRF01",
+          "title": "Disponibilizado no DJ Eletrônico em 16/09/2026"
+        },
+        {
+          "date": "2026-09-17",
+          "header": "TRF01",
+          "title": "Publicado Intimação em 17/09/2026."
+        },
+        {
+          "date": "2026-09-15",
+          "header": "TRF01",
+          "title": "Expedição de Intimação."
+        },
+        {
+          "date": "2026-09-14",
+          "header": "TRF01",
+          "title": "Proferido despacho de mero expediente"
+        },
+        {
+          "date": "2026-09-14",
+          "header": "TRF01",
+          "title": "Processo devolvido à Secretaria"
+        },
         {
           "date": "2026-05-08",
           "header": "TRF01",
@@ -3059,50 +3145,22 @@
         {
           "date": "2025-12-19",
           "header": "TRF01",
-          "title": "Redistribuído por sorteio em razão de incompetência"
-        },
-        {
-          "date": "2025-12-19",
-          "header": "TRF01",
-          "title": "Redistribuído por sorteio em razão de incompetência"
-        },
-        {
-          "date": "2025-12-19",
-          "header": "TRF01",
           "title": "Juntada de ofício enviando informações"
         },
         {
           "date": "2025-12-19",
           "header": "TRF01",
           "title": "Levantada a suspensão ou sobrestamento dos autos"
-        },
-        {
-          "date": "2025-12-19",
-          "header": "TRF01",
-          "title": "Classe retificada de EXECUÇÃO DE TÍTULO EXTRAJUDICIAL (12154) para PROCEDIMENTO DO JUIZADO ESPECIAL CÍVEL (436)"
-        },
-        {
-          "date": "2025-12-19",
-          "header": "TRF01",
-          "title": "Classe retificada de EXECUÇÃO DE TÍTULO EXTRAJUDICIAL (12154) para PROCEDIMENTO DO JUIZADO ESPECIAL CÍVEL (436)"
-        },
-        {
-          "date": "2025-12-19",
-          "header": "TRF01",
-          "title": "Levantada a suspensão ou sobrestamento dos autos"
-        },
-        {
-          "date": "2025-12-19",
-          "header": "TRF01",
-          "title": "Juntada de ofício enviando informações"
-        },
-        {
-          "date": "2025-03-26",
-          "header": "TRF01",
-          "title": "Decorrido prazo de MY BROKER IMOBILIARIA LTDA - ME em 25/03/2025 23:59."
         }
       ],
-      "partes_adversarias": [],
+      "partes_adversarias": [
+        {
+          "name": "IGOR DE ANDRADE COELHO"
+        },
+        {
+          "name": "UNIÃO FEDERAL"
+        }
+      ],
       "fase_grupo": "conhecimento",
       "tribunal": "TRF1"
     },
@@ -3167,7 +3225,7 @@
         {
           "date": "2024-10-22",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Eldorado Broker Gestao Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Transação (Sentença Homologatória) - 21/10/2024 13:11:02)"
         },
         {
           "date": "2024-10-22",
@@ -3177,17 +3235,7 @@
         {
           "date": "2024-10-22",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Eldorado Broker Gestao Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Transação (Sentença Homologatória) - 21/10/2024 13:11:02)"
-        },
-        {
-          "date": "2024-10-22",
-          "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2024-10-21",
-          "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Homologação de Transação (Sentença Homologatória) -"
         },
         {
           "date": "2024-10-21",
@@ -3197,12 +3245,12 @@
         {
           "date": "2024-10-17",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ SENTENÇA"
+          "title": "Juntada -> Petição - Petição Interlocutória"
         },
         {
           "date": "2024-10-17",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Petição Interlocutória"
+          "title": "Autos Conclusos - P/ SENTENÇA"
         },
         {
           "date": "2024-09-25",
@@ -3212,7 +3260,17 @@
         {
           "date": "2024-09-20",
           "header": "TJGO",
-          "title": "Despacho -> Mero Expediente -"
+          "title": "Despacho -> Mero Expediente"
+        },
+        {
+          "date": "2024-09-03",
+          "header": "TJGO",
+          "title": "Peticão Enviada"
+        },
+        {
+          "date": "2024-09-03",
+          "header": "TJGO",
+          "title": "Processo Distribuído - Caldas Novas - 2º Juizado Especial Cível (Normal) - Distribuído para: Felipe Sales Souza"
         }
       ],
       "partes_adversarias": [
@@ -3343,17 +3401,17 @@
         {
           "date": "2026-05-07",
           "header": "TJGO",
+          "title": "Decisão -> Cancelamento da distribuição"
+        },
+        {
+          "date": "2026-05-07",
+          "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Decisão -> Cancelamento da distribuição (CNJ:83) - )"
         },
         {
           "date": "2026-05-07",
           "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Decisão -> Cancelamento da distribuição (07/05/2026 10:54:17))"
-        },
-        {
-          "date": "2026-05-07",
-          "header": "TJGO",
-          "title": "Decisão -> Cancelamento da distribuição"
         },
         {
           "date": "2026-03-11",
@@ -3363,12 +3421,12 @@
         {
           "date": "2026-01-13",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Decisão -> Outras Decisões (09/01/2026 15:00:23))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Decisão -> Outras Decisões - 09/01/2026 15:00:23)"
         },
         {
           "date": "2026-01-13",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Decisão -> Outras Decisões - 09/01/2026 15:00:23)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MY BROKER IMOBILIÁRIA LTDA-ME (Referente à Mov. Decisão -> Outras Decisões (09/01/2026 15:00:23))"
         },
         {
           "date": "2026-01-09",
@@ -3433,17 +3491,17 @@
         {
           "date": "2024-09-12",
           "header": "TRT18",
-          "title": "Juntada a petição de Manifestação"
+          "title": "Juntada a petição de Solicitação de Habilitação"
         },
         {
           "date": "2024-09-12",
           "header": "TRT18",
-          "title": "Juntada a petição de Solicitação de Habilitação"
+          "title": "Juntada a petição de Manifestação"
         },
         {
           "date": "2024-09-06",
           "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) ANA JESSICA DE JESUS SILVA"
+          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 06/09/2024"
         },
         {
           "date": "2024-09-06",
@@ -3453,12 +3511,12 @@
         {
           "date": "2024-09-06",
           "header": "TRT18",
-          "title": "Disponibilizado (a) o(a) intimação no Diário da Justiça Eletrônico do dia 06/09/2024"
+          "title": "Expedido(a) intimação a(o) ANA JESSICA DE JESUS SILVA"
         },
         {
           "date": "2024-09-05",
           "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) MY BROKER IMOBILIARIA LTDA"
+          "title": "Conclusos os autos para julgamento Proferir sentença a JOSE LUCIANO LEONEL DE CARVALHO"
         },
         {
           "date": "2024-09-05",
@@ -3506,7 +3564,7 @@
         {
           "date": "2025-12-09",
           "header": "TRT18",
-          "title": "Disponibilizado (a) o(a) intimação no Diário da Justiça Eletrônico do dia 09/12/2025"
+          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 09/12/2025"
         },
         {
           "date": "2025-12-09",
@@ -3516,17 +3574,12 @@
         {
           "date": "2025-12-09",
           "header": "TRT18",
-          "title": "Disponibilizado (a) o(a) intimação no Diário da Justiça Eletrônico do dia 09/12/2025"
+          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 09/12/2025"
         },
         {
           "date": "2025-12-05",
           "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) MY BROKER IMOBILIARIA LTDA"
-        },
-        {
-          "date": "2025-12-05",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) SABRINA RAMOS PARREIRA"
+          "title": "Extinta a execução ou o cumprimento da sentença por cumprimento integral do acordo"
         },
         {
           "date": "2025-12-05",
@@ -3536,7 +3589,12 @@
         {
           "date": "2025-12-05",
           "header": "TRT18",
-          "title": "Extinta a execução ou o cumprimento da sentença por cumprimento integral do acordo"
+          "title": "Expedido(a) intimação a(o) SABRINA RAMOS PARREIRA"
+        },
+        {
+          "date": "2025-12-05",
+          "header": "TRT18",
+          "title": "Expedido(a) intimação a(o) MY BROKER IMOBILIARIA LTDA"
         },
         {
           "date": "2025-12-04",
@@ -3577,14 +3635,9 @@
           "title": "Processo Arquivado"
         },
         {
-          "date": "2025-10-08",
-          "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
           "date": "2025-09-19",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (CNJ:459) - )"
+          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Ausência de pressupostos processuais"
         },
         {
           "date": "2025-09-19",
@@ -3594,17 +3647,7 @@
         {
           "date": "2025-09-19",
           "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -"
-        },
-        {
-          "date": "2025-09-19",
-          "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Ausência de pressupostos processuais"
-        },
-        {
-          "date": "2025-09-19",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (19/09/2025 20:18:34))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (CNJ:459) - )"
         },
         {
           "date": "2025-09-19",
@@ -3614,7 +3657,22 @@
         {
           "date": "2025-09-19",
           "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (19/09/2025 20:18:34))"
+        },
+        {
+          "date": "2025-09-02",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ SENTENÇA"
+        },
+        {
+          "date": "2025-08-14",
+          "header": "TJGO",
+          "title": "Certidão Expedida - CERTIDÃO - IMPUGNAÇÃO À CONTESTAÇÃO"
+        },
+        {
+          "date": "2025-08-14",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Vladimir Rocha (Referente à Mov. Certidão Expedida (CNJ:60) - )"
         }
       ],
       "partes_adversarias": [
@@ -3630,8 +3688,8 @@
       "process_number": "5333636-03.2026.8.09.0051",
       "protocol_number": null,
       "folder": null,
-      "stage": "CITAÇÃO DO DEVEDOR PARA PAGAMENTO",
-      "step": "EXECUÇÃO/COBRANÇA",
+      "stage": "DESABILITADO - NÃO É MAIS CLIENTE",
+      "step": "ARQUIVAMENTO",
       "type": "EXECUÇÃO DE HONORÁRIOS ADVOCATÍCIOS SUCUMBENCIAIS",
       "group": "PRIVADO",
       "status_closure": null,
@@ -3640,54 +3698,54 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
-          "date": "2026-06-22",
+          "date": "2026-11-23",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Cálculo de Custas"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-09-12",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Bringel E Azeredo Advogados Associados (Referente à Mov. Juntada -> Petição -> Impugnação ao cumprimento de sentença (27/05/2026 22:05:03))"
+          "title": "Alvará Cumprido - Caixa Econômica Federal - 201355182026 (Referente à Mov. Juntada -> Petição -> Procuração/substabelecimento sem reserva de poderes)"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-09-01",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BEAAA (Referente à Mov. Juntada -> Petição -> Impugnação ao cumprimento de sentença - 27/05/2026 22:05:03)"
+          "title": "Alvará Expedido - Caixa Econômica Federal"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-08-31",
           "header": "TJGO",
-          "title": "Juntada -> Petição"
+          "title": "Intimação Lida - Para (Polo Passivo) BIL (Referente à Mov. Cálculo de Custas (14/08/2026 16:56:24))"
         },
         {
-          "date": "2026-05-27",
+          "date": "2026-08-27",
           "header": "TJGO",
-          "title": "Juntada -> Petição -> Impugnação ao cumprimento de sentença"
+          "title": "Processo Desarquivado"
         },
         {
-          "date": "2026-05-19",
+          "date": "2026-08-24",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIL - Polo Passivo (Referente à Mov. Juntada -> Petição - 06/05/2026 12:44:42)"
+          "title": "Intimação Expedida - Para (Polo Passivo) BIL - Código de Rastreamento Correios: YH307422576BR idPendenciaCorreios109487695432015873960848429idPendenciaCorreios"
         },
         {
-          "date": "2026-05-19",
+          "date": "2026-08-18",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Juntada -> Petição (06/05/2026 12:44:42))"
+          "title": "Juntada -> Petição - REQUER DESARQUIVAMENTO"
         },
         {
-          "date": "2026-05-06",
+          "date": "2026-08-18",
           "header": "TJGO",
-          "title": "Juntada -> Petição - pagamento incompleto multa e honoráriosos devidos, intimação para pgto em 17/03"
+          "title": "Juntada -> Petição -> Procuração/substabelecimento sem reserva de poderes"
         },
         {
-          "date": "2026-04-29",
+          "date": "2026-08-14",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Pagamento integral"
+          "title": "Cálculo de Custas - - Certidão de Crédito Judicial: Guia 10255275450"
         },
         {
-          "date": "2026-04-23",
+          "date": "2026-08-14",
           "header": "TJGO",
-          "title": "Juntada de Documento - juntada procuração e Substabelecimento dos autos principais"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliária Ltda (Referente à Mov. Cálculo de Custas (14/08/2026 16:56:24) - Prazo de 15 (quinze) dias para pagar a guia mencionada, sob pena de início das providências para protesto.)"
         }
       ],
       "partes_adversarias": [
@@ -3725,8 +3783,8 @@
       "process_number": null,
       "protocol_number": null,
       "folder": null,
-      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
-      "step": "ADMINISTRATIVO",
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
       "type": "ADMINISTRATIVO",
       "group": "ADMINISTRATIVO",
       "status_closure": "2026-06-22 13:03:19",
@@ -3737,18 +3795,426 @@
       "partes_adversarias": [],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
+    },
+    {
+      "id": 16842130,
+      "process_number": "5196466-08.2026.8.09.0174",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "RESCISÃO DO CONTRATO E DEVOLUÇÃO DO DINHEIRO",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-07-23 13:30:40",
+      "process_date": "2026-07-23",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-11-20",
+          "header": "TJGO",
+          "title": "Despacho -> Mero Expediente"
+        },
+        {
+          "date": "2026-11-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Edivana Pereira De Sousa (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
+        },
+        {
+          "date": "2026-11-20",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Edivana Pereira De Sousa (Referente à Mov. Despacho -> Mero Expediente (20/11/2026 21:46:55))"
+        },
+        {
+          "date": "2026-11-18",
+          "header": "TJGO",
+          "title": "Prazo Decorrido - Parte autora - ev. 73"
+        },
+        {
+          "date": "2026-11-18",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJGO",
+          "title": "Ato Ordinatório - INT. AS PARTES INTERESSADAS A MANIFESTAREM DO TEOR DO MOV. RETRO CASO QUEIRAM"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Edivana Pereira De Sousa (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Fgr Incorporacoes S/a (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Edivana Pereira De Sousa (Referente à Mov. Ato Ordinatório (19/10/2026 13:04:06))"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Fgr Incorporacoes S/a (Referente à Mov. Ato Ordinatório (19/10/2026 13:04:06))"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "FGR INCORPORACOES S"
+        },
+        {
+          "name": "EDIVANA PEREIRA DE SOUSA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 17043763,
+      "process_number": "5567291-17.2026.8.09.0007",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "INCIDENTE DE DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-07-30 09:49:47",
+      "process_date": "2026-07-30",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "LVD GESTÃO IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER ALPHAMALL LTDA"
+        },
+        {
+          "name": "MY BROKER ARAES LTDA"
+        },
+        {
+          "name": "MY BROKER EDUCACAO LTDA"
+        },
+        {
+          "name": "MY BROKER EXPANSÃO LTDA"
+        },
+        {
+          "name": "MY BROKER FRANCHISING LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS AREIAO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BELO HORIZONTE LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BUENA VISTA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS CAMPO GRANDE"
+        },
+        {
+          "name": "MY BROKER IMOVEIS FLORIPA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS GARAVELO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS MARINGA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS PRAÇA DO SOL LTDA"
+        },
+        {
+          "name": "MY BROKER PARQUE AMAZONIA LTDA | L V GESTÃO IMOBILIÁRIA LTDA (MY BROOKER)"
+        },
+        {
+          "name": "MY BROKER SETOR SUL LTDA"
+        },
+        {
+          "name": "MY BROKER STORE LTDA"
+        },
+        {
+          "name": "MY BROKER VILA BRASILIA LTDA"
+        },
+        {
+          "name": "DIEGO MOURA BOAVENTURA"
+        },
+        {
+          "name": "PRISCILA MARIA DE JESUS RODRIGUES"
+        }
+      ],
+      "fase_grupo": "arquivados",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 17308591,
+      "process_number": "6045416-30.2025.8.09.0051",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "DESABILITADO - NÃO É MAIS CLIENTE",
+      "step": "ARQUIVAMENTO",
+      "type": "CUMPRIMENTO DE SENTENÇA",
+      "group": "PRIVADO",
+      "status_closure": "2026-08-10 10:51:58",
+      "created_at": "2026-08-10 10:36:45",
+      "process_date": "2026-08-10",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-12-03",
+          "header": "TJGO",
+          "title": "Autos Conclusos - COM PEDIDO DE GRATUIDADE DA JUSTIÇA"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Serasa S.a. em 20/10/2026 23:59:59 (Referente à Mov. Decisão -> deferimento (27/07/2026 23:50:36))"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Serasa S.a. em 20/10/2026 23:59:59 (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (29/09/2026 23:33:33))"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Daiany Carolaine Meira De Sousa em 22/10/2026 23:59:59 (Referente à Mov. Certidão Expedida (13/10/2026 14:56:23))"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para BIL em 22/10/2026 23:59:59 (Referente à Mov. Certidão Expedida (13/10/2026 14:56:23))"
+        },
+        {
+          "date": "2026-11-23",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Procuração/substabelecimento sem reserva de poderes"
+        },
+        {
+          "date": "2026-11-17",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Citação Expedida - Via Domicílio Eletrônico para Serasa S.a. (comunicação: 109387655432563873693487975)"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Citação Expedida - Via Domicílio Eletrônico para Serasa S.a. (comunicação: 109887635432563873693481193)"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Certidão Expedida - intimação de Serasa pelo Domicílio Eletrônico do CNJ (Resolução-CNJ 455/202"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "DAIANY CAROLAINE MEIRA DE SOUSA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 17691325,
+      "process_number": null,
+      "protocol_number": "2022520004234",
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "ADMINISTRATIVO",
+      "group": "IMOBILIÁRIO",
+      "status_closure": "2026-08-24 12:20:23",
+      "created_at": "2026-08-24 12:16:19",
+      "process_date": "2026-08-24",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "CRECI"
+        },
+        {
+          "name": "GLAUCIA SILVA ODA"
+        },
+        {
+          "name": "NORIO ODA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "—"
+    },
+    {
+      "id": 18415555,
+      "process_number": "5721852-61.2026.8.09.0051",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "AÇÃO DECLARATÓRIA DE INEXIGIBILIDADE DE DÉBITO",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-09-21 09:46:06",
+      "process_date": "2026-09-21",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [
+        {
+          "date": "2026-12-01",
+          "header": "TJGO",
+          "title": "Transitado em Julgado - 27/11/2026"
+        },
+        {
+          "date": "2026-12-01",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Alex Dias De Avelar (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo (CNJ:12187) - )"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo (CNJ:12187) - )"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Office Gestao Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo (CNJ:12187) - )"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Alex Dias De Avelar (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo (06/11/2026 19:03:16))"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo (06/11/2026 19:03:16))"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Office Gestao Imobiliaria Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Homologação de Decisão de Juiz Leigo (06/11/2026 19:03:16))"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ SENTENÇA"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "ALEX DIAS DE AVELAR"
+        },
+        {
+          "name": "MY OFFICE GESTÃO IMOBILIÁRIA LTDA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 18837529,
+      "process_number": "5890074-89.2026.8.09.0051",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "DESABILITADO - NÃO É MAIS CLIENTE",
+      "step": "ARQUIVAMENTO",
+      "type": "AÇÃO DE RESCISÃO CONTRATUAL",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-10-13 15:43:50",
+      "process_date": "2026-10-13",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Decisão -> Decisão de Saneamento e Organização - Saneamento | Esclarecimentos"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Divino Cezar Marques (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (CNJ:12387) - )"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Residencial Beija-flor Incorporadora Spe Ltda (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (CNJ:12387) - )"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (CNJ:12387) - )"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Divino Cezar Marques (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (19/12/2026 11:46:49))"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Residencial Beija-flor Incorporadora Spe Ltda (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (19/12/2026 11:46:49))"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imobiliaria Ltda (Referente à Mov. Decisão -> Decisão de Saneamento e Organização (19/12/2026 11:46:49))"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Residencial Beija-flor Incorporadora Spe Ltda em 10/12/2026 23:59:59 (Referente à Mov. Ato Ordinatório (27/11/2026 13:26:18))"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-12-08",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Manifestação sobre especificação de provas e apresentação de rol de testemunhas"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "DIVINO CEZAR MARQUES"
+        },
+        {
+          "name": "RESIDENCIAL BEIJA-FLOR INCORPORADORA SPE LTDA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
     }
   ],
   "atividade_90d": {
-    "total": 15,
+    "total": 7,
     "categorias": {
-      "Peças": 1,
-      "Audiências": 1,
-      "Comunicações": 3,
-      "Acompanhamento": 7,
-      "Diligências": 1,
-      "Outras": 2
+      "Peças": 3,
+      "Audiências": 0,
+      "Comunicações": 0,
+      "Acompanhamento": 3,
+      "Diligências": 0,
+      "Outras": 1
     },
-    "ultima_data": "2026-06-22"
+    "ultima_data": "2026-10-21"
   }
 }

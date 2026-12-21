@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:22:25-03:00",
-    "gerado_em_humano": "28/06/2026 08:22",
+    "gerado_em": "2026-12-21T12:14:08-03:00",
+    "gerado_em_humano": "21/12/2026 12:14",
     "slug_url": "painel-pc-nandaaiara-2026-ssr6",
     "departamento": "direito_criminal"
   },
@@ -28,54 +28,54 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
-          "date": "2026-06-24",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Troca de Responsável - MP Responsável Anterior: Cyro Terra Peres MP Responsável Atual: PUBLIUS LENTULUS ALVES DA ROCHA"
+          "title": "Autos Conclusos - CONCLUSO À 2ª VICE PRESIDENTE"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de GUILHERME CARDOSO ELEAQUIM (Referente à Mov. Ato Ordinatório (23/06/2026 09:01:48))"
+          "title": "Autos Conclusos - P/ O RELATOR"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-11-17",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Criminal (Referente à Mov. Despacho -> Mero Expediente - 22/06/2026 16:51:28)"
+          "title": "Decorrido Prazo - para NANDA AIARA ARAUJO MARQUES em 09/11/2026 23:59:59 (Referente à Mov. Intimação Expedida (21/10/2026 16:42:39))"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-11-17",
           "header": "TJGO",
-          "title": "Ato Ordinatório - Juntar procuração acusado GUILHERME CARDOSO ELEAQUIM"
+          "title": "Decorrido Prazo - para WANDERSON CAIO GOMES ELEAQUIM em 09/11/2026 23:59:59 (Referente à Mov. Intimação Expedida (21/10/2026 16:42:39))"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de GUILHERME CARDOSO ELEAQUIM (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
+          "title": "Recurso Autuado - (Recurso PROCESSO CÍVEL E DO TRABALHO -> Recursos -> Recurso Especial)"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Certidão Expedida - Correção de dados - Procuração mov. 109 e 110 - Sem procuração (GUILHERME)"
+          "title": "Certidão - Recurso Especial autuado"
         },
         {
-          "date": "2026-06-22",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Certidão Expedida"
+          "title": "Habilitação Responsável - Promotor Responsável Habilitado: MURILO DA SILVA FRAZAO"
         },
         {
-          "date": "2026-06-22",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Recurso Autuado - (Recurso PROCESSO CRIMINAL -> Recursos -> Apelação Criminal)"
+          "title": "Intimação Expedida - CERTIDÃO DE INTIMAÇÃO PARA RESPOSTA"
         },
         {
-          "date": "2026-06-22",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Juntada -> Petição -> Contrarrazões"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de NANDA AIARA ARAUJO MARQUES (Referente à Mov. Intimação Expedida (CNJ:12265) - )"
         },
         {
-          "date": "2026-06-22",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Despacho -> Mero Expediente"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de WANDERSON CAIO GOMES ELEAQUIM (Referente à Mov. Intimação Expedida (CNJ:12265) - )"
         }
       ],
       "partes_adversarias": [
@@ -103,15 +103,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 2,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-06-17"
+    "ultima_data": null
   }
 }

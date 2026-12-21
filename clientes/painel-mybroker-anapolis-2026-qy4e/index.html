@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 07:46</div>
-            <div><span class="ativos">1</span> processos ativos</div>
+            <div class="data">21/12/2026 11:25</div>
+            <div><span class="ativos">0</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -988,7 +988,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <h2>Trabalho realizado nos últimos 90 dias</h2>
 
             <div class="produtividade-numero-grande">
-                <span class="valor">1</span>
+                <span class="valor">0</span>
                 <span class="legenda">Tarefas Realizadas</span>
             </div>
 
@@ -1030,18 +1030,9 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 
                 
-                <div class="produtividade-categoria">
-                    <div class="num">1</div>
-                    <div class="lbl">Outras</div>
-                </div>
-                
                 
             </div>
 
-            
-            <div class="produtividade-rodape">
-                ▸ Última atividade: <strong>27/05/2026</strong>
-            </div>
             
         </div>
 
@@ -1075,8 +1066,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     
                 </div>
                 <div class="area-resumo">
-                    1 ativo
-                    e 0 arquivados.
+                    0 ativos
+                    e 1 arquivado.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
@@ -1095,8 +1086,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="total-area">
                     Total da área: <strong>1</strong>
                     processo
-                    · 1 ativo
-                    · 0 arquivados
+                    · 0 ativos
+                    · 1 arquivado
                 </div>
             </div>
             <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
@@ -1112,7 +1103,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">0</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
@@ -1122,7 +1113,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi favoravel">
                 <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-numero">1</div>
                 <div class="card-kpi-detalhe">com encerramento registrado</div>
             </div>
             <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
@@ -1161,10 +1152,16 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟢</span>
                     <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">0</span>
+                    <span class="contador">1</span>
                 </div>
                 
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('14442294')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Processos Administrativos Público</div>
+                </div>
+                
+                
                 
             </div>
             
@@ -1258,7 +1255,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             </td>
                             <td class="tribunal-cell">—</td>
                             <td class="acao-cell">Administrativo</td>
-                            <td><span class="badge badge-fase-conhecimento">Análise Do Caso</span></td>
+                            <td><span class="badge badge-fase-conhecimento">Processos Administrativos Público</span></td>
                             <td class="ultimo-cell">
                                 
                                 <span class="vazio">Sem andamento recente</span>
@@ -1315,14 +1312,14 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 07:46 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 11:25 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"14442294": {"cliente_name": "MY BROKER ANAPOLIS LTDA", "created_at": "2026-04-23 15:34:24", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "\u2014", "responsible": "LEONARDO VASCONCELOS", "stage": "AN\u00c1LISE DO CASO", "status_closure": "", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
+<script type="application/json" id="dados-processos-modal">{"14442294": {"cliente_name": "MY BROKER ANAPOLIS LTDA", "created_at": "2026-04-23 15:34:24", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "\u2014", "responsible": "LEONARDO VASCONCELOS", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "2026-07-20 13:40:10", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"administrativo": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Administrativo"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}}
+"administrativo": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Administrativo"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}}
 }</script>
 
 <script>

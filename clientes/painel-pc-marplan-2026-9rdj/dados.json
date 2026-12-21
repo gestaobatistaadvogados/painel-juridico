@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:24:13-03:00",
-    "gerado_em_humano": "28/06/2026 08:24",
+    "gerado_em": "2026-12-21T12:16:13-03:00",
+    "gerado_em_humano": "21/12/2026 12:16",
     "slug_url": "painel-pc-marplan-2026-9rdj",
     "departamento": "direito_criminal"
   },
@@ -18,59 +18,64 @@
       "process_number": "5319106-32.2026.8.09.0006",
       "protocol_number": null,
       "folder": null,
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
+      "stage": "AGUARDANDO JULGAMENTO DO RECURSO",
+      "step": "RECURSAL",
       "type": "REQUERIMENTO - AUTOS APARTADOS",
       "group": "CRIMINAL",
-      "status_closure": null,
+      "status_closure": "2026-07-10 18:34:18",
       "created_at": "2026-04-13 12:16:04",
       "process_date": "2026-04-13",
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
-          "date": "2026-06-09",
+          "date": "2026-12-17",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MPEARL (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento - 16/12/2026 17:53:47)"
         },
         {
-          "date": "2026-06-01",
+          "date": "2026-12-17",
           "header": "TJGO",
-          "title": "Juntada -> Petição -> Parecer de Mérito (MP)"
+          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Criminal (Referente Ã Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento - 16/12/2026 17:53:47)"
         },
         {
-          "date": "2026-04-23",
+          "date": "2026-12-17",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Peticão Enviada (13/04/2026 12:02:02))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Marplan Projetos E Assessoria Rural Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (16/12/2026 17:53:47))"
         },
         {
-          "date": "2026-04-22",
+          "date": "2026-12-16",
           "header": "TJGO",
-          "title": "Certidão Expedida - Certidão Geral: Habilitação de Advogados"
+          "title": "Extrato da Ata de Julgamento Inserido - (Sessão do dia 14/12/2026 10:00)"
         },
         {
-          "date": "2026-04-14",
+          "date": "2026-12-16",
           "header": "TJGO",
-          "title": "Troca de Responsável - MP Responsável Anterior: Cyro Terra Peres MP Responsável Atual: Juan Borges de Abreu"
+          "title": "Julgamento -> Com Resolução do Mérito -> Não-Provimento - (Sessão do dia 14/12/2026 10:00)"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Goiânia - Promotoria da Vara Relativa Organização Criminosa (Referente à Mov. Peticão Enviada - 13/04/2026 12:02:02)"
+          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento (30/11/2026 14:30:27))"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-30",
           "header": "TJGO",
-          "title": "Processo Distribuído - Goiânia - UPJ Varas dos Feitos Relativos a Organização Criminosa: 1ª e 2ª (Dependente) - Distribuído para: ALESSANDRO PEREIRA PACHECO"
+          "title": "Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - (Sessão do dia 14/12/2026 10:00:00 (Virtual) - PROCESSO CRIMINAL -> Recursos -> Apelação Criminal - Cabe Pedido de Sustentação Oral )"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-30",
           "header": "TJGO",
-          "title": "Peticão Enviada -"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MPEARL (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 30/11/2026 14:30:27)"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-30",
           "header": "TJGO",
-          "title": "Peticão Enviada"
+          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Criminal (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 30/11/2026 14:30:27)"
+        },
+        {
+          "date": "2026-11-30",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Marplan Projetos E Assessoria Rural Ltda (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento (30/11/2026 14:30:27))"
         }
       ],
       "partes_adversarias": [
@@ -78,7 +83,7 @@
           "name": "MINISTERIO PUBLICO"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "recursal",
       "tribunal": "TJGO"
     },
     {
@@ -94,7 +99,58 @@
       "created_at": "2026-04-13 12:24:19",
       "process_date": "2022-09-16",
       "responsible": "MYREYA ALVES DOS SANTOS",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2026-12-15",
+          "header": "STJ",
+          "title": "Inclusão em mesa para julgamento - SEXTA TURMA - sessão do dia 02/02/2027 14:00:00 - Petição N° 202601342202 - AgRg no AREsp 3307274/GO"
+        },
+        {
+          "date": "2026-12-14",
+          "header": "STJ",
+          "title": "MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS intimado eletronicamente da(o) Decisões e Vistas em 14/12/2026"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "STJ",
+          "title": "Protocolizada Petição 1342202/2026 (AgRg - AGRAVO REGIMENTAL) em 11/12/2026"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "STJ",
+          "title": "Juntada de Petição de AGRAVO REGIMENTAL nº 1342202/2026"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "STJ",
+          "title": "Conclusos para decisão ao(à) Ministro(a) SEBASTIÃO REIS JÚNIOR (Relator)"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "STJ",
+          "title": "Protocolizada Petição 1333437/2026 (CieMPF - CIÊNCIA PELO MPF) em 10/12/2026"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "STJ",
+          "title": "Juntada de Petição de CIÊNCIA PELO MPF nº 1333437/2026"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "STJ",
+          "title": "Publicado DESPACHO / DECISÃO em 04/12/2026"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "STJ",
+          "title": "Disponibilizada intimação eletrônica (Decisões e Vistas) ao(à) MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "STJ",
+          "title": "Disponibilizada intimação eletrônica (Decisões e Vistas) ao(à) MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "Parte sob sigilo legal"
@@ -105,15 +161,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 3,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 1,
+      "Acompanhamento": 0,
       "Diligências": 0,
-      "Outras": 2
+      "Outras": 0
     },
-    "ultima_data": "2026-06-17"
+    "ultima_data": null
   }
 }

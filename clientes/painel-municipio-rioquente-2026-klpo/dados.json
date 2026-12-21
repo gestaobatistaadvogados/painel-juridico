@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:53:25-03:00",
-    "gerado_em_humano": "28/06/2026 07:53",
+    "gerado_em": "2026-12-21T11:34:23-03:00",
+    "gerado_em_humano": "21/12/2026 11:34",
     "slug_url": "painel-municipio-rioquente-2026-klpo",
     "departamento": "direito_publico"
   },
@@ -30,7 +30,7 @@
         {
           "date": "2026-02-21",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
+          "title": "Decorrido Prazo - para Maria Oneide Da Silva Oliveira em 18/02/2026 23:59:59 (Referente à Mov. Decisão -> Determinação -> Arquivamento (11/02/2026 16:29:45))"
         },
         {
           "date": "2026-02-21",
@@ -40,32 +40,12 @@
         {
           "date": "2026-02-21",
           "header": "TJGO",
-          "title": "Decorrido Prazo - para Maria Oneide Da Silva Oliveira em 18/02/2026 23:59:59 (Referente à Mov. Decisão -> Determinação -> Arquivamento (11/02/2026 16:29:45))"
+          "title": "Decorrido Prazo - para Ana Paula Lima De Oliveira, Prefeita Municipal De Rio Quente/go em 18/02/2026 23:59:59 (Referente à Mov. Decisão -> Determinação -> Arquivamento (11/02/2026 16:29:45))"
         },
         {
           "date": "2026-02-21",
           "header": "TJGO",
           "title": "Processo Arquivado"
-        },
-        {
-          "date": "2026-02-21",
-          "header": "TJGO",
-          "title": "Decorrido Prazo - para Ana Paula Lima De Oliveira, Prefeita Municipal De Rio Quente/go em 18/02/2026 23:59:59 (Referente à Mov. Decisão -> Determinação -> Arquivamento (11/02/2026 16:29:45))"
-        },
-        {
-          "date": "2026-02-11",
-          "header": "TJGO",
-          "title": "Decisão -> Determinação -> Arquivamento -"
-        },
-        {
-          "date": "2026-02-11",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Ana Paula Lima De Oliveira, Prefeita Municipal De Rio Quente/go (Referente à Mov. Decisão -> Determinação -> Arquivamento (11/02/2026 16:29:45))"
-        },
-        {
-          "date": "2026-02-11",
-          "header": "TJGO",
-          "title": "Decisão -> Determinação -> Arquivamento"
         },
         {
           "date": "2026-02-11",
@@ -75,7 +55,27 @@
         {
           "date": "2026-02-11",
           "header": "TJGO",
+          "title": "Decisão -> Determinação -> Arquivamento"
+        },
+        {
+          "date": "2026-02-11",
+          "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maria Oneide Da Silva Oliveira (Referente à Mov. Decisão -> Determinação -> Arquivamento (CNJ:12430) - )"
+        },
+        {
+          "date": "2026-02-11",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Paulo Josue Fonseca - Presidente Do Conselho Municipal Dos Direitos Da Criança E Do Adolescente Do Município De Rio Quente/go (Referente à Mov. Decisão -> Determinação -> Arquivamento (CNJ:12430) - )"
+        },
+        {
+          "date": "2026-02-11",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ana Paula Lima De Oliveira, Prefeita Municipal De Rio Quente/go (Referente à Mov. Decisão -> Determinação -> Arquivamento (CNJ:12430) - )"
+        },
+        {
+          "date": "2026-02-11",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maria Oneide Da Silva Oliveira (Referente à Mov. Decisão -> Determinação -> Arquivamento (11/02/2026 16:29:45))"
         }
       ],
       "partes_adversarias": [
@@ -99,7 +99,58 @@
       "created_at": "2026-02-20 11:54:38",
       "process_date": null,
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2026-06-17",
+          "header": "STJ",
+          "title": "Juntada de Certidão : Certifico que, recebidos os presentes autos nesta unidade, procedeu-se ao restabelecimento de sua autuação, tendo em vista petição de agravo de fls. 522/534.."
+        },
+        {
+          "date": "2026-06-17",
+          "header": "STJ",
+          "title": "Conclusos para julgamento ao(à) Ministro(a) MARIA THEREZA DE ASSIS MOURA (Relatora)"
+        },
+        {
+          "date": "2026-06-17",
+          "header": "STJ",
+          "title": "Recebidos os autos eletronicamente no(a) SEÇÃO DE PROTOCOLO E CONTROLE DE DADOS PROCESSUAIS"
+        },
+        {
+          "date": "2026-06-17",
+          "header": "STJ",
+          "title": "Remetidos os Autos (outros motivos) para TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS (Certifico que o processo de número 51731299120228090024 do TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS foi devolvido nesta data em cumprimento à parte final da r. Decisão de fls. e-STJ 488-489, a qual determinou à Secretaria desta Corte \"...o imediato cumprimento do comando judicial de fls. 453-454, independentemente do atravessamento de petições ou outros recursos pelos embargantes, os quais, caso sejam apresentados, devem ser sumariamente arquivados na Coordenadoria, com dispensa de envio para despacho desta relatoria\".) recebendo o número de controle 5173129912022809002420260617193742"
+        },
+        {
+          "date": "2026-06-17",
+          "header": "STJ",
+          "title": "Recebidos os autos no(a) TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS - número de controle 5173129912022809002420260617193742"
+        },
+        {
+          "date": "2026-05-20",
+          "header": "STJ",
+          "title": "Recebidos os autos no(a) SEÇÃO DE PROTOCOLO E CONTROLE DE DADOS PROCESSUAIS"
+        },
+        {
+          "date": "2026-05-20",
+          "header": "STJ",
+          "title": "Recebidos os autos eletronicamente no(a) SEÇÃO DE PROTOCOLO E CONTROLE DE DADOS PROCESSUAIS"
+        },
+        {
+          "date": "2026-05-20",
+          "header": "STJ",
+          "title": "Juntada de Certidão : Certifico que os presentes autos foram recebidos do Tribunal de origem com novos documentos, os quais foram devidamente indexados. Certifico, ainda, que os autos foram encaminhados à Seção de Conformidade da Autuação e Procedimentos Especiais para restabelecimento de sua tramitação neste Tribunal."
+        },
+        {
+          "date": "2026-04-28",
+          "header": "STJ",
+          "title": "Transitado em Julgado em 28/04/2026"
+        },
+        {
+          "date": "2026-04-28",
+          "header": "STJ",
+          "title": "Baixa Definitiva para TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "BARNABE MOREIRA NETO"
@@ -125,7 +176,7 @@
       "process_number": "0083279-63.2012.8.09.0024",
       "protocol_number": null,
       "folder": "2154",
-      "stage": "AGUARDANDO JULGAMENTO DO RECURSO",
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
       "step": "RECURSAL",
       "type": "AÇÃO DE IMPROBIDADE ADMINISTRATIVA",
       "group": "PÚBLICO",
@@ -135,54 +186,54 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
-          "date": "2026-06-22",
+          "date": "2026-12-11",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte (10/06/2026 18:50:29))"
+          "title": "Habilitação Responsável - Promotor Responsável Habilitado: Keneth Mickelsen Almeida de Oliveira"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-12-11",
           "header": "TJGO",
-          "title": "Intimação Lida - Por Regina Helena Viana (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte (10/06/2026 18:50:29))"
+          "title": "Desabilitação de Responsável - Promotor Responsável Desabilitado: PEDRO EUGENIO BELTRAME BENATTI"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Caldas Novas - Promotoria da 2ª Vara Cível (Referente Ã Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte - 10/06/2026 18:50:29)"
+          "title": "Certidão Expedida - CERTIDÃO DE ATO ORDINATORIO - INTIMAÇÃO DOS EMBARGADOS"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de ADEIR JOAQUIM LOURENÇO (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte (10/06/2026 18:50:29))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MARCIO PAZELLI LISBOA (Referente à Mov. Certidão Expedida (CNJ:60) - )"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MARCIO PAZELLI LISBOA (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte (10/06/2026 18:50:29))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de CARLOS AUGUSTO BRANDÃO (Referente à Mov. Certidão Expedida (CNJ:60) - )"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de CARLOS AUGUSTO BRANDÃO (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte (10/06/2026 18:50:29))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de ADEIR JOAQUIM LOURENÇO (Referente à Mov. Certidão Expedida (CNJ:60) - )"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MARCIO PAZELLI LISBOA (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte - 10/06/2026 18:50:29)"
+          "title": "Intimação Expedida - On-line para Caldas Novas - Promotoria da 2ª Vara Cível (Referente à Mov. Certidão Expedida (CNJ:60) - )"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de CARLOS AUGUSTO BRANDÃO (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte - 10/06/2026 18:50:29)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de MARCIO PAZELLI LISBOA (Referente à Mov. Certidão Expedida (10/12/2026 17:15:15))"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de ADEIR JOAQUIM LOURENÇO (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte - 10/06/2026 18:50:29)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de CARLOS AUGUSTO BRANDÃO (Referente à Mov. Certidão Expedida (10/12/2026 17:15:15))"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-12-10",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Cível (Referente Ã Mov. Julgamento -> Com Resolução do Mérito -> Provimento em Parte - 10/06/2026 18:50:29)"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de ADEIR JOAQUIM LOURENÇO (Referente à Mov. Certidão Expedida (10/12/2026 17:15:15))"
         }
       ],
       "partes_adversarias": [
@@ -228,8 +279,8 @@
       "process_number": null,
       "protocol_number": null,
       "folder": null,
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
+      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
+      "step": "ADMINISTRATIVO",
       "type": "ADMINISTRATIVO",
       "group": "PÚBLICO",
       "status_closure": "2026-06-10 19:46:01",
@@ -256,54 +307,54 @@
       "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
       "movements": [
         {
-          "date": "2026-06-22",
+          "date": "2026-11-24",
           "header": "TJGO",
-          "title": "Juntada de Documento - Ofício Comunicatório"
+          "title": "Autos Conclusos - P/ DECISÃO"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-09-08",
           "header": "TJGO",
-          "title": "Mandado Expedido - Para Caldas Novas - Central de Mandados (Mandado nº 7645112 / Para: Mauro Rosa Ribeiro)"
+          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Municipio De Rio Quente (Referente à Mov. Ato Ordinatório (28/08/2026 22:30:41))"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-09-04",
           "header": "TJGO",
-          "title": "Mandado Expedido - Para Caldas Novas - Central de Mandados (Mandado nº 7645061 / Para: Municipio De Rio Quente)"
+          "title": "Intimação Lida - Por (Polo Ativo) Wessel Teles de Oliveira (Referente à Mov. Ato Ordinatório (28/08/2026 22:30:41))"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-09-04",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Adv(s). de Municipio De Rio Quente - Polo Passivo (Referente Ã Mov. Decisão -> Concessão -> Tutela Provisória - 15/06/2026 16:40:02)"
+          "title": "Juntada -> Petição -> Parecer"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-08-31",
           "header": "TJGO",
-          "title": "Decisão -> Concessão -> Tutela Provisória"
+          "title": "Juntada -> Petição"
         },
         {
-          "date": "2026-06-12",
+          "date": "2026-08-28",
           "header": "TJGO",
-          "title": "Juntada de Documento - Informativo BERNA: A BERNA IA nao detectou, no sistema Projudi/PJD, outros processos envolvendo as mesmas partes."
+          "title": "Intimação Lida - Por Wessel Teles de Oliveira (Referente à Mov. Ato Ordinatório (24/08/2026 15:12:12))"
         },
         {
-          "date": "2026-06-12",
+          "date": "2026-08-28",
           "header": "TJGO",
-          "title": "Autos Conclusos"
+          "title": "Juntada -> Petição"
         },
         {
-          "date": "2026-06-12",
+          "date": "2026-08-28",
           "header": "TJGO",
-          "title": "Ato Ordinatório - Relatório de Possíveis Conexões"
+          "title": "Ato Ordinatório - partes indicarem provas que pretendam produzir"
         },
         {
-          "date": "2026-06-12",
+          "date": "2026-08-28",
           "header": "TJGO",
-          "title": "Inclusão no Juízo 100% Digital"
+          "title": "Intimação Expedida - On-line para Caldas Novas - Promotoria das Fazendas Públicas (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
         },
         {
-          "date": "2026-06-12",
+          "date": "2026-08-28",
           "header": "TJGO",
-          "title": "Processo Distribuído - Caldas Novas - Vara da Fazenda Pública Municipal e Ambiental (Normal) - Distribuído para: Vinícius de Castro Borges"
+          "title": "Intimação Expedida - On-line para Adv(s). de Municipio De Rio Quente (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
         }
       ],
       "partes_adversarias": [],
@@ -312,15 +363,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 5,
+    "total": 1,
     "categorias": {
       "Peças": 0,
-      "Audiências": 1,
+      "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 1,
       "Diligências": 0,
-      "Outras": 2
+      "Outras": 0
     },
-    "ultima_data": "2026-06-22"
+    "ultima_data": "2026-10-16"
   }
 }

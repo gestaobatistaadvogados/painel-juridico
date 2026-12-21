@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:22:48-03:00",
-    "gerado_em_humano": "28/06/2026 08:22",
+    "gerado_em": "2026-12-21T12:14:35-03:00",
+    "gerado_em_humano": "21/12/2026 12:14",
     "slug_url": "painel-pc-renatotuma-2026-b7gt",
     "departamento": "direito_criminal"
   },
@@ -12,17 +12,91 @@
     "state": "",
     "identification_tipo": "PF"
   },
-  "processos": [],
+  "processos": [
+    {
+      "id": 13414540,
+      "process_number": "5644453-16.2022.8.09.0141",
+      "protocol_number": null,
+      "folder": "673",
+      "stage": "ELABORAÇÃO DE CÁLCULO",
+      "step": "EXECUÇÃO/COBRANÇA",
+      "type": "EXECUÇÃO",
+      "group": "CÍVEL",
+      "status_closure": "2023-03-20 00:00:00",
+      "created_at": "2023-03-20 00:00:00",
+      "process_date": "2022-10-19",
+      "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Alexandre De Araujo Silva - Polo Passivo (Referente à Mov. Decisão -> Outras Decisões - 04/12/2026 18:04:54)"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Exata Consultores S.s. representado por Alexandre de Araújo Silva - Polo Passivo (Referente à Mov. Decisão -> Outras Decisões - 04/12/2026 18:04:54)"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Alexandre De Araujo Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 18:04:54))"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Exata Consultores S.s. representado por Alexandre de Araújo Silva (Referente à Mov. Decisão -> Outras Decisões (04/12/2026 18:04:54))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Decisão -> Outras Decisões - indeferimento quitação ouvir executados cobrança cláusula penal"
+        },
+        {
+          "date": "2026-12-03",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Manifestação"
+        },
+        {
+          "date": "2026-11-03",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Manifestação"
+        },
+        {
+          "date": "2026-10-05",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Manifestação"
+        },
+        {
+          "date": "2026-09-22",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DESPACHO"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Intimar Compromissário - Pagamento de Multa"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "MINISTERIO PUBLICO DO ESTADO DE GOIAS"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    }
+  ],
   "atividade_90d": {
-    "total": 0,
+    "total": 1,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 0,
+      "Acompanhamento": 1,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": null
+    "ultima_data": "2026-10-05"
   }
 }

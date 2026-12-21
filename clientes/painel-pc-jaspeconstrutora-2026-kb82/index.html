@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 08:25</div>
-            <div><span class="ativos">0</span> processos ativos</div>
+            <div class="data">21/12/2026 12:17</div>
+            <div><span class="ativos">1</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -1048,14 +1048,348 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         
         <div class="grade-areas">
             
-            <div style="grid-column:1/-1; text-align:center; color:var(--cor-texto-suave); padding:2rem;">
-                Nenhum processo cadastrado no momento.
-            </div>
+            <article class="card-area"
+                     data-area-id="administrativo-federal"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('administrativo-federal')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('administrativo-federal');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10h18M3 10l9-7 9 7M9 14v4M12 14v4M15 14v4"/></svg></div>
+                <h3>Administrativo Federal</h3>
+                <div class="area-contador">
+                    1 processo
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    1 ativo
+                    e 0 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
             
         </div>
     </section>
 
     
+    
+    <section class="area-detalhe" id="area-administrativo-federal" data-area="administrativo-federal">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10h18M3 10l9-7 9 7M9 14v4M12 14v4M15 14v4"/></svg></div>
+            <div>
+                <h2>Administrativo Federal</h2>
+                <div class="total-area">
+                    Total da área: <strong>1</strong>
+                    processo
+                    · 1 ativo
+                    · 0 arquivados
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-administrativo-federal"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-administrativo-federal"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-administrativo-federal"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-administrativo-federal"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">11/12/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Decorrido prazo de JASPE CONSTRUTORA E INCORPORADORA LTDA em 10/12/2026 23:59.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Disponibilizado no DJ Eletrônico em 11/11/2026
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">12/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Publicado Intimação em 12/11/2026.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Expedição de Intimação.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Juntada de Certidão
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Conclusos para despacho
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Proferido despacho de mero expediente
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Processo devolvido à Secretaria
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">06/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Alterado o assunto processual - incluído - Expedição de Certidão Positiva de Débito com Efeito de Negativa (6001)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">06/11/2026</div>
+                    <div class="timeline-cnj">1081407-11.2026.4.01.3500</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trf01</span>
+                         — 
+                        Classe retificada de DÚVIDA (100) para TUTELA CAUTELAR ANTECEDENTE (12134)
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="administrativo-federal"
+                       oninput="aplicarFiltros('administrativo-federal')">
+                <div class="filtros" data-area="administrativo-federal">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('administrativo-federal', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('administrativo-federal', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('administrativo-federal', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('administrativo-federal', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('administrativo-federal', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="administrativo-federal">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('administrativo-federal', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo-federal', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo-federal', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo-federal', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo-federal', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-administrativo-federal">
+                        
+                        
+                        
+                        <tr data-id="19429630"
+                            data-fase-grupo="conhecimento"
+                            data-busca="1081407-11.2026.4.01.3500 tutela cautelar antecedente jaspe construtora e incorporadora ltda união federal"
+                            onclick="abrirModalProcesso('19429630')">
+                            <td class="cnj-cell">1081407-11.2026.4.01.3500</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">JASPE CONSTRUTORA E INCORPORADORA LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    UNIÃO FEDERAL
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TRF1</td>
+                            <td class="acao-cell">Tutela Cautelar Antecedente</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">11/12/2026</div>
+                                <div class="desc">
+                                    <strong>Trf01</strong>
+                                     — 
+                                    Decorrido prazo de JASPE CONSTRUTORA E INCORPORADORA LTDA em 10/12/2026 23:59.
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-administrativo-federal">Mostrando 1 de 1 processos da área</span>
+            </div>
+        </div>
+    </section>
     
 
 </main>
@@ -1097,13 +1431,14 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 08:25 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 12:17 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{}</script>
+<script type="application/json" id="dados-processos-modal">{"19429630": {"cliente_name": "JASPE CONSTRUTORA E INCORPORADORA LTDA", "created_at": "2026-11-11 11:13:36", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-12-11", "header": "TRF01", "title": "Decorrido prazo de JASPE CONSTRUTORA E INCORPORADORA LTDA em 10/12/2026 23:59."}, {"date": "2026-11-12", "header": "TRF01", "title": "Disponibilizado no DJ Eletr\u00f4nico em 11/11/2026"}, {"date": "2026-11-12", "header": "TRF01", "title": "Publicado Intima\u00e7\u00e3o em 12/11/2026."}, {"date": "2026-11-10", "header": "TRF01", "title": "Expedi\u00e7\u00e3o de Intima\u00e7\u00e3o."}, {"date": "2026-11-09", "header": "TRF01", "title": "Juntada de Certid\u00e3o"}], "partes_adversarias": ["UNI\u00c3O FEDERAL"], "process_date": "2026-11-11", "process_number": "1081407-11.2026.4.01.3500", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "", "tribunal": "TRF1", "type": "TUTELA CAUTELAR ANTECEDENTE"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
+"administrativo-federal": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Tutela Cautelar Antecedente"]}, "tribunal": {"data": [1], "labels": ["TRF1"]}}
 }</script>
 
 <script>

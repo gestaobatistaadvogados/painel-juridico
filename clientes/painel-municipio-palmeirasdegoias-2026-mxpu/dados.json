@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:03:05-03:00",
-    "gerado_em_humano": "28/06/2026 08:03",
+    "gerado_em": "2026-12-21T11:46:38-03:00",
+    "gerado_em_humano": "21/12/2026 11:46",
     "slug_url": "painel-municipio-palmeirasdegoias-2026-mxpu",
     "departamento": "direito_publico"
   },
@@ -26,7 +26,58 @@
       "created_at": "2024-04-03 00:00:00",
       "process_date": "2024-08-01",
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2024-11-18",
+          "header": "TRE-GO",
+          "title": "Transitado em Julgado em 16/11/2024"
+        },
+        {
+          "date": "2024-11-18",
+          "header": "TRE-GO",
+          "title": "Baixa Definitiva"
+        },
+        {
+          "date": "2024-11-18",
+          "header": "TRE-GO",
+          "title": "Arquivado Definitivamente"
+        },
+        {
+          "date": "2024-11-17",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de PARTIDO LIBERAL (PL) - PALMEIRAS DE GOIÁS - GO em 16/11/2024 23:59."
+        },
+        {
+          "date": "2024-11-17",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de TAIS CARDOSO LOPES em 16/11/2024 23:59."
+        },
+        {
+          "date": "2024-11-17",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de MUNICIPIO DE PALMEIRAS DE GOIAS em 16/11/2024 23:59."
+        },
+        {
+          "date": "2024-11-15",
+          "header": "TRE-GO",
+          "title": "Decorrido prazo de PROMOTOR ELEITORAL DO ESTADO DE GOIÁS em 14/11/2024 23:59."
+        },
+        {
+          "date": "2024-11-13",
+          "header": "TRE-GO",
+          "title": "Disponibilizado no DJ Eletrônico em 12/11/2024"
+        },
+        {
+          "date": "2024-11-13",
+          "header": "TRE-GO",
+          "title": "Publicado Intimação em 13/11/2024."
+        },
+        {
+          "date": "2024-11-13",
+          "header": "TRE-GO",
+          "title": "Juntada de certidão"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "PALMEIRAS DE GOIÁS GO"
@@ -61,18 +112,409 @@
       "partes_adversarias": [],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
+    },
+    {
+      "id": 16285792,
+      "process_number": null,
+      "protocol_number": "4193/26",
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "TCM",
+      "group": "PÚBLICO",
+      "status_closure": null,
+      "created_at": "2026-07-01 16:07:48",
+      "process_date": "2026-07-01",
+      "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
+      "movements": [],
+      "partes_adversarias": [],
+      "fase_grupo": "arquivados",
+      "tribunal": "—"
+    },
+    {
+      "id": 16604432,
+      "process_number": null,
+      "protocol_number": "5066/26",
+      "folder": null,
+      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
+      "step": "ADMINISTRATIVO",
+      "type": "TCM",
+      "group": "PÚBLICO",
+      "status_closure": "2026-08-27 11:24:39",
+      "created_at": "2026-07-14 15:27:23",
+      "process_date": "2026-07-03",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [],
+      "partes_adversarias": [],
+      "fase_grupo": "conhecimento",
+      "tribunal": "—"
+    },
+    {
+      "id": 16605141,
+      "process_number": null,
+      "protocol_number": "5274/26",
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "TCM",
+      "group": "PÚBLICO",
+      "status_closure": "2026-08-10 16:44:36",
+      "created_at": "2026-07-14 15:46:07",
+      "process_date": "2026-07-10",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [],
+      "partes_adversarias": [],
+      "fase_grupo": "arquivados",
+      "tribunal": "—"
+    },
+    {
+      "id": 16669503,
+      "process_number": "5429191-53.2020.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "AÇÃO ANULATÓRIA",
+      "group": "PÚBLICO",
+      "status_closure": null,
+      "created_at": "2026-07-16 17:17:37",
+      "process_date": "2026-07-16",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-10-23",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Transitado em Julgado (20/10/2026 15:23:26))"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Transitado em Julgado - transitado em julgado no dia 20/10/2026"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Processo baixado à origem/devolvido"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Wilian Fernandes Gomes (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Levy Miguel Dos Santos (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Gilsilon Moreira Da Silva (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Renato Mariano De Oliveira (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Gabriel Gonçalves Borges Neto (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Daniel Pereira Da Silva (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de EQUATORIAL GOIÁS DISTRIBUIDORA DE ENERGIA S.A. (Referente à Mov. Transitado em Julgado - 20/10/2026 15:23:26)"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "DANIEL PEREIRA DA SILVA"
+        },
+        {
+          "name": "EQUATORIAL GOIÁS DISTRIBUIDORA DE ENERGIA S.A."
+        },
+        {
+          "name": "GABRIEL GONÇALVES BORGES NETO"
+        },
+        {
+          "name": "GILSILON MOREIRA DA SILVA"
+        },
+        {
+          "name": "JOSE ORLANDO FORZANI"
+        },
+        {
+          "name": "LEVY MIGUEL DOS SANTOS"
+        },
+        {
+          "name": "RENATO MARIANO DE OLIVEIRA"
+        },
+        {
+          "name": "WILIAN FERNANDES GOMES"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 16766284,
+      "process_number": null,
+      "protocol_number": "1931/26",
+      "folder": null,
+      "stage": "ANÁLISE DE RESULTADOS",
+      "step": "MARKETING",
+      "type": "TCM",
+      "group": "PÚBLICO",
+      "status_closure": "2026-08-26 14:40:20",
+      "created_at": "2026-07-21 13:15:11",
+      "process_date": "2026-07-21",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [],
+      "partes_adversarias": [],
+      "fase_grupo": "conhecimento",
+      "tribunal": "—"
+    },
+    {
+      "id": 18679176,
+      "process_number": "5985111-42.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "AGRAVO DE INSTRUMENTO",
+      "group": "PÚBLICO",
+      "status_closure": null,
+      "created_at": "2026-10-02 15:52:40",
+      "process_date": "2026-09-30",
+      "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-12-16",
+          "header": "TJGO",
+          "title": "Transitado em Julgado - CERTIDÃO DE TRANSITO EM JULGADO 15/12/2026"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
+          "date": "2026-10-23",
+          "header": "TJGO",
+          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação (11/10/2026 15:00:45))"
+        },
+        {
+          "date": "2026-10-16",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por (Polo Ativo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação (11/10/2026 15:00:45))"
+        },
+        {
+          "date": "2026-10-14",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação (11/10/2026 15:00:45))"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Adv(s). de Municipio De Palmeiras De Goias - Polo Ativo (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação - 11/10/2026 15:00:45)"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Palmeiras de Goiás - Promotoria das Fazendas Públicas (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação - 11/10/2026 15:00:45)"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Cível (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação - 11/10/2026 15:00:45)"
+        },
+        {
+          "date": "2026-10-13",
+          "header": "TJGO",
+          "title": "Ofício(s) Expedido(s) - OFÍCIO COMUNICATÓRIO"
+        },
+        {
+          "date": "2026-10-11",
+          "header": "TJGO",
+          "title": "Julgamento -> Com Resolução do Mérito -> Conhecimento em Parte e Não-Provimento ou Denegação - DECISÃO MONOCRÁTICA - decisão interlocutória mantida."
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "MINISTERIO PUBLICO DO ESTADO DE GOIAS"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 18973805,
+      "process_number": "6012204-77.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO DO RECURSO",
+      "step": "RECURSAL",
+      "type": "AGRAVO DE INSTRUMENTO",
+      "group": "CÍVEL",
+      "status_closure": null,
+      "created_at": "2026-10-20 11:55:12",
+      "process_date": "2026-10-07",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-12-10",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento (09/12/2026 14:13:53))"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "TJGO",
+          "title": "Habilitação Responsável - Promotor Responsável Habilitado: Flavian Cristiane Viga da Silveira"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "TJGO",
+          "title": "Desabilitação de Responsável - Promotor Responsável Desabilitado: Cyro Terra Peres"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - (Sessão do dia 01/02/2027 10:00:00 (Virtual) - PROCESSO CÍVEL E DO TRABALHO -> Recursos -> Agravos -> Agravo Interno Cível - Cabe Pedido de Sustentação Oral )"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 09/12/2026 14:13:53)"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Cível (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 09/12/2026 14:13:53)"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Superintendência Judiciária do 1° Grau - MP/GO (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 09/12/2026 14:13:53)"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento (09/12/2026 14:13:53))"
+        },
+        {
+          "date": "2026-12-05",
+          "header": "TJGO",
+          "title": "Relatório -> Pauta -> Pedido de inclusão em pauta - Providência."
+        },
+        {
+          "date": "2026-11-19",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Despacho -> Mero Expediente (11/11/2026 20:57:20))"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "OSVALDO CASSIANO DE FARIA"
+        },
+        {
+          "name": "MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS"
+        }
+      ],
+      "fase_grupo": "recursal",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 19051339,
+      "process_number": "5859318-93.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "AÇÃO CIVIL DE IMPROBIDADE ADMINISTRATIVA",
+      "group": "CÍVEL",
+      "status_closure": null,
+      "created_at": "2026-10-23 11:07:17",
+      "process_date": "2026-09-09",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-11-09",
+          "header": "TJGO",
+          "title": "Certidão Expedida - CERTIDÃO DE MANIFESTAÇÃO E CONCLUSÃO"
+        },
+        {
+          "date": "2026-11-09",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Juntada de Documento - Ofício Comunicatório"
+        },
+        {
+          "date": "2026-10-28",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Certidão Expedida (20/10/2026 10:47:27))"
+        },
+        {
+          "date": "2026-10-23",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Certidão Expedida - INTIMAÇÃO DAS PARTES PARA ESPECIFICAREM PROVAS"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Palmeiras de Goiás - Promotoria das Fazendas Públicas (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por (Polo Ativo) Antonella da Cunha Paladino (Referente à Mov. Certidão Expedida (20/10/2026 10:47:27))"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Parecer"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "OSVALDO CASSIANO DE FARIA"
+        },
+        {
+          "name": "GOIAS MP PROCURADORIA GERAL DE JUSTIÇA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
     }
   ],
   "atividade_90d": {
-    "total": 0,
+    "total": 2,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 0,
+      "Acompanhamento": 2,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": null
+    "ultima_data": "2026-10-14"
   }
 }

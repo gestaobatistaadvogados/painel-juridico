@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:56:23-03:00",
-    "gerado_em_humano": "28/06/2026 07:56",
+    "gerado_em": "2026-12-21T11:37:35-03:00",
+    "gerado_em_humano": "21/12/2026 11:37",
     "slug_url": "painel-municipio-cristianopolis-2026-4drz",
     "departamento": "direito_publico"
   },
@@ -31,16 +31,6 @@
           "date": "2022-11-28",
           "header": "TRF01",
           "title": "Processo Suspenso ou Sobrestado por Por decisão judicial"
-        },
-        {
-          "date": "2022-11-28",
-          "header": "TRF01",
-          "title": "Processo Suspenso ou Sobrestado por Por decisão judicial"
-        },
-        {
-          "date": "2022-08-16",
-          "header": "TRF01",
-          "title": "Juntada de manifestação"
         },
         {
           "date": "2022-08-16",
@@ -76,6 +66,16 @@
           "date": "2022-08-03",
           "header": "TRF01",
           "title": "Juntada de Certidão"
+        },
+        {
+          "date": "2022-08-03",
+          "header": "TRF01",
+          "title": "Processo devolvido à Secretaria"
+        },
+        {
+          "date": "2022-07-19",
+          "header": "TRF01",
+          "title": "Levantada a suspensão ou sobrestamento dos autos"
         }
       ],
       "partes_adversarias": [
@@ -101,54 +101,54 @@
       "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
       "movements": [
         {
-          "date": "2026-06-15",
+          "date": "2026-12-08",
           "header": "TJGO",
-          "title": "Juntada -> Petição -> Parecer - Manifestação"
+          "title": "Juntada -> Petição - Parecer"
         },
         {
-          "date": "2026-06-15",
+          "date": "2026-11-26",
           "header": "TJGO",
-          "title": "Juntada -> Petição -> Parecer - Manifestação"
+          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Despacho -> Mero Expediente (10/11/2026 19:48:48))"
         },
         {
-          "date": "2026-06-08",
+          "date": "2026-11-26",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Juntada de Documento (28/05/2026 12:20:45))"
+          "title": "Intimação Lida - Automaticamente para (Polo Ativo)Municipio De Cristianopolis (Referente à Mov. Despacho -> Mero Expediente (10/11/2026 19:48:48))"
         },
         {
-          "date": "2026-05-28",
+          "date": "2026-11-16",
           "header": "TJGO",
-          "title": "Juntada de Documento - SEMAD - demanda em andamento"
+          "title": "Intimação Expedida - On-line para Santa Cruz de Goiás - Promotoria das Fazendas Públicas (Referente à Mov. Despacho -> Mero Expediente - 10/11/2026 19:48:48)"
         },
         {
-          "date": "2026-05-28",
+          "date": "2026-11-16",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Santa Cruz de Goiás - Promotoria das Fazendas Públicas (Referente Ã Mov. Juntada de Documento - 28/05/2026 12:20:45)"
+          "title": "Intimação Expedida - On-line para Adv(s). de Municipio De Cristianopolis - Polo Ativo (Referente à Mov. Despacho -> Mero Expediente - 10/11/2026 19:48:48)"
         },
         {
-          "date": "2026-03-30",
+          "date": "2026-11-10",
           "header": "TJGO",
-          "title": "Juntada de Documento - SEMAD - demanda em andamento"
+          "title": "Despacho -> Mero Expediente - ouvir partes sobre doc"
         },
         {
-          "date": "2026-03-27",
+          "date": "2026-11-09",
           "header": "TJGO",
-          "title": "Juntada de Documento - Recibo - solicita resposta SEMAD"
+          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Ofício Respondido (28/10/2026 15:10:35))"
         },
         {
-          "date": "2026-02-20",
+          "date": "2026-10-28",
           "header": "TJGO",
-          "title": "Ofício Respondido - OFÍCIO Nº 9416/2026/CBM - Defesa Civil"
+          "title": "Ofício Respondido - OFÍCIO Nº 7319/2026/SEMAD"
         },
         {
-          "date": "2026-01-22",
+          "date": "2026-10-28",
           "header": "TJGO",
-          "title": "Ofício Efetivado - (Referente à Mov. Despacho -> Mero Expediente (10/10/2025 16:27:49))"
+          "title": "Intimação Expedida - On-line para Santa Cruz de Goiás - Promotoria das Fazendas Públicas (Referente à Mov. Ofício Respondido - 28/10/2026 15:10:35)"
         },
         {
-          "date": "2026-01-21",
+          "date": "2026-10-16",
           "header": "TJGO",
-          "title": "Ofício(s) Expedido(s) -"
+          "title": "Juntada -> Petição - Petição - Manifestação"
         }
       ],
       "partes_adversarias": [
@@ -174,54 +174,54 @@
       "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
       "movements": [
         {
-          "date": "2026-06-24",
+          "date": "2026-07-14",
           "header": "TJGO",
-          "title": "Autos Conclusos - (Ao Desembargador - Altair Guerra da Costa - Desembargador)"
+          "title": "Processo Arquivado"
         },
         {
-          "date": "2026-06-24",
+          "date": "2026-07-13",
           "header": "TJGO",
-          "title": "Autos Conclusos - (Ao Desembargador - José Proto de Oliveira - Desembargador)"
+          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Municipio De Cristianopolis (Referente à Mov. Voto -> Outros Votos -> Voto vencido (01/07/2026 09:42:33))"
         },
         {
-          "date": "2026-06-24",
+          "date": "2026-07-10",
           "header": "TJGO",
-          "title": "Retirado de Pauta - (Sessão do dia 23/06/2026 09:00)"
+          "title": "Intimação Lida - Por Tiago Santana Gonçalves (Referente à Mov. Voto -> Outros Votos -> Voto vencido (01/07/2026 09:42:33))"
         },
         {
-          "date": "2026-06-19",
+          "date": "2026-07-09",
           "header": "TJGO",
-          "title": "Despacho -> Mero Expediente - Despacho"
+          "title": "Intimação Lida - Automaticamente para Ministério Público (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento (27/06/2026 09:03:17))"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-07-09",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Municipio De Cristianopolis (Referente à Mov. Sessão Julgamento Adiado (24/04/2026 14:16:22))"
+          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Municipio De Cristianopolis (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento (27/06/2026 09:03:17))"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-07-02",
           "header": "TJGO",
-          "title": "Despacho -> Pauta -> Pedido de inclusão em pauta"
+          "title": "Intimação Lida - Por Waldir Lara Cardoso (Referente à Mov. Voto -> Outros Votos -> Voto vencido (01/07/2026 09:42:33))"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-07-01",
           "header": "TJGO",
-          "title": "Pauta -> Inclusão em Pauta de Sessão Virtual -> Para Julgamento - (Adiado na sessão de: 27/04/2026 10:00 - Próxima sessão prevista: 23/06/2026 09:00)"
+          "title": "Voto -> Outros Votos -> Voto vencido"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-07-01",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Petição - Manifestação"
+          "title": "Ofício(s) Expedido(s) - OFÍCIO COMUNICATÓRIO"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-07-01",
           "header": "TJGO",
-          "title": "Pedido de Vista - (Ao Desembargador - Altair Guerra da Costa - Desembargador)"
+          "title": "Intimação Expedida - On-line para Santa Cruz de Goiás - Promotoria das Fazendas Públicas (Referente à Mov. Voto -> Outros Votos -> Voto vencido - 01/07/2026 09:42:33)"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-07-01",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ O RELATOR"
+          "title": "Intimação Expedida - On-line para Adv(s). de Municipio De Cristianopolis - Polo Passivo (Referente à Mov. Voto -> Outros Votos -> Voto vencido - 01/07/2026 09:42:33)"
         }
       ],
       "partes_adversarias": [
@@ -247,54 +247,54 @@
       "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
       "movements": [
         {
-          "date": "2026-06-09",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Prazo Decorrido - (UPJ) - PRAZO DECORRIDO P/ RECURSO PRECATÓRIO/RPV"
+          "title": "Certidão Expedida - (UPJ) - PRECATÓRIO EXPEDIDO - ARQUIVAMENTO"
         },
         {
-          "date": "2026-04-17",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para (Polo Ativo)Estado De Goias (Referente à Mov. Decisão -> Impugnação ao Cumprimento de Sentença -> Não-Acolhimento (07/04/2026 20:59:43))"
+          "title": "Processo Arquivado"
         },
         {
-          "date": "2026-04-17",
+          "date": "2026-10-05",
           "header": "TJGO",
-          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Município De Cristianópolis (Referente à Mov. Decisão -> Impugnação ao Cumprimento de Sentença -> Não-Acolhimento (07/04/2026 20:59:43))"
+          "title": "Juntada de Documento - 782210 - ASSOCIACAO DE PROCURADORES DO ESTADO DE GOIAS"
         },
         {
-          "date": "2026-04-09",
+          "date": "2026-09-28",
           "header": "TJGO",
-          "title": "Juntada -> Petição -"
+          "title": "Intimação Lida - Automaticamente para (Polo Ativo)Estado De Goias (Referente à Mov. Precatório Enviado ao Tribunal (11/09/2026 13:05:10))"
         },
         {
-          "date": "2026-04-09",
+          "date": "2026-09-28",
           "header": "TJGO",
-          "title": "Juntada -> Petição"
+          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Município De Cristianópolis (Referente à Mov. Precatório Enviado ao Tribunal (11/09/2026 13:05:10))"
         },
         {
-          "date": "2026-04-07",
+          "date": "2026-09-18",
           "header": "TJGO",
-          "title": "Decisão -> Impugnação ao Cumprimento de Sentença -> Não-Acolhimento - Homologação quantum debeatur - Homologa cálculos CUC - Expedir precatório"
+          "title": "Intimação Expedida - On-line para Adv(s). de Estado De Goias (Referente à Mov. Precatório Enviado ao Tribunal - 11/09/2026 13:05:10)"
         },
         {
-          "date": "2026-04-07",
+          "date": "2026-09-18",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Adv(s). de Município De Cristianópolis (Referente à Mov. Decisão -> Impugnação ao Cumprimento de Sentença -> Não-Acolhimento (CNJ:14233) - )"
+          "title": "Intimação Expedida - On-line para Adv(s). de Município De Cristianópolis (Referente à Mov. Precatório Enviado ao Tribunal - 11/09/2026 13:05:10)"
         },
         {
-          "date": "2026-04-07",
+          "date": "2026-09-11",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Adv(s). de Estado De Goias (Referente à Mov. Decisão -> Impugnação ao Cumprimento de Sentença -> Não-Acolhimento (CNJ:14233) - )"
+          "title": "Precatório Enviado ao Tribunal - Para Departamento de Precatórios - DEPRE"
         },
         {
-          "date": "2026-02-03",
+          "date": "2026-09-10",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Certidão Expedida - MIGRAÇÃO PRECATÓRIO - PROAD PARA PROJUDI AGUARDA ASSINATURA MAGISTRADO(A)."
         },
         {
-          "date": "2026-01-28",
+          "date": "2026-07-20",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Petição - Manifestação"
+          "title": "Intimação Lida - Automaticamente para (Polo Passivo)Município De Cristianópolis (Referente à Mov. Certidão Expedida (09/07/2026 10:41:07))"
         }
       ],
       "partes_adversarias": [
@@ -320,6 +320,11 @@
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
       "movements": [
         {
+          "date": "2026-09-21",
+          "header": "TRF01",
+          "title": "Conclusos para decisão"
+        },
+        {
           "date": "2026-06-24",
           "header": "TRF01",
           "title": "Juntada de contrarrazões"
@@ -335,16 +340,6 @@
           "title": "Decorrido prazo de MUNICIPIO DE CRISTIANOPOLIS em 27/02/2026 23:59."
         },
         {
-          "date": "2026-02-28",
-          "header": "TRF01",
-          "title": "Decorrido prazo de MUNICIPIO DE CRISTIANOPOLIS em 27/02/2026 23:59."
-        },
-        {
-          "date": "2026-01-13",
-          "header": "TRF01",
-          "title": "Juntada de embargos de declaração"
-        },
-        {
           "date": "2026-01-13",
           "header": "TRF01",
           "title": "Juntada de embargos de declaração"
@@ -355,9 +350,9 @@
           "title": "Juntada de certidão"
         },
         {
-          "date": "2025-12-12",
+          "date": "2025-12-05",
           "header": "TRF01",
-          "title": "Juntada de certidão"
+          "title": "Julgado improcedente o pedido"
         },
         {
           "date": "2025-12-05",
@@ -368,6 +363,11 @@
           "date": "2025-12-05",
           "header": "TRF01",
           "title": "Expedida/certificada a comunicação eletrônica"
+        },
+        {
+          "date": "2025-12-05",
+          "header": "TRF01",
+          "title": "Juntada de Certidão"
         }
       ],
       "partes_adversarias": [
@@ -557,18 +557,36 @@
       "partes_adversarias": [],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
+    },
+    {
+      "id": 18450546,
+      "process_number": null,
+      "protocol_number": "6689/25",
+      "folder": null,
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
+      "step": "RECURSAL",
+      "type": "TCM",
+      "group": "PÚBLICO",
+      "status_closure": "2026-09-22 15:03:08",
+      "created_at": "2026-09-22 15:01:00",
+      "process_date": "2026-09-22",
+      "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
+      "movements": [],
+      "partes_adversarias": [],
+      "fase_grupo": "recursal",
+      "tribunal": "—"
     }
   ],
   "atividade_90d": {
-    "total": 4,
+    "total": 2,
     "categorias": {
-      "Peças": 1,
+      "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 1,
+      "Acompanhamento": 2,
       "Diligências": 0,
-      "Outras": 2
+      "Outras": 0
     },
-    "ultima_data": "2026-06-24"
+    "ultima_data": "2026-10-13"
   }
 }

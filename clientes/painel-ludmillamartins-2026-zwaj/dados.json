@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:52:09-03:00",
-    "gerado_em_humano": "28/06/2026 07:52",
+    "gerado_em": "2026-12-21T11:32:58-03:00",
+    "gerado_em_humano": "21/12/2026 11:32",
     "slug_url": "painel-ludmillamartins-2026-zwaj",
     "departamento": "direito_privado"
   },
@@ -18,8 +18,8 @@
       "process_number": "0751570-41.2025.8.07.0000",
       "protocol_number": null,
       "folder": null,
-      "stage": "RECURSO JULGADO (ENTRE EM CONTATO CONOSCO)",
-      "step": "RECURSAL",
+      "stage": "ELABORAÇÃO DE CÁLCULO",
+      "step": "EXECUÇÃO/COBRANÇA",
       "type": "AGRAVO DE INSTRUMENTO",
       "group": "PRIVADO",
       "status_closure": "2026-05-08 16:29:33",
@@ -27,6 +27,26 @@
       "process_date": null,
       "responsible": "FELLIPE LOPES",
       "movements": [
+        {
+          "date": "2026-06-25",
+          "header": "TJDFT",
+          "title": "Arquivado Definitivamente"
+        },
+        {
+          "date": "2026-06-25",
+          "header": "TJDFT",
+          "title": "Expedição de Certidão."
+        },
+        {
+          "date": "2026-06-24",
+          "header": "TJDFT",
+          "title": "Transitado em Julgado em 23/06/2026"
+        },
+        {
+          "date": "2026-06-23",
+          "header": "TJDFT",
+          "title": "Decorrido prazo de LUDMILLA MARTINS NEVES em 22/06/2026 23:59."
+        },
         {
           "date": "2026-05-29",
           "header": "TJDFT",
@@ -50,108 +70,12 @@
         {
           "date": "2026-05-04",
           "header": "TJDFT",
-          "title": "Expedição de Intimação de Pauta."
+          "title": "Inclusão do processo para julgamento eletrônico de mérito"
         },
         {
           "date": "2026-05-04",
           "header": "TJDFT",
-          "title": "Inclusão do processo para julgamento eletrônico de mérito"
-        },
-        {
-          "date": "2026-04-23",
-          "header": "TJDFT",
-          "title": "Recebidos os autos"
-        },
-        {
-          "date": "2026-02-27",
-          "header": "TJDFT",
-          "title": "Conclusos para decisão - Magistrado(a) MARIA LEONOR LEIKO AGUENA"
-        },
-        {
-          "date": "2026-02-25",
-          "header": "TJDFT",
-          "title": "Publicado Decisão em 24/02/2026."
-        },
-        {
-          "date": "2026-02-24",
-          "header": "TJDFT",
-          "title": "Disponibilizado no DJ Eletrônico em 23/02/2026"
-        }
-      ],
-      "partes_adversarias": [
-        {
-          "name": "JOSE ANTONIO MOSQUERA JUNIOR"
-        },
-        {
-          "name": "UOSTON CARVALHO DA SILVA"
-        }
-      ],
-      "fase_grupo": "recursal",
-      "tribunal": "TJDFT"
-    },
-    {
-      "id": 13412761,
-      "process_number": "0751093-15.2025.8.07.0001",
-      "protocol_number": null,
-      "folder": null,
-      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
-      "step": "ADMINISTRATIVO",
-      "type": "POSSE",
-      "group": "CÍVEL",
-      "status_closure": "2025-07-26 00:00:00",
-      "created_at": "2025-05-27 00:00:00",
-      "process_date": "2025-09-24",
-      "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
-      "movements": [
-        {
-          "date": "2026-05-28",
-          "header": "TJDFT",
-          "title": "Juntada de Petição de petição"
-        },
-        {
-          "date": "2026-04-28",
-          "header": "TJDFT",
-          "title": "Conclusos para julgamento para Juiz(a) RENATO CASTRO TEIXEIRA MARTINS"
-        },
-        {
-          "date": "2026-04-24",
-          "header": "TJDFT",
-          "title": "Proferido despacho de mero expediente"
-        },
-        {
-          "date": "2026-04-24",
-          "header": "TJDFT",
-          "title": "Recebidos os autos"
-        },
-        {
-          "date": "2026-04-22",
-          "header": "TJDFT",
-          "title": "Conclusos para decisão para Juiz(a) RENATO CASTRO TEIXEIRA MARTINS"
-        },
-        {
-          "date": "2026-04-17",
-          "header": "TJDFT",
-          "title": "Juntada de Petição de impugnação"
-        },
-        {
-          "date": "2026-03-27",
-          "header": "TJDFT",
-          "title": "Publicado Certidão em 26/03/2026."
-        },
-        {
-          "date": "2026-03-26",
-          "header": "TJDFT",
-          "title": "Disponibilizado no DJ Eletrônico em 25/03/2026"
-        },
-        {
-          "date": "2026-03-24",
-          "header": "TJDFT",
-          "title": "Expedição de Certidão."
-        },
-        {
-          "date": "2026-03-23",
-          "header": "TJDFT",
-          "title": "Juntada de Petição de contestação"
+          "title": "Expedição de Intimação de Pauta."
         }
       ],
       "partes_adversarias": [
@@ -164,6 +88,158 @@
       ],
       "fase_grupo": "conhecimento",
       "tribunal": "TJDFT"
+    },
+    {
+      "id": 13412761,
+      "process_number": "0751093-15.2025.8.07.0001",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "POSSE",
+      "group": "CÍVEL",
+      "status_closure": "2025-07-26 00:00:00",
+      "created_at": "2025-05-27 00:00:00",
+      "process_date": "2025-09-24",
+      "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-11-25",
+          "header": "TJDFT",
+          "title": "Conclusos para julgamento para Juiz(a) RENATO CASTRO TEIXEIRA MARTINS"
+        },
+        {
+          "date": "2026-11-24",
+          "header": "TJDFT",
+          "title": "Juntada de Petição de petição"
+        },
+        {
+          "date": "2026-11-19",
+          "header": "TJDFT",
+          "title": "Publicado Despacho em 18/11/2026."
+        },
+        {
+          "date": "2026-11-18",
+          "header": "TJDFT",
+          "title": "Disponibilizado no DJ Eletrônico em 17/11/2026"
+        },
+        {
+          "date": "2026-11-13",
+          "header": "TJDFT",
+          "title": "Proferido despacho de mero expediente"
+        },
+        {
+          "date": "2026-11-13",
+          "header": "TJDFT",
+          "title": "Recebidos os autos"
+        },
+        {
+          "date": "2026-11-05",
+          "header": "TJDFT",
+          "title": "Decorrido prazo de JOSE ANTONIO MOSQUERA JUNIOR em 04/11/2026 23:59."
+        },
+        {
+          "date": "2026-11-05",
+          "header": "TJDFT",
+          "title": "Decorrido prazo de JOSE ANTONIO MOSQUERA JUNIOR - CPF: 619.096.961-53 (REQUERIDO) em 04/11/2026."
+        },
+        {
+          "date": "2026-11-05",
+          "header": "TJDFT",
+          "title": "Conclusos para decisão para Juiz(a) RENATO CASTRO TEIXEIRA MARTINS"
+        },
+        {
+          "date": "2026-11-04",
+          "header": "TJDFT",
+          "title": "Juntada de Petição de petição"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "JOSE ANTONIO MOSQUERA JUNIOR"
+        },
+        {
+          "name": "UOSTON CARVALHO DA SILVA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJDFT"
+    },
+    {
+      "id": 17569418,
+      "process_number": "5780159-08.2026.8.09.0051",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "EMBARGOS DE TERCEIRO",
+      "group": "PRIVADO",
+      "status_closure": null,
+      "created_at": "2026-08-19 11:08:46",
+      "process_date": "2026-08-19",
+      "responsible": "FELLIPE LOPES",
+      "movements": [
+        {
+          "date": "2026-09-24",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Decisão -> Outras Decisões - CANCELAMENTO DISTRIBUIÇÃO - FALTA PAGTO CUSTAS"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ll Capital Holding Ltda (Referente à Mov. Decisão -> Outras Decisões (CNJ:12164) - )"
+        },
+        {
+          "date": "2026-09-18",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Ll Capital Holding Ltda (Referente à Mov. Decisão -> Outras Decisões (18/09/2026 15:47:54))"
+        },
+        {
+          "date": "2026-09-17",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Ll Capital Holding Ltda em 04/09/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (19/08/2026 20:38:57))"
+        },
+        {
+          "date": "2026-09-17",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-08-19",
+          "header": "TJGO",
+          "title": "Peticão Enviada"
+        },
+        {
+          "date": "2026-08-19",
+          "header": "TJGO",
+          "title": "Processo Distribuído - Goiânia - 1ª UPJ Varas Cíveis: 1ª, 2ª, 3ª, 4ª e 32ª (Dependente) - Distribuído para: Jonas Nunes Resende"
+        },
+        {
+          "date": "2026-08-19",
+          "header": "TJGO",
+          "title": "Autos Conclusos"
+        },
+        {
+          "date": "2026-08-19",
+          "header": "TJGO",
+          "title": "Juntada de Documento - Informativo BERNA: A BERNA IA nao detectou, no sistema Projudi/PJD, outros processos envolvendo as mesmas partes."
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "LL CAPITAL HOLDING LTDA"
+        },
+        {
+          "name": "BANCO BRADESCO FINANCIAMENTOS S.A."
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
     }
   ],
   "atividade_90d": {

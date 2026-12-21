@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:24:29-03:00",
-    "gerado_em_humano": "28/06/2026 08:24",
+    "gerado_em": "2026-12-21T12:16:32-03:00",
+    "gerado_em_humano": "21/12/2026 12:16",
     "slug_url": "painel-pc-osvaldocassiano-2026-uhts",
     "departamento": "direito_criminal"
   },
@@ -28,54 +28,54 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
-          "date": "2026-04-28",
+          "date": "2026-12-17",
           "header": "TJGO",
           "title": "Autos Conclusos - P/ DECISÃO"
         },
         {
-          "date": "2026-04-27",
+          "date": "2026-11-24",
           "header": "TJGO",
-          "title": "Decorrido Prazo - para Meta Servicos Ltda em 24/04/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (13/04/2026 14:33:55))"
+          "title": "Juntada -> Petição"
         },
         {
-          "date": "2026-04-27",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Decorrido Prazo - para Constantino Pires Abadia Jayme em 24/04/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (13/04/2026 14:33:55))"
+          "title": "Certidão Expedida - diligência processual"
         },
         {
-          "date": "2026-04-27",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Decorrido Prazo - para Maid Alcione Macedo E Silva Faria em 24/04/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (13/04/2026 14:33:55))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Decisão -> Outras Decisões - 17/11/2026 17:50:53)"
         },
         {
-          "date": "2026-04-27",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Decorrido Prazo - para Osvaldo Cassiano De Faria em 24/04/2026 23:59:59 (Referente à Mov. Despacho -> Mero Expediente (13/04/2026 14:33:55))"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Decisão -> Outras Decisões - 17/11/2026 17:50:53)"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Despacho -> Mero Expediente -"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Constantino Pires Abadia Jayme (Referente à Mov. Decisão -> Outras Decisões - 17/11/2026 17:50:53)"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Decisão -> Outras Decisões (17/11/2026 17:50:53))"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente à Mov. Decisão -> Outras Decisões (17/11/2026 17:50:53))"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-18",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Constantino Pires Abadia Jayme (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Constantino Pires Abadia Jayme (Referente à Mov. Decisão -> Outras Decisões (17/11/2026 17:50:53))"
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-11-17",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de MSL (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
+          "title": "Decisão -> Outras Decisões"
         }
       ],
       "partes_adversarias": [
@@ -101,9 +101,44 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Certidão Expedida - diligência"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Certidão Expedida - conclusão"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-10-27",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Pedido de revelia e julgamento antecipado parcial do mérito"
+        },
+        {
+          "date": "2026-10-07",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Procuração/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO"
+        },
+        {
+          "date": "2026-10-07",
+          "header": "TJGO",
+          "title": "Habilitação Admitida pela Serventia - Advogado Habilitado: SOFIA ROCHA RAMOS - Parte: Osvaldo Cassiano De Faria (Polo Ativo)"
+        },
+        {
+          "date": "2026-09-30",
+          "header": "TJGO",
+          "title": "Despacho -> Mero Expediente"
+        },
+        {
           "date": "2026-06-03",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Autos Conclusos - P/ DECISÃƒO"
         },
         {
           "date": "2026-05-09",
@@ -114,41 +149,6 @@
           "date": "2026-03-24",
           "header": "TJGO",
           "title": "Citação Efetivada - Citação aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda."
-        },
-        {
-          "date": "2026-03-23",
-          "header": "TJGO",
-          "title": "Citação Expedida - Via Domicílio Eletrônico para (Polo Passivo) FSOBL (comunicação: 109687645432563873130682770)"
-        },
-        {
-          "date": "2026-02-03",
-          "header": "TJGO",
-          "title": "Despacho -> Mero Expediente"
-        },
-        {
-          "date": "2026-02-03",
-          "header": "TJGO",
-          "title": "Despacho -> Mero Expediente -"
-        },
-        {
-          "date": "2026-01-30",
-          "header": "TJGO",
-          "title": "Autos Conclusos - P/ DESPACHO"
-        },
-        {
-          "date": "2026-01-19",
-          "header": "TJGO",
-          "title": "Juntada -> Petição - Emenda a Inicial"
-        },
-        {
-          "date": "2026-01-16",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -> Mero Expediente (16/01/2026 06:10:03))"
-        },
-        {
-          "date": "2026-01-16",
-          "header": "TJGO",
-          "title": "Despacho -> Mero Expediente -"
         }
       ],
       "partes_adversarias": [
@@ -174,6 +174,46 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
+          "date": "2026-12-11",
+          "header": "TJGO",
+          "title": "Certidão Expedida - retificação de polo passivo"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-11-16",
+          "header": "TJGO",
+          "title": "Despacho -> Mero Expediente"
+        },
+        {
+          "date": "2026-10-27",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Impugnação - Impugnação à contestação e manifestação sobre os embargos de declaração"
+        },
+        {
+          "date": "2026-10-07",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Procuração/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO"
+        },
+        {
+          "date": "2026-10-07",
+          "header": "TJGO",
+          "title": "Habilitação Admitida pela Serventia - Advogado Habilitado: SOFIA ROCHA RAMOS - Partes: Osvaldo Cassiano De Faria (Polo Ativo); Katia Pereira Coelho Camargo (Polo Ativo)"
+        },
+        {
+          "date": "2026-08-10",
+          "header": "TJGO",
+          "title": "Prazo Decorrido - prazo decorrido sem manifestação da parte requerente"
+        },
+        {
+          "date": "2026-08-10",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
           "date": "2026-06-16",
           "header": "TJGO",
           "title": "Despacho -> Mero Expediente"
@@ -181,47 +221,7 @@
         {
           "date": "2026-06-16",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -> Mero Expediente (16/06/2026 16:32:41))"
-        },
-        {
-          "date": "2026-06-16",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Katia Pereira Coelho Camargo (Referente à Mov. Despacho -> Mero Expediente (16/06/2026 16:32:41))"
-        },
-        {
-          "date": "2026-06-16",
-          "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
-        },
-        {
-          "date": "2026-06-16",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Katia Pereira Coelho Camargo (Referente à Mov. Despacho -> Mero Expediente (CNJ:11010) - )"
-        },
-        {
-          "date": "2026-03-02",
-          "header": "TJGO",
-          "title": "Juntada -> Petição -> Contestação - contestação"
-        },
-        {
-          "date": "2026-02-24",
-          "header": "TJGO",
-          "title": "Juntada -> Petição - Petição"
-        },
-        {
-          "date": "2026-02-19",
-          "header": "TJGO",
-          "title": "Autos Conclusos - P/ DESPACHO"
-        },
-        {
-          "date": "2026-02-18",
-          "header": "TJGO",
-          "title": "Juntada -> Petição"
-        },
-        {
-          "date": "2026-02-18",
-          "header": "TJGO",
-          "title": "Juntada -> Petição -"
         }
       ],
       "partes_adversarias": [
@@ -259,62 +259,286 @@
       "process_number": "5418215-74.2026.8.09.0117",
       "protocol_number": null,
       "folder": null,
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
+      "step": "RECURSAL",
       "type": "OBRIGAÇÃO DE FAZER",
       "group": "CÍVEL",
-      "status_closure": null,
+      "status_closure": "2026-11-24 10:54:47",
       "created_at": "2026-05-12 15:53:55",
       "process_date": "2026-05-12",
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
       "movements": [
         {
-          "date": "2026-06-10",
+          "date": "2026-12-04",
           "header": "TJGO",
-          "title": "Citação Efetivada - Citação aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda."
+          "title": "Decisão -> Não-Recebimento -> Recurso"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (CNJ:804) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ademir Luiz Lemes Godoy (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (CNJ:804) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Melk Janay Da Costa De Almeida Batista (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (CNJ:804) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de FSOBL (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (CNJ:804) - )"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (04/12/2026 15:40:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Ademir Luiz Lemes Godoy (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (04/12/2026 15:40:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Melk Janay Da Costa De Almeida Batista (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (04/12/2026 15:40:35))"
+        },
+        {
+          "date": "2026-12-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Facebook Servicos Online Do Brasil Ltda. (Referente à Mov. Decisão -> Não-Recebimento -> Recurso (04/12/2026 15:40:35))"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - ARGUIÇÃO DE DESERÇÃO"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        },
+        {
+          "name": "Parte sob sigilo legal"
+        },
+        {
+          "name": "Parte sob sigilo legal"
+        }
+      ],
+      "fase_grupo": "recursal",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 18973805,
+      "process_number": "6012204-77.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO DO RECURSO",
+      "step": "RECURSAL",
+      "type": "AGRAVO DE INSTRUMENTO",
+      "group": "CÍVEL",
+      "status_closure": null,
+      "created_at": "2026-10-20 11:55:12",
+      "process_date": "2026-10-07",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-12-10",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento (09/12/2026 14:13:53))"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "TJGO",
+          "title": "Habilitação Responsável - Promotor Responsável Habilitado: Flavian Cristiane Viga da Silveira"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "TJGO",
+          "title": "Desabilitação de Responsável - Promotor Responsável Desabilitado: Cyro Terra Peres"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - (Sessão do dia 01/02/2027 10:00:00 (Virtual) - PROCESSO CÍVEL E DO TRABALHO -> Recursos -> Agravos -> Agravo Interno Cível - Cabe Pedido de Sustentação Oral )"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 09/12/2026 14:13:53)"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Cível (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 09/12/2026 14:13:53)"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Superintendência Judiciária do 1° Grau - MP/GO (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento - 09/12/2026 14:13:53)"
+        },
+        {
+          "date": "2026-12-09",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -> Inclusão em Pauta de Sessão -> Para Julgamento (09/12/2026 14:13:53))"
+        },
+        {
+          "date": "2026-12-05",
+          "header": "TJGO",
+          "title": "Relatório -> Pauta -> Pedido de inclusão em pauta - Providência."
+        },
+        {
+          "date": "2026-11-19",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Despacho -> Mero Expediente (11/11/2026 20:57:20))"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        },
+        {
+          "name": "MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS"
+        }
+      ],
+      "fase_grupo": "recursal",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 19051339,
+      "process_number": "5859318-93.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "AÇÃO CIVIL DE IMPROBIDADE ADMINISTRATIVA",
+      "group": "CÍVEL",
+      "status_closure": null,
+      "created_at": "2026-10-23 11:07:17",
+      "process_date": "2026-09-09",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-11-09",
+          "header": "TJGO",
+          "title": "Certidão Expedida - CERTIDÃO DE MANIFESTAÇÃO E CONCLUSÃO"
+        },
+        {
+          "date": "2026-11-09",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Juntada de Documento - Ofício Comunicatório"
+        },
+        {
+          "date": "2026-10-28",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente à Mov. Certidão Expedida (20/10/2026 10:47:27))"
+        },
+        {
+          "date": "2026-10-23",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Certidão Expedida - INTIMAÇÃO DAS PARTES PARA ESPECIFICAREM PROVAS"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Palmeiras de Goiás - Promotoria das Fazendas Públicas (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Intimação Lida - Por (Polo Ativo) Antonella da Cunha Paladino (Referente à Mov. Certidão Expedida (20/10/2026 10:47:27))"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Parecer"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        },
+        {
+          "name": "GOIAS MP PROCURADORIA GERAL DE JUSTIÇA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 19808657,
+      "process_number": "6259702-88.2026.8.09.0117",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "INTERPELAÇÃO CRIMINAL - EXPLICAÇÃO JUDICIAL",
+      "group": "CRIMINAL",
+      "status_closure": null,
+      "created_at": "2026-11-26 15:05:54",
+      "process_date": "2026-11-26",
+      "responsible": "SEBASTIANA DE OLIVEIRA BATISTA",
+      "movements": [
+        {
+          "date": "2026-12-17",
           "header": "TJGO",
           "title": "Despacho -> Mero Expediente"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-12-16",
           "header": "TJGO",
-          "title": "Mandado Expedido - Para Palmeiras de Goiás - Central de Mandados (Mandado nº 7579102 / Para: Ademir Luiz Lemes Godoy)"
+          "title": "Decisão -> Declaração -> Incompetência"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-12-16",
           "header": "TJGO",
-          "title": "Mandado Expedido - Para Palmeiras de Goiás - Central de Mandados (Mandado nº 7579125 / Para: Melk Janay Da Costa De Almeida Batista)"
+          "title": "Processo Redistribuído - Palmeiras de Goiás - Vara Criminal (Direcionada Magistrado) - Distribuído para: JOSE CASSIO DE SOUSA FREITAS"
         },
         {
-          "date": "2026-06-09",
-          "header": "TJGO",
-          "title": "Citação Expedida - Via Domicílio Eletrônico para (Polo Passivo) FSOBL (comunicação: 109087635432563873103954071)"
-        },
-        {
-          "date": "2026-05-13",
+          "date": "2026-12-16",
           "header": "TJGO",
           "title": "Autos Conclusos - P/ DESPACHO"
         },
         {
-          "date": "2026-05-12",
-          "header": "TJGO",
-          "title": "Ato Ordinatório - Relatório de Possíveis Conexões"
-        },
-        {
-          "date": "2026-05-12",
-          "header": "TJGO",
-          "title": "Processo Distribuído - Palmeiras de Goiás - Juizado Especial Cível e Criminal (Normal) - Distribuído para: ANA CLÁUDIA PACHECO DAS CHAGAS"
-        },
-        {
-          "date": "2026-05-12",
+          "date": "2026-11-26",
           "header": "TJGO",
           "title": "Peticão Enviada"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Processo Distribuído - (Normal)Palmeiras de Goiás - Juizado Especial Cível e Criminal - Distribuído para: Luciana Oliveira de Almeida Maia da Silveira"
+        },
+        {
+          "date": "2026-11-26",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DESPACHO"
         }
       ],
       "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        },
         {
           "name": "Parte sob sigilo legal"
         },

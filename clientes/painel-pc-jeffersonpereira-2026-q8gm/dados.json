@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:22:12-03:00",
-    "gerado_em_humano": "28/06/2026 08:22",
+    "gerado_em": "2026-12-21T12:13:55-03:00",
+    "gerado_em_humano": "21/12/2026 12:13",
     "slug_url": "painel-pc-jeffersonpereira-2026-q8gm",
     "departamento": "direito_criminal"
   },
@@ -18,21 +18,72 @@
       "process_number": "5239109-73.2024.8.09.0166",
       "protocol_number": null,
       "folder": "834",
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
-      "step": "JUDICIAL",
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
+      "step": "RECURSAL",
       "type": "FALSIDADE IDEOLÓGICA",
       "group": "CRIMINAL",
       "status_closure": "2024-05-07 00:00:00",
       "created_at": "2024-05-07 00:00:00",
       "process_date": "2024-04-01",
       "responsible": "MYREYA ALVES DOS SANTOS",
-      "movements": [],
+      "movements": [
+        {
+          "date": "2026-12-18",
+          "header": "TJGO",
+          "title": "Retificação de Classe Processual - Houve uma mudança da classe \"158-PROCESSO CRIMINAL -> Recursos -> Apelação Criminal\" para a classe \"159-PROCESSO CRIMINAL -> Recursos -> Embargos de Declaração Criminal\" no Recurso Principal"
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TJGO",
+          "title": "Intimação Expedida - On-line para Procuradoria Geral de Justiça - Criminal (Referente à Mov. Despacho -> Mero Expediente - 16/12/2026 17:42:41)"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Embargos de declaração"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ O RELATOR"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJGO",
+          "title": "Despacho -> Mero Expediente - Vista à PGJ"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Despacho -> Mero Expediente"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Habilitação Admitida pela Serventia - Advogado Habilitado: LEANDRO DA SILVA BORBA - Partes: Jefferson Pereira E Silva (Polo Passivo); Danillo De Queiroz Ramos (Polo Passivo); Marcelo Gracia Canassa (Polo Passivo)"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Danillo De Queiroz Ramos (Referente à Mov. Despacho -> Mero Expediente - 15/12/2026 09:47:28)"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Jefferson Pereira E Silva (Referente à Mov. Despacho -> Mero Expediente - 15/12/2026 09:47:28)"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Marcelo Gracia Canassa (Referente à Mov. Despacho -> Mero Expediente - 15/12/2026 09:47:28)"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "MINISTERIO PUBLICO DO ESTADO DE GOIAS"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "recursal",
       "tribunal": "TJGO"
     },
     {
@@ -59,15 +110,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 1,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 1,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-06-24"
+    "ultima_data": null
   }
 }

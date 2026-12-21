@@ -1,15 +1,15 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:52:24-03:00",
-    "gerado_em_humano": "28/06/2026 07:52",
+    "gerado_em": "2026-12-21T11:33:17-03:00",
+    "gerado_em_humano": "21/12/2026 11:33",
     "slug_url": "painel-globaltekwindow-2026-94ar",
     "departamento": "direito_privado"
   },
   "cliente": {
-    "name": "GLOBALTEK WINDOW FILMS BRASIL - IMPORTACAO E DISTRIBUICAO LTDA",
+    "name": "GLOBALTEK WINDOW FILMS BRASIL - IMPORTACAO E DISTRIBUICAO LTDA / PELICULAS FACIL INDUSTRIA E COMERCIO DE FILMES DE ALTA",
     "identification": "**.***.***/****-41",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "identification_tipo": "PJ"
   },
   "processos": [
@@ -27,11 +27,6 @@
       "process_date": null,
       "responsible": "FELLIPE LOPES",
       "movements": [
-        {
-          "date": "2026-03-18",
-          "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
         {
           "date": "2026-03-18",
           "header": "TJGO",
@@ -55,7 +50,7 @@
         {
           "date": "2026-02-04",
           "header": "TJGO",
-          "title": "Intimação Expedida - On-line para Adv(s). de Estado De Goias (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (CNJ:459) - )"
+          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Ausência de pressupostos processuais"
         },
         {
           "date": "2026-02-04",
@@ -65,17 +60,22 @@
         {
           "date": "2026-02-04",
           "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -"
-        },
-        {
-          "date": "2026-02-04",
-          "header": "TJGO",
-          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção"
+          "title": "Intimação Expedida - On-line para Adv(s). de Estado De Goias (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (CNJ:459) - )"
         },
         {
           "date": "2026-02-04",
           "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Globaltek Window Films Brasil (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção (04/02/2026 15:20:12))"
+        },
+        {
+          "date": "2026-02-02",
+          "header": "TJGO",
+          "title": "Processo Redistribuído - Goiânia - UPJ Juizados da Fazenda Pública: 1º, 2º, 3º e 4º (1º Núcleo da Justiça 4.0 Permanente) (Normal) - Distribuído para: TIAGO LUIZ DE DEUS COSTA BENTES"
+        },
+        {
+          "date": "2026-02-02",
+          "header": "TJGO",
+          "title": "Retificação de Classe Processual - Houve uma mudança da classe \"188-PROCESSO CÍVEL E DO TRABALHO -> Processo de Conhecimento -> Procedimento de Conhecimento -> Procedimento Comum Cível\" para a classe \"1504-PROCESSO CÍVEL E DO TRABALHO -> Processo de Conhecimento -> Procedimento de Conhecimento -> Procedimento do Juizado Especial da Fazenda Pública\""
         }
       ],
       "partes_adversarias": [
@@ -103,22 +103,22 @@
         {
           "date": "2025-08-13",
           "header": "TJRJ",
-          "title": "Arquivado Definitivamente"
+          "title": "Baixa Definitiva"
         },
         {
           "date": "2025-08-13",
           "header": "TJRJ",
-          "title": "Baixa Definitiva"
-        },
-        {
-          "date": "2025-08-12",
-          "header": "TJRJ",
-          "title": "Expedição de Certidão."
+          "title": "Arquivado Definitivamente"
         },
         {
           "date": "2025-08-12",
           "header": "TJRJ",
           "title": "Juntada de mandado"
+        },
+        {
+          "date": "2025-08-12",
+          "header": "TJRJ",
+          "title": "Expedição de Certidão."
         },
         {
           "date": "2025-07-11",
@@ -174,54 +174,54 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
-          "date": "2026-06-17",
+          "date": "2026-11-13",
           "header": "TJMA",
-          "title": "Decorrido prazo de DAIANE NUNES ANANIAS em 16/06/2026 23:59."
+          "title": "Decorrido prazo de BERTOLDO KLINGER BARROS REGO NETO em 12/11/2026 23:59."
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-11-13",
           "header": "TJMA",
-          "title": "Decorrido prazo de BERTOLDO KLINGER BARROS REGO NETO em 16/06/2026 23:59."
+          "title": "Decorrido prazo de LEONARDO DE OLIVEIRA PEREIRA BATISTA em 12/11/2026 23:59."
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-11-13",
           "header": "TJMA",
-          "title": "Decorrido prazo de LUCAS MARINHO DA SILVA em 16/06/2026 23:59."
+          "title": "Decorrido prazo de LUCAS MARINHO DA SILVA em 12/11/2026 23:59."
         },
         {
-          "date": "2026-06-01",
+          "date": "2026-11-05",
           "header": "TJMA",
-          "title": "Juntada de Petição de petição"
+          "title": "Publicado Intimação em 05/11/2026."
         },
         {
-          "date": "2026-05-22",
+          "date": "2026-11-05",
           "header": "TJMA",
-          "title": "Publicado Intimação em 22/05/2026."
+          "title": "Disponibilizado no DJ Eletrônico em 04/11/2026"
         },
         {
-          "date": "2026-05-22",
-          "header": "TJMA",
-          "title": "Disponibilizado no DJ Eletrônico em  21/05/2026"
-        },
-        {
-          "date": "2026-05-20",
+          "date": "2026-11-03",
           "header": "TJMA",
           "title": "Enviado ao Diário da Justiça Eletrônico"
         },
         {
-          "date": "2026-05-18",
+          "date": "2026-10-29",
+          "header": "TJMA",
+          "title": "Processo suspenso em razão da expedição de RPV"
+        },
+        {
+          "date": "2026-10-29",
           "header": "TJMA",
           "title": "Proferidas outras decisões não especificadas"
         },
         {
-          "date": "2025-12-02",
+          "date": "2026-07-09",
           "header": "TJMA",
-          "title": "Decorrido prazo de LEONARDO DE OLIVEIRA PEREIRA BATISTA em 01/12/2025 23:59."
+          "title": "Conclusos para decisão"
         },
         {
-          "date": "2025-12-02",
+          "date": "2026-06-17",
           "header": "TJMA",
-          "title": "Decorrido prazo de DAIANE NUNES ANANIAS em 01/12/2025 23:59."
+          "title": "Decorrido prazo de DAIANE NUNES ANANIAS em 16/06/2026 23:59."
         }
       ],
       "partes_adversarias": [
@@ -231,6 +231,82 @@
       ],
       "fase_grupo": "conhecimento",
       "tribunal": "TJMA"
+    },
+    {
+      "id": 16733845,
+      "process_number": "4126677-90.2026.8.26.0100",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "OBRIGAÇÃO DE FAZER",
+      "group": "PRIVADO",
+      "status_closure": null,
+      "created_at": "2026-07-20 14:15:58",
+      "process_date": "2026-07-13",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-10-22",
+          "header": "TJSP",
+          "title": "Publicado no DJ Eletrônico - no dia 22/10/2026 - Refer. aos Eventos: 77, 78, 79"
+        },
+        {
+          "date": "2026-10-21",
+          "header": "TJSP",
+          "title": "Disponibilizado no DJ Eletrônico - no dia 21/10/2026 - Refer. aos Eventos: 77, 78, 79"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Decisão interlocutória"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Concedida em parte a Tutela Provisória - Complementar ao evento nº 75"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 75(REQUERENTE - FENIX MAIOR PARTICIPACOES LTDA) Prazo: 15 dias Status:ABERTO Data inicial da contagem do prazo: 23/10/2026 00:00:00 Data final: 16/11/2026 23:59:59"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 75(REQUERIDO - GLOBAL WF COMERCIO LTDA) Prazo: 15 dias Status:ABERTO Data inicial da contagem do prazo: 23/10/2026 00:00:00 Data final: 16/11/2026 23:59:59"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 75(REQUERIDO - PELICULAS FACIL INDUSTRIA E COMERCIO DE FILMES DE ALTA PERFORMANCE LTDA) Prazo: 15 dias Status:ABERTO Data inicial da contagem do prazo: 23/10/2026 00:00:00 Data final: 16/11/2026 23:59:59"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJSP",
+          "title": "Conclusos para decisão"
+        },
+        {
+          "date": "2026-10-16",
+          "header": "TJSP",
+          "title": "PETIÇÃO"
+        },
+        {
+          "date": "2026-10-15",
+          "header": "TJSP",
+          "title": "Decorrido prazo - Refer. aos Eventos: 65 e 66"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "ENERGYN EMPILHADEIRAS E COMPONENTES LTDA | GLOBAL WF COMERCIO LTDA"
+        },
+        {
+          "name": "FENIX MAIOR PARTICIPACOES LTDA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJSP"
     }
   ],
   "atividade_90d": {

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:24:37-03:00",
-    "gerado_em_humano": "28/06/2026 08:24",
+    "gerado_em": "2026-12-21T12:16:41-03:00",
+    "gerado_em_humano": "21/12/2026 12:16",
     "slug_url": "painel-pc-rafaelalmeida-2026-j1yp",
     "departamento": "direito_criminal"
   },
@@ -43,7 +43,7 @@
       "stage": "AÇÃO PROTOCOLADA/INICIADA",
       "step": "JUDICIAL",
       "type": "TERMO CIRCUNSTANCIADO",
-      "group": "PÚBLICO",
+      "group": "CRIMINAL",
       "status_closure": "2025-08-27 00:00:00",
       "created_at": "2025-08-27 00:00:00",
       "process_date": "2025-07-31",
@@ -67,12 +67,12 @@
         {
           "date": "2026-04-30",
           "header": "TJGO",
-          "title": "Juntada de Documento -"
+          "title": "Juntada de Documento"
         },
         {
           "date": "2026-04-30",
           "header": "TJGO",
-          "title": "Juntada de Documento"
+          "title": "Juntada de Documento -"
         },
         {
           "date": "2026-04-29",
@@ -101,6 +101,12 @@
         }
       ],
       "partes_adversarias": [
+        {
+          "name": "Parte sob sigilo legal"
+        },
+        {
+          "name": "MINISTERIO PUBLICO DO ESTADO DE GOIAS"
+        },
         {
           "name": "Parte sob sigilo legal"
         }

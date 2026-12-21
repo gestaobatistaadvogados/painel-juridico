@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T08:22:03-03:00",
-    "gerado_em_humano": "28/06/2026 08:22",
+    "gerado_em": "2026-12-21T12:13:46-03:00",
+    "gerado_em_humano": "21/12/2026 12:13",
     "slug_url": "painel-pc-alanaluisa-2026-b2ih",
     "departamento": "direito_criminal"
   },
@@ -18,15 +18,66 @@
       "process_number": "5558321-58.2025.8.09.0073",
       "protocol_number": null,
       "folder": null,
-      "stage": "AGUARDANDO AUDIÊNCIA",
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
       "step": "JUDICIAL",
       "type": "RECLAMAÇÃO",
       "group": "CÍVEL",
-      "status_closure": null,
+      "status_closure": "2026-08-20 16:51:49",
       "created_at": "2026-02-23 11:28:39",
       "process_date": null,
-      "responsible": "MYREYA ALVES DOS SANTOS",
-      "movements": [],
+      "responsible": "FELLIPE LOPES",
+      "movements": [
+        {
+          "date": "2026-11-13",
+          "header": "TJGO",
+          "title": "Autos Conclusos"
+        },
+        {
+          "date": "2026-11-12",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - MANIFESTAÇÃO EM FACE DA PETIÇÃO DO MOV. 119"
+        },
+        {
+          "date": "2026-11-04",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - MANIFESTAÇÃO"
+        },
+        {
+          "date": "2026-11-04",
+          "header": "TJGO",
+          "title": "Movimentação Bloqueada"
+        },
+        {
+          "date": "2026-11-04",
+          "header": "TJGO",
+          "title": "Movimentação Bloqueada"
+        },
+        {
+          "date": "2026-11-04",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Gabriel Vitor Albino Indalecio - Polo Passivo (Referente à Mov. Juntada -> Petição - 04/11/2026 16:32:20)"
+        },
+        {
+          "date": "2026-11-04",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Gabriel Vitor Albino Indalecio (Referente à Mov. Juntada -> Petição (04/11/2026 16:32:20))"
+        },
+        {
+          "date": "2026-10-22",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Alana Luisa De Jesus Rocha em 21/10/2026 23:59:59 (Referente à Mov. Ato Ordinatório (09/10/2026 11:43:33))"
+        },
+        {
+          "date": "2026-10-09",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Alana Luisa De Jesus Rocha em 08/10/2026 23:59:59 (Referente à Mov. Decisão -> Outras Decisões (21/08/2026 18:01:57))"
+        },
+        {
+          "date": "2026-10-09",
+          "header": "TJGO",
+          "title": "Ato Ordinatório - Planilha de Cálculo Atualizada"
+        }
+      ],
       "partes_adversarias": [
         {
           "name": "Parte sob sigilo legal"
@@ -62,11 +113,11 @@
       "process_number": "5166330-40.2026.8.09.0073",
       "protocol_number": null,
       "folder": null,
-      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "stage": "AGUARDANDO AUDIÊNCIA",
       "step": "JUDICIAL",
       "type": "PROCESSO EM SEGREDO DE JUSTIÇA",
       "group": "CRIMINAL",
-      "status_closure": null,
+      "status_closure": "2026-11-25 15:53:22",
       "created_at": "2026-03-04 14:14:37",
       "process_date": null,
       "responsible": "MYREYA ALVES DOS SANTOS",
@@ -81,15 +132,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 5,
+    "total": 0,
     "categorias": {
-      "Peças": 1,
+      "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 3,
+      "Acompanhamento": 0,
       "Diligências": 0,
-      "Outras": 1
+      "Outras": 0
     },
-    "ultima_data": "2026-06-25"
+    "ultima_data": null
   }
 }

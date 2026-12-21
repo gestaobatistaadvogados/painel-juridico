@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:46:26-03:00",
-    "gerado_em_humano": "28/06/2026 07:46",
+    "gerado_em": "2026-12-21T11:26:03-03:00",
+    "gerado_em_humano": "21/12/2026 11:26",
     "slug_url": "painel-mybroker-garavelo-2026-ugjs",
     "departamento": "direito_imobiliario"
   },
@@ -12,7 +12,131 @@
     "state": "",
     "identification_tipo": "PJ"
   },
-  "processos": [],
+  "processos": [
+    {
+      "id": 17043763,
+      "process_number": "5567291-17.2026.8.09.0007",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "INCIDENTE DE DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-07-30 09:49:47",
+      "process_date": "2026-07-30",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "LVD GESTÃO IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER ALPHAMALL LTDA"
+        },
+        {
+          "name": "MY BROKER ARAES LTDA"
+        },
+        {
+          "name": "MY BROKER EDUCACAO LTDA"
+        },
+        {
+          "name": "MY BROKER EXPANSÃO LTDA"
+        },
+        {
+          "name": "MY BROKER FRANCHISING LTDA"
+        },
+        {
+          "name": "MY BROKER IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS AREIAO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BELO HORIZONTE LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BUENA VISTA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS CAMPO GRANDE"
+        },
+        {
+          "name": "MY BROKER IMOVEIS FLORIPA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS MARINGA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS PRAÇA DO SOL LTDA"
+        },
+        {
+          "name": "MY BROKER PARQUE AMAZONIA LTDA | L V GESTÃO IMOBILIÁRIA LTDA (MY BROOKER)"
+        },
+        {
+          "name": "MY BROKER SETOR SUL LTDA"
+        },
+        {
+          "name": "MY BROKER STORE LTDA"
+        },
+        {
+          "name": "MY BROKER VILA BRASILIA LTDA"
+        },
+        {
+          "name": "DIEGO MOURA BOAVENTURA"
+        },
+        {
+          "name": "PRISCILA MARIA DE JESUS RODRIGUES"
+        }
+      ],
+      "fase_grupo": "arquivados",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 17407858,
+      "process_number": null,
+      "protocol_number": null,
+      "folder": null,
+      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
+      "step": "ADMINISTRATIVO",
+      "type": "ADMINISTRATIVO",
+      "group": "ADMINISTRATIVO",
+      "status_closure": "2026-12-09 09:45:11",
+      "created_at": "2026-08-13 16:33:05",
+      "process_date": null,
+      "responsible": "LEONARDO VASCONCELOS",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "ADRIELE DANTAS BANDEIRA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "—"
+    },
+    {
+      "id": 17638793,
+      "process_number": null,
+      "protocol_number": null,
+      "folder": null,
+      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
+      "step": "ADMINISTRATIVO",
+      "type": "ADMINISTRATIVO",
+      "group": "ADMINISTRATIVO",
+      "status_closure": "2026-11-03 15:39:57",
+      "created_at": "2026-08-21 13:27:48",
+      "process_date": null,
+      "responsible": "LEONARDO VASCONCELOS",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "JULIA MARIA TEIXEIRA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "—"
+    }
+  ],
   "atividade_90d": {
     "total": 0,
     "categorias": {

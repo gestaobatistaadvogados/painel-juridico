@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:49:43-03:00",
-    "gerado_em_humano": "28/06/2026 07:49",
+    "gerado_em": "2026-12-21T11:30:10-03:00",
+    "gerado_em_humano": "21/12/2026 11:30",
     "slug_url": "painel-mybroker-pracadosol-2026-6l5b",
     "departamento": "direito_imobiliario"
   },
@@ -30,32 +30,12 @@
         {
           "date": "2025-11-24",
           "header": "TJGO",
-          "title": "Processo Arquivado -"
-        },
-        {
-          "date": "2025-11-24",
-          "header": "TJGO",
-          "title": "Processo Arquivado"
-        },
-        {
-          "date": "2025-11-24",
-          "header": "TJGO",
           "title": "Baixa Definitiva"
         },
         {
           "date": "2025-11-24",
           "header": "TJGO",
-          "title": "Baixa Definitiva -"
-        },
-        {
-          "date": "2025-11-12",
-          "header": "TJGO",
-          "title": "Decorrido Prazo - para My Broker Imoveis Bougainville Ltda em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (14/10/2025 15:09:17))"
-        },
-        {
-          "date": "2025-11-12",
-          "header": "TJGO",
-          "title": "Decorrido Prazo - para Lorrayne Silva Lima em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (14/10/2025 15:09:17))"
+          "title": "Processo Arquivado"
         },
         {
           "date": "2025-11-12",
@@ -65,17 +45,37 @@
         {
           "date": "2025-11-12",
           "header": "TJGO",
-          "title": "Autos Devolvidos da Instância Superior"
+          "title": "Decorrido Prazo - para Lorrayne Silva Lima em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (14/10/2025 15:09:17))"
         },
         {
           "date": "2025-11-12",
           "header": "TJGO",
-          "title": "Autos Devolvidos da Instância Superior -"
+          "title": "Decorrido Prazo - para My Broker Imoveis Bougainville Ltda em 11/11/2025 23:59:59 (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (14/10/2025 15:09:17))"
         },
         {
           "date": "2025-11-12",
           "header": "TJGO",
           "title": "Transitado em Julgado - Transito em Julgado - Devolução Juízo de Origem"
+        },
+        {
+          "date": "2025-11-12",
+          "header": "TJGO",
+          "title": "Autos Devolvidos da Instância Superior"
+        },
+        {
+          "date": "2025-10-14",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Substabelecimento"
+        },
+        {
+          "date": "2025-10-14",
+          "header": "TJGO",
+          "title": "Extrato da Ata de Julgamento Inserido - (Sessão do dia 14/10/2025 13:30)"
+        },
+        {
+          "date": "2025-10-14",
+          "header": "TJGO",
+          "title": "Julgamento -> Com Resolução do Mérito -> Não-Provimento - (Sessão do dia 14/10/2025 13:30)"
         }
       ],
       "partes_adversarias": [
@@ -123,6 +123,107 @@
       "responsible": "LEONARDO VASCONCELOS",
       "movements": [],
       "partes_adversarias": [],
+      "fase_grupo": "conhecimento",
+      "tribunal": "—"
+    },
+    {
+      "id": 17043763,
+      "process_number": "5567291-17.2026.8.09.0007",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "INCIDENTE DE DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-07-30 09:49:47",
+      "process_date": "2026-07-30",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "LVD GESTÃO IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER ALPHAMALL LTDA"
+        },
+        {
+          "name": "MY BROKER ARAES LTDA"
+        },
+        {
+          "name": "MY BROKER EDUCACAO LTDA"
+        },
+        {
+          "name": "MY BROKER EXPANSÃO LTDA"
+        },
+        {
+          "name": "MY BROKER FRANCHISING LTDA"
+        },
+        {
+          "name": "MY BROKER IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS AREIAO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BELO HORIZONTE LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BUENA VISTA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS CAMPO GRANDE"
+        },
+        {
+          "name": "MY BROKER IMOVEIS FLORIPA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS GARAVELO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS MARINGA LTDA"
+        },
+        {
+          "name": "MY BROKER PARQUE AMAZONIA LTDA | L V GESTÃO IMOBILIÁRIA LTDA (MY BROOKER)"
+        },
+        {
+          "name": "MY BROKER SETOR SUL LTDA"
+        },
+        {
+          "name": "MY BROKER STORE LTDA"
+        },
+        {
+          "name": "MY BROKER VILA BRASILIA LTDA"
+        },
+        {
+          "name": "DIEGO MOURA BOAVENTURA"
+        },
+        {
+          "name": "PRISCILA MARIA DE JESUS RODRIGUES"
+        }
+      ],
+      "fase_grupo": "arquivados",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 20288589,
+      "process_number": null,
+      "protocol_number": null,
+      "folder": null,
+      "stage": "ANÁLISE DO CASO",
+      "step": "NEGOCIAÇÃO",
+      "type": "ADMINISTRATIVO",
+      "group": "ADMINISTRATIVO",
+      "status_closure": null,
+      "created_at": "2026-12-15 12:03:33",
+      "process_date": null,
+      "responsible": "GEOVANA FREITAS ALEXANDRE",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "ELBER OLIVEIRA BASTOS MATOS"
+        }
+      ],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
     }

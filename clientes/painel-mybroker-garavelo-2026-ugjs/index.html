@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 07:46</div>
-            <div><span class="ativos">0</span> processos ativos</div>
+            <div class="data">21/12/2026 11:26</div>
+            <div><span class="ativos">1</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -1048,14 +1048,498 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         
         <div class="grade-areas">
             
-            <div style="grid-column:1/-1; text-align:center; color:var(--cor-texto-suave); padding:2rem;">
-                Nenhum processo cadastrado no momento.
-            </div>
+            <article class="card-area"
+                     data-area-id="administrativo"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('administrativo')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('administrativo');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10h18M3 10l9-7 9 7M9 14v4M12 14v4M15 14v4"/></svg></div>
+                <h3>Administrativo</h3>
+                <div class="area-contador">
+                    2 processos
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    0 ativos
+                    e 2 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
+            
+            <article class="card-area"
+                     data-area-id="imobiliario"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('imobiliario')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('imobiliario');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                <h3>Imobiliário</h3>
+                <div class="area-contador">
+                    1 processo
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    1 ativo
+                    e 0 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
             
         </div>
     </section>
 
     
+    
+    <section class="area-detalhe" id="area-administrativo" data-area="administrativo">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10h18M3 10l9-7 9 7M9 14v4M12 14v4M15 14v4"/></svg></div>
+            <div>
+                <h2>Administrativo</h2>
+                <div class="total-area">
+                    Total da área: <strong>2</strong>
+                    processos
+                    · 0 ativos
+                    · 2 arquivados
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">2</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">2</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">2</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('17407858')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Processos Administrativos Público</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('17638793')">
+                    <div class="card-alerta-numero">—</div>
+                    <div class="card-alerta-descricao">Processos Administrativos Público</div>
+                </div>
+                
+                
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-administrativo"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-administrativo"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-administrativo"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-administrativo"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline-vazia">Sem andamentos cadastrados nesta área.</div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="administrativo"
+                       oninput="aplicarFiltros('administrativo')">
+                <div class="filtros" data-area="administrativo">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('administrativo', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('administrativo', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('administrativo', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('administrativo', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('administrativo', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="administrativo">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('administrativo', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('administrativo', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-administrativo">
+                        
+                        
+                        
+                        <tr data-id="17407858"
+                            data-fase-grupo="conhecimento"
+                            data-busca=" administrativo my broker imoveis garavelo ltda adriele dantas bandeira"
+                            onclick="abrirModalProcesso('17407858')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS GARAVELO LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    ADRIELE DANTAS BANDEIRA
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Administrativo</td>
+                            <td><span class="badge badge-fase-conhecimento">Processos Administrativos Público</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="17638793"
+                            data-fase-grupo="conhecimento"
+                            data-busca=" administrativo my broker imoveis garavelo ltda julia maria teixeira"
+                            onclick="abrirModalProcesso('17638793')">
+                            <td class="cnj-cell">—</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS GARAVELO LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    JULIA MARIA TEIXEIRA
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">—</td>
+                            <td class="acao-cell">Administrativo</td>
+                            <td><span class="badge badge-fase-conhecimento">Processos Administrativos Público</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-administrativo">Mostrando 2 de 2 processos da área</span>
+            </div>
+        </div>
+    </section>
+    
+    <section class="area-detalhe" id="area-imobiliario" data-area="imobiliario">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+            <div>
+                <h2>Imobiliário</h2>
+                <div class="total-area">
+                    Total da área: <strong>1</strong>
+                    processo
+                    · 1 ativo
+                    · 0 arquivados
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">1</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('17043763')">
+                    <div class="card-alerta-numero">5567291-17.2026.8.09.0007</div>
+                    <div class="card-alerta-descricao">Arquivado/encerrado</div>
+                </div>
+                
+                
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline-vazia">Sem andamentos cadastrados nesta área.</div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="imobiliario"
+                       oninput="aplicarFiltros('imobiliario')">
+                <div class="filtros" data-area="imobiliario">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('imobiliario', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('imobiliario', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('imobiliario', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('imobiliario', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('imobiliario', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="imobiliario">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('imobiliario', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-imobiliario">
+                        
+                        
+                        
+                        <tr data-id="17043763"
+                            data-fase-grupo="arquivados"
+                            data-busca="5567291-17.2026.8.09.0007 incidente de desconsideração da personalidade jurídica my broker imoveis garavelo ltda lvd gestão imobiliária ltda my broker alphamall ltda my broker araes ltda my broker educacao ltda my broker expansão ltda my broker franchising ltda my broker imobiliária ltda my broker imoveis areiao ltda my broker imoveis belo horizonte ltda my broker imoveis buena vista ltda my broker imoveis campo grande my broker imoveis floripa ltda my broker imoveis maringa ltda my broker imoveis praça do sol ltda my broker parque amazonia ltda | l v gestão imobiliária ltda (my brooker) my broker setor sul ltda my broker store ltda my broker vila brasilia ltda diego moura boaventura priscila maria de jesus rodrigues"
+                            onclick="abrirModalProcesso('17043763')">
+                            <td class="cnj-cell">5567291-17.2026.8.09.0007</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS GARAVELO LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    LVD GESTÃO IMOBILIÁRIA LTDA, MY BROKER ALPHAMALL LTDA
+                                    <span class="mais-partes"> ...e 18 outras partes</span>
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Incidente De Desconsideração Da Personalidade Jurídica</td>
+                            <td><span class="badge badge-fase-arquivados">Arquivado/encerrado</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <span class="vazio">Sem andamento recente</span>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-imobiliario">Mostrando 1 de 1 processos da área</span>
+            </div>
+        </div>
+    </section>
     
 
 </main>
@@ -1097,13 +1581,15 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 07:46 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 11:26 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{}</script>
+<script type="application/json" id="dados-processos-modal">{"17043763": {"cliente_name": "MY BROKER IMOVEIS GARAVELO LTDA", "created_at": "2026-07-30 09:49:47", "fase_grupo": "arquivados", "folder": "", "movements_top5": [], "partes_adversarias": ["LVD GEST\u00c3O IMOBILI\u00c1RIA LTDA", "MY BROKER ALPHAMALL LTDA", "MY BROKER ARAES LTDA", "MY BROKER EDUCACAO LTDA", "MY BROKER EXPANS\u00c3O LTDA", "MY BROKER FRANCHISING LTDA", "MY BROKER IMOBILI\u00c1RIA LTDA", "MY BROKER IMOVEIS AREIAO LTDA", "MY BROKER IMOVEIS BELO HORIZONTE LTDA", "MY BROKER IMOVEIS BUENA VISTA LTDA", "MY BROKER IMOVEIS CAMPO GRANDE", "MY BROKER IMOVEIS FLORIPA LTDA", "MY BROKER IMOVEIS MARINGA LTDA", "MY BROKER IMOVEIS PRA\u00c7A DO SOL LTDA", "MY BROKER PARQUE AMAZONIA LTDA | L V GEST\u00c3O IMOBILI\u00c1RIA LTDA (MY BROOKER)", "MY BROKER SETOR SUL LTDA", "MY BROKER STORE LTDA", "MY BROKER VILA BRASILIA LTDA", "DIEGO MOURA BOAVENTURA", "PRISCILA MARIA DE JESUS RODRIGUES"], "process_date": "2026-07-30", "process_number": "5567291-17.2026.8.09.0007", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ARQUIVADO/ENCERRADO", "status_closure": "", "tribunal": "TJGO", "type": "INCIDENTE DE DESCONSIDERA\u00c7\u00c3O DA PERSONALIDADE JUR\u00cdDICA"}, "17407858": {"cliente_name": "MY BROKER IMOVEIS GARAVELO LTDA", "created_at": "2026-08-13 16:33:05", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["ADRIELE DANTAS BANDEIRA"], "process_date": null, "process_number": "\u2014", "responsible": "LEONARDO VASCONCELOS", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "2026-12-09 09:45:11", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}, "17638793": {"cliente_name": "MY BROKER IMOVEIS GARAVELO LTDA", "created_at": "2026-08-21 13:27:48", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": ["JULIA MARIA TEIXEIRA"], "process_date": null, "process_number": "\u2014", "responsible": "LEONARDO VASCONCELOS", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "2026-11-03 15:39:57", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
+"administrativo": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [2], "labels": ["Administrativo"]}, "tribunal": {"data": [2], "labels": ["\u2014"]}},
+"imobiliario": {"fase": {"colors": ["#6c3483"], "data": [1], "labels": ["Arquivados"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Incidente De Desconsidera\u00e7\u00e3o Da Personalidade Jur\u00eddica"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}}
 }</script>
 
 <script>

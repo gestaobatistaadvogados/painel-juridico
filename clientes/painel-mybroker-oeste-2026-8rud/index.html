@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 07:44</div>
-            <div><span class="ativos">0</span> processos ativos</div>
+            <div class="data">21/12/2026 11:23</div>
+            <div><span class="ativos">1</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -988,7 +988,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <h2>Trabalho realizado nos últimos 90 dias</h2>
 
             <div class="produtividade-numero-grande">
-                <span class="valor">2</span>
+                <span class="valor">0</span>
                 <span class="legenda">Tarefas Realizadas</span>
             </div>
 
@@ -1030,18 +1030,9 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 
                 
-                <div class="produtividade-categoria">
-                    <div class="num">2</div>
-                    <div class="lbl">Outras</div>
-                </div>
-                
                 
             </div>
 
-            
-            <div class="produtividade-rodape">
-                ▸ Última atividade: <strong>06/05/2026</strong>
-            </div>
             
         </div>
 
@@ -1058,14 +1049,14 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-areas">
             
             <article class="card-area"
-                     data-area-id="civel"
+                     data-area-id="imobiliario"
                      role="button" tabindex="0"
-                     onclick="entrarArea('civel')"
-                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('civel');}">
+                     onclick="entrarArea('imobiliario')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('imobiliario');}">
                 <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-                <h3>Cível</h3>
+                <h3>Imobiliário</h3>
                 <div class="area-contador">
-                    2 processos
+                    3 processos
                 </div>
                 <div class="area-tags">
                     
@@ -1075,19 +1066,19 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     
                 </div>
                 <div class="area-resumo">
-                    0 ativos
+                    1 ativo
                     e 2 arquivados.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
             
             <article class="card-area"
-                     data-area-id="imobiliario"
+                     data-area-id="civel"
                      role="button" tabindex="0"
-                     onclick="entrarArea('imobiliario')"
-                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('imobiliario');}">
+                     onclick="entrarArea('civel')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('civel');}">
                 <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-                <h3>Imobiliário</h3>
+                <h3>Cível</h3>
                 <div class="area-contador">
                     2 processos
                 </div>
@@ -1133,6 +1124,446 @@ table.tabela-relacao tbody tr.escondido { display: none; }
     </section>
 
     
+    
+    <section class="area-detalhe" id="area-imobiliario" data-area="imobiliario">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+            <div>
+                <h2>Imobiliário</h2>
+                <div class="total-area">
+                    Total da área: <strong>3</strong>
+                    processos
+                    · 1 ativo
+                    · 2 arquivados
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">3</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">2</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">2</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13413549')">
+                    <div class="card-alerta-numero">5493403-82.2023.8.09.0051</div>
+                    <div class="card-alerta-descricao">Elaboração De Cálculo</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('13413550')">
+                    <div class="card-alerta-numero">5285783-32.2025.8.09.0051</div>
+                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
+                </div>
+                
+                
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-imobiliario"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição - CONTESTAÇÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decisão -&gt; Outras Decisões
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Lorhana Mateus Pereira (Referente à Mov. Decisão -&gt; Outras Decisões (CNJ:12164) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Victor De Albuquerque Gomes (Referente à Mov. Decisão -&gt; Outras Decisões (CNJ:12164) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Decisão -&gt; Outras Decisões (CNJ:12164) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Spe Franco Ribeiro Empreendimentos Imobiliários Ltda., (Referente à Mov. Decisão -&gt; Outras Decisões (CNJ:12164) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Lorhana Mateus Pereira (Referente à Mov. Decisão -&gt; Outras Decisões (01/12/2026 19:25:22))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Victor De Albuquerque Gomes (Referente à Mov. Decisão -&gt; Outras Decisões (01/12/2026 19:25:22))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Decisão -&gt; Outras Decisões (01/12/2026 19:25:22))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">01/12/2026</div>
+                    <div class="timeline-cnj">5611323-72.2026.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Spe Franco Ribeiro Empreendimentos Imobiliários Ltda., (Referente à Mov. Decisão -&gt; Outras Decisões (01/12/2026 19:25:22))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/02/2026</div>
+                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Transitado em Julgado - para My Broker Imoveis Oeste Ltda em 05/02/2026 23:59:59 (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (20/01/2026 17:34:46))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/02/2026</div>
+                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Processo Arquivado
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/01/2026</div>
+                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/01/2026</div>
+                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIOL (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (CNJ:11375) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">20/01/2026</div>
+                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (20/01/2026 17:34:46))
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="imobiliario"
+                       oninput="aplicarFiltros('imobiliario')">
+                <div class="filtros" data-area="imobiliario">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('imobiliario', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('imobiliario', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('imobiliario', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('imobiliario', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('imobiliario', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="imobiliario">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('imobiliario', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('imobiliario', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-imobiliario">
+                        
+                        
+                        
+                        <tr data-id="13413549"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5493403-82.2023.8.09.0051 aluguel my broker imoveis oeste ltda eleusa fortuna da silva carvalho"
+                            onclick="abrirModalProcesso('13413549')">
+                            <td class="cnj-cell">5493403-82.2023.8.09.0051</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS OESTE LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    ELEUSA FORTUNA DA SILVA CARVALHO
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Aluguel</td>
+                            <td><span class="badge badge-fase-conhecimento">Elaboração De Cálculo</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">10/02/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Transitado em Julgado - para My Broker Imoveis Oeste Ltda em 05/02/2026 23:59:59 (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (20/01/2026 17:34:46))
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="13413550"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5285783-32.2025.8.09.0051 execução de título extrajudicial my broker imoveis oeste ltda "
+                            onclick="abrirModalProcesso('13413550')">
+                            <td class="cnj-cell">5285783-32.2025.8.09.0051</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS OESTE LTDA</span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Execução De Título Extrajudicial</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">24/06/2025</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Certidão Expedida - Trânsito em Julgado
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="19386600"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5611323-72.2026.8.09.0051 ação de rescisão contratual my broker imoveis oeste ltda lorhana mateus pereira spe franco ribeiro empreendimentos imobiliarios ltda victor de albuquerque gomes"
+                            onclick="abrirModalProcesso('19386600')">
+                            <td class="cnj-cell">5611323-72.2026.8.09.0051</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MY BROKER IMOVEIS OESTE LTDA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    LORHANA MATEUS PEREIRA, SPE FRANCO RIBEIRO EMPREENDIMENTOS IMOBILIARIOS LTDA
+                                    <span class="mais-partes"> ...e 1 outra parte</span>
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Ação De Rescisão Contratual</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">01/12/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Juntada -&gt; Petição - CONTESTAÇÃO
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-imobiliario">Mostrando 3 de 3 processos da área</span>
+            </div>
+        </div>
+    </section>
     
     <section class="area-detalhe" id="area-civel" data-area="civel">
 
@@ -1279,18 +1710,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Processo Arquivado -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">18/11/2024</div>
-                    <div class="timeline-cnj">5778954-46.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Decisão -&gt; Determinação -&gt; Arquivamento -
+                        Decisão -&gt; Determinação -&gt; Arquivamento
                     </div>
                 </div>
                 
@@ -1302,17 +1722,6 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
                         Processo Arquivado
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">18/11/2024</div>
-                    <div class="timeline-cnj">5778954-46.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Decisão -&gt; Determinação -&gt; Arquivamento
                     </div>
                 </div>
                 
@@ -1345,7 +1754,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Certidão Expedida (CNJ:60) - )
+                        Certidão Expedida - CERTIDÃO - CENTRAL SISBAJUD - EXEQUENTE- INDICAR BENS A PENHORA - 1ªUPJ
                     </div>
                 </div>
                 
@@ -1356,7 +1765,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Certidão Expedida - CERTIDÃO - CENTRAL SISBAJUD - EXEQUENTE- INDICAR BENS A PENHORA - 1ªUPJ
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Certidão Expedida (CNJ:60) - )
                     </div>
                 </div>
                 
@@ -1379,6 +1788,28 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
                         Certidão Expedida - PENHORA ONLINE - CENTRAL SISBAJUD
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">18/09/2024</div>
+                    <div class="timeline-cnj">5778954-46.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição - Planilha de Débitos Atualizada
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/09/2024</div>
+                    <div class="timeline-cnj">5778954-46.2023.8.09.0051</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decisão -&gt; Determinação -&gt; Bloqueio/penhora on line - Decisão - Sisbajud
                     </div>
                 </div>
                 
@@ -1444,7 +1875,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                                 <div class="desc">
                                     <strong>Tjgo</strong>
                                      — 
-                                    Processo Arquivado -
+                                    Decisão -&gt; Determinação -&gt; Arquivamento
                                 </div>
                                 
                             </td>
@@ -1484,412 +1915,6 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="relacao-rodape">
                 <span id="rodape-civel">Mostrando 2 de 2 processos da área</span>
-            </div>
-        </div>
-    </section>
-    
-    <section class="area-detalhe" id="area-imobiliario" data-area="imobiliario">
-
-        <div class="area-cabecalho">
-            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
-            <div>
-                <h2>Imobiliário</h2>
-                <div class="total-area">
-                    Total da área: <strong>2</strong>
-                    processos
-                    · 0 ativos
-                    · 2 arquivados
-                </div>
-            </div>
-            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Indicadores</h3></div>
-        <div class="grade-kpis">
-            <div class="card-kpi">
-                <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">2</div>
-                <div class="card-kpi-detalhe">processos cadastrados</div>
-            </div>
-            <div class="card-kpi ativos">
-                <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">em andamento</div>
-            </div>
-            <div class="card-kpi urgente">
-                <div class="card-kpi-rotulo">Ação Urgente</div>
-                <div class="card-kpi-numero">0</div>
-                <div class="card-kpi-detalhe">processos sinalizados</div>
-            </div>
-            <div class="card-kpi favoravel">
-                <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">2</div>
-                <div class="card-kpi-detalhe">com encerramento registrado</div>
-            </div>
-            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
-        <div class="alertas-grid">
-            
-            
-            <div class="coluna-alerta urgente">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🔴</span>
-                    <h4>Ação Urgente</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta atencao">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟡</span>
-                    <h4>Atenção</h4>
-                    <span class="contador">0</span>
-                </div>
-                
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
-                
-            </div>
-            
-            
-            <div class="coluna-alerta favoravel">
-                <div class="coluna-alerta-cabecalho">
-                    <span class="indicador-emoji">🟢</span>
-                    <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">2</span>
-                </div>
-                
-                
-                <div class="card-alerta" onclick="abrirModalProcesso('13413549')">
-                    <div class="card-alerta-numero">5493403-82.2023.8.09.0051</div>
-                    <div class="card-alerta-descricao">Elaboração De Cálculo</div>
-                </div>
-                
-                <div class="card-alerta" onclick="abrirModalProcesso('13413550')">
-                    <div class="card-alerta-numero">5285783-32.2025.8.09.0051</div>
-                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
-                </div>
-                
-                
-                
-            </div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Distribuição</h3></div>
-        <div class="grade-graficos">
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Fase Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-fase-imobiliario"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tribunal</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tribunal-imobiliario"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Por Tipo de Ação</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-tipo-imobiliario"></canvas>
-                    
-                </div>
-            </div>
-            <div class="card-grafico">
-                <div class="card-grafico-titulo">Status Processual</div>
-                <div class="card-grafico-canvas-container">
-                    
-                    <canvas id="grafico-status-imobiliario"></canvas>
-                    
-                </div>
-            </div>
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
-        <div class="timeline-wrap">
-            
-            <div class="timeline">
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">10/02/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Transitado em Julgado - para My Broker Imoveis Oeste Ltda em 05/02/2026 23:59:59 (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (20/01/2026 17:34:46))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">10/02/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Arquivado
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">10/02/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Arquivado -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">20/01/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (20/01/2026 17:34:46))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">20/01/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">20/01/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">20/01/2026</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIOL (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (CNJ:11375) - )
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">17/12/2025</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Autos Conclusos - P/ DECISÃO
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">16/12/2025</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Juntada -&gt; Petição - Petição Interlocutória
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">09/12/2025</div>
-                    <div class="timeline-cnj">5493403-82.2023.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente à Mov. Decisão -&gt; Outras Decisões (09/12/2025 16:08:53))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/06/2025</div>
-                    <div class="timeline-cnj">5285783-32.2025.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Arquivado -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/06/2025</div>
-                    <div class="timeline-cnj">5285783-32.2025.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Certidão Expedida - Arquivamento/Acordo Homologado
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/06/2025</div>
-                    <div class="timeline-cnj">5285783-32.2025.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Certidão Expedida - Trânsito em Julgado
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/06/2025</div>
-                    <div class="timeline-cnj">5285783-32.2025.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Arquivado
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">13/06/2025</div>
-                    <div class="timeline-cnj">5285783-32.2025.8.09.0051</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIOL (Referente à Mov. Julgamento -&gt; Com Resolução do Mérito -&gt; Homologação de Transação (Acordo Homologado) (CNJ:466) - )
-                    </div>
-                </div>
-                
-            </div>
-            
-        </div>
-
-        
-        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
-        <div class="tabela-container">
-            <div class="tabela-controles">
-                <input type="search" class="pesquisa-input"
-                       placeholder="Buscar por número, parte ou ação"
-                       data-area="imobiliario"
-                       oninput="aplicarFiltros('imobiliario')">
-                <div class="filtros" data-area="imobiliario">
-                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('imobiliario', '', this)">Todos</button>
-                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('imobiliario', 'conhecimento', this)">Conhecimento</button>
-                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('imobiliario', 'execucao', this)">Execução</button>
-                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('imobiliario', 'recursal', this)">Recursal</button>
-                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('imobiliario', 'arquivados', this)">Arquivados</button>
-                </div>
-            </div>
-            <div class="tabela-wrap">
-                <table class="tabela-relacao" data-area="imobiliario">
-                    <thead>
-                        <tr>
-                            <th onclick="ordenarTabela('imobiliario', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('imobiliario', 'partes')">Partes <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('imobiliario', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('imobiliario', 'acao')">Ação <span class="seta">⇅</span></th>
-                            <th onclick="ordenarTabela('imobiliario', 'fase')">Fase <span class="seta">⇅</span></th>
-                            <th>Último Andamento</th>
-                        </tr>
-                    </thead>
-                    <tbody id="tbody-imobiliario">
-                        
-                        
-                        
-                        <tr data-id="13413549"
-                            data-fase-grupo="conhecimento"
-                            data-busca="5493403-82.2023.8.09.0051 aluguel my broker imoveis oeste ltda eleusa fortuna da silva carvalho"
-                            onclick="abrirModalProcesso('13413549')">
-                            <td class="cnj-cell">5493403-82.2023.8.09.0051</td>
-                            <td class="partes-cell">
-                                <span class="cliente-side">MY BROKER IMOVEIS OESTE LTDA</span>
-                                
-                                <span class="vs">vs.</span>
-                                <span class="adv-side">
-                                    
-                                    
-                                    ELEUSA FORTUNA DA SILVA CARVALHO
-                                    
-                                </span>
-                                
-                            </td>
-                            <td class="tribunal-cell">TJGO</td>
-                            <td class="acao-cell">Aluguel</td>
-                            <td><span class="badge badge-fase-conhecimento">Elaboração De Cálculo</span></td>
-                            <td class="ultimo-cell">
-                                
-                                <div class="data">10/02/2026</div>
-                                <div class="desc">
-                                    <strong>Tjgo</strong>
-                                     — 
-                                    Transitado em Julgado - para My Broker Imoveis Oeste Ltda em 05/02/2026 23:59:59 (Referente à Mov. Julgamento -&gt; Sem Resolução de Mérito -&gt; Extinção -&gt; Inexistência de bens penhoráveis (20/01/2026 17:34:46))
-                                </div>
-                                
-                            </td>
-                        </tr>
-                        
-                        
-                        
-                        <tr data-id="13413550"
-                            data-fase-grupo="conhecimento"
-                            data-busca="5285783-32.2025.8.09.0051 execução de título extrajudicial my broker imoveis oeste ltda "
-                            onclick="abrirModalProcesso('13413550')">
-                            <td class="cnj-cell">5285783-32.2025.8.09.0051</td>
-                            <td class="partes-cell">
-                                <span class="cliente-side">MY BROKER IMOVEIS OESTE LTDA</span>
-                                
-                            </td>
-                            <td class="tribunal-cell">TJGO</td>
-                            <td class="acao-cell">Execução De Título Extrajudicial</td>
-                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
-                            <td class="ultimo-cell">
-                                
-                                <div class="data">24/06/2025</div>
-                                <div class="desc">
-                                    <strong>Tjgo</strong>
-                                     — 
-                                    Processo Arquivado -
-                                </div>
-                                
-                            </td>
-                        </tr>
-                        
-                    </tbody>
-                </table>
-            </div>
-            <div class="relacao-rodape">
-                <span id="rodape-imobiliario">Mostrando 2 de 2 processos da área</span>
             </div>
         </div>
     </section>
@@ -2129,15 +2154,15 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 07:44 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 11:23 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"13413547": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2024-01-15 00:00:00", "fase_grupo": "conhecimento", "folder": "478", "movements_top5": [{"date": "2024-11-18", "header": "TJGO", "title": "Processo Arquivado -"}, {"date": "2024-11-18", "header": "TJGO", "title": "Decis\u00e3o -\u003e Determina\u00e7\u00e3o -\u003e Arquivamento -"}, {"date": "2024-11-18", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2024-11-18", "header": "TJGO", "title": "Decis\u00e3o -\u003e Determina\u00e7\u00e3o -\u003e Arquivamento"}, {"date": "2024-11-11", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}], "partes_adversarias": ["ISABELA SOUZA RAMOS"], "process_date": "2023-11-22", "process_number": "5778954-46.2023.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ELABORA\u00c7\u00c3O DE C\u00c1LCULO", "status_closure": "2024-01-15 00:00:00", "tribunal": "TJGO", "type": "CORRETAGEM"}, "13413548": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2024-06-18 00:00:00", "fase_grupo": "conhecimento", "folder": "1171", "movements_top5": [], "partes_adversarias": ["ITALO YURI RAMOS REIS"], "process_date": "2022-07-22", "process_number": "5437705-28.2022.8.09.0051", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2024-06-18 00:00:00", "tribunal": "TJGO", "type": "CORRETAGEM"}, "13413549": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2023-07-31 00:00:00", "fase_grupo": "conhecimento", "folder": "145", "movements_top5": [{"date": "2026-02-10", "header": "TJGO", "title": "Transitado em Julgado - para My Broker Imoveis Oeste Ltda em 05/02/2026 23:59:59 (Referente \u00e0 Mov. Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis (20/01/2026 17:34:46))"}, {"date": "2026-02-10", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2026-02-10", "header": "TJGO", "title": "Processo Arquivado -"}, {"date": "2026-01-20", "header": "TJGO", "title": "Intima\u00e7\u00e3o Efetivada - Disponibilizada no primeiro e publicada no segundo dia \u00fatil (Lei 11.419/2006, art. 4\u00ba, \u00a7\u00a7 3\u00ba e 4\u00ba) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente \u00e0 Mov. Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis (20/01/2026 17:34:46))"}, {"date": "2026-01-20", "header": "TJGO", "title": "Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis"}], "partes_adversarias": ["ELEUSA FORTUNA DA SILVA CARVALHO"], "process_date": "2023-07-31", "process_number": "5493403-82.2023.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ELABORA\u00c7\u00c3O DE C\u00c1LCULO", "status_closure": "2023-07-31 00:00:00", "tribunal": "TJGO", "type": "ALUGUEL"}, "13413550": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2025-04-14 00:00:00", "fase_grupo": "conhecimento", "folder": "2664", "movements_top5": [{"date": "2025-06-24", "header": "TJGO", "title": "Processo Arquivado -"}, {"date": "2025-06-24", "header": "TJGO", "title": "Certid\u00e3o Expedida - Arquivamento/Acordo Homologado"}, {"date": "2025-06-24", "header": "TJGO", "title": "Certid\u00e3o Expedida - Tr\u00e2nsito em Julgado"}, {"date": "2025-06-24", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2025-06-13", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIOL (Referente \u00e0 Mov. Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e Homologa\u00e7\u00e3o de Transa\u00e7\u00e3o (Acordo Homologado) (CNJ:466) - )"}], "partes_adversarias": [], "process_date": null, "process_number": "5285783-32.2025.8.09.0051", "responsible": "MATEUS TRAVASSOS DE AMORIM ARAUJO", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-04-14 00:00:00", "tribunal": "TJGO", "type": "EXECU\u00c7\u00c3O DE T\u00cdTULO EXTRAJUDICIAL"}, "13413551": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2024-01-15 00:00:00", "fase_grupo": "conhecimento", "folder": "476", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "5648548-68.2022.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2024-01-15 00:00:00", "tribunal": "TJGO", "type": "EXECU\u00c7\u00c3O DE T\u00cdTULO EXTRAJUDICIAL"}}</script>
+<script type="application/json" id="dados-processos-modal">{"13413547": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2024-01-15 00:00:00", "fase_grupo": "conhecimento", "folder": "478", "movements_top5": [{"date": "2024-11-18", "header": "TJGO", "title": "Decis\u00e3o -\u003e Determina\u00e7\u00e3o -\u003e Arquivamento"}, {"date": "2024-11-18", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2024-11-11", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2024-11-08", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o - SNIPER e outros"}, {"date": "2024-10-28", "header": "TJGO", "title": "Certid\u00e3o Expedida - CERTID\u00c3O - CENTRAL SISBAJUD - EXEQUENTE- INDICAR BENS A PENHORA - 1\u00aaUPJ"}], "partes_adversarias": ["ISABELA SOUZA RAMOS"], "process_date": "2023-11-22", "process_number": "5778954-46.2023.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ELABORA\u00c7\u00c3O DE C\u00c1LCULO", "status_closure": "2024-01-15 00:00:00", "tribunal": "TJGO", "type": "CORRETAGEM"}, "13413548": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2024-06-18 00:00:00", "fase_grupo": "conhecimento", "folder": "1171", "movements_top5": [], "partes_adversarias": ["ITALO YURI RAMOS REIS"], "process_date": "2022-07-22", "process_number": "5437705-28.2022.8.09.0051", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2024-06-18 00:00:00", "tribunal": "TJGO", "type": "CORRETAGEM"}, "13413549": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2023-07-31 00:00:00", "fase_grupo": "conhecimento", "folder": "145", "movements_top5": [{"date": "2026-02-10", "header": "TJGO", "title": "Transitado em Julgado - para My Broker Imoveis Oeste Ltda em 05/02/2026 23:59:59 (Referente \u00e0 Mov. Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis (20/01/2026 17:34:46))"}, {"date": "2026-02-10", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2026-01-20", "header": "TJGO", "title": "Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis"}, {"date": "2026-01-20", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de BIOL (Referente \u00e0 Mov. Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis (CNJ:11375) - )"}, {"date": "2026-01-20", "header": "TJGO", "title": "Intima\u00e7\u00e3o Efetivada - Disponibilizada no primeiro e publicada no segundo dia \u00fatil (Lei 11.419/2006, art. 4\u00ba, \u00a7\u00a7 3\u00ba e 4\u00ba) - Adv(s). de My Broker Imoveis Oeste Ltda (Referente \u00e0 Mov. Julgamento -\u003e Sem Resolu\u00e7\u00e3o de M\u00e9rito -\u003e Extin\u00e7\u00e3o -\u003e Inexist\u00eancia de bens penhor\u00e1veis (20/01/2026 17:34:46))"}], "partes_adversarias": ["ELEUSA FORTUNA DA SILVA CARVALHO"], "process_date": "2023-07-31", "process_number": "5493403-82.2023.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ELABORA\u00c7\u00c3O DE C\u00c1LCULO", "status_closure": "2023-07-31 00:00:00", "tribunal": "TJGO", "type": "ALUGUEL"}, "13413550": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2025-04-14 00:00:00", "fase_grupo": "conhecimento", "folder": "2664", "movements_top5": [{"date": "2025-06-24", "header": "TJGO", "title": "Certid\u00e3o Expedida - Tr\u00e2nsito em Julgado"}, {"date": "2025-06-24", "header": "TJGO", "title": "Certid\u00e3o Expedida - Arquivamento/Acordo Homologado"}, {"date": "2025-06-24", "header": "TJGO", "title": "Processo Arquivado"}, {"date": "2025-06-13", "header": "TJGO", "title": "Autos Conclusos - P/ SENTEN\u00c7A"}, {"date": "2025-06-13", "header": "TJGO", "title": "Julgamento -\u003e Com Resolu\u00e7\u00e3o do M\u00e9rito -\u003e Homologa\u00e7\u00e3o de Transa\u00e7\u00e3o (Acordo Homologado) - Homologa\u00e7\u00e3o de acordo"}], "partes_adversarias": [], "process_date": null, "process_number": "5285783-32.2025.8.09.0051", "responsible": "MATEUS TRAVASSOS DE AMORIM ARAUJO", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-04-14 00:00:00", "tribunal": "TJGO", "type": "EXECU\u00c7\u00c3O DE T\u00cdTULO EXTRAJUDICIAL"}, "13413551": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2024-01-15 00:00:00", "fase_grupo": "conhecimento", "folder": "476", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "5648548-68.2022.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2024-01-15 00:00:00", "tribunal": "TJGO", "type": "EXECU\u00c7\u00c3O DE T\u00cdTULO EXTRAJUDICIAL"}, "19386600": {"cliente_name": "MY BROKER IMOVEIS OESTE LTDA", "created_at": "2026-11-09 13:45:09", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-12-01", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o - CONTESTA\u00c7\u00c3O"}, {"date": "2026-12-01", "header": "TJGO", "title": "Decis\u00e3o -\u003e Outras Decis\u00f5es"}, {"date": "2026-12-01", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Lorhana Mateus Pereira (Referente \u00e0 Mov. Decis\u00e3o -\u003e Outras Decis\u00f5es (CNJ:12164) - )"}, {"date": "2026-12-01", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Victor De Albuquerque Gomes (Referente \u00e0 Mov. Decis\u00e3o -\u003e Outras Decis\u00f5es (CNJ:12164) - )"}, {"date": "2026-12-01", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de My Broker Imoveis Oeste Ltda (Referente \u00e0 Mov. Decis\u00e3o -\u003e Outras Decis\u00f5es (CNJ:12164) - )"}], "partes_adversarias": ["LORHANA MATEUS PEREIRA", "SPE FRANCO RIBEIRO EMPREENDIMENTOS IMOBILIARIOS LTDA", "VICTOR DE ALBUQUERQUE GOMES"], "process_date": "2026-11-09", "process_number": "5611323-72.2026.8.09.0051", "responsible": "GABRIEL MACIEL ARA\u00daJO SOUZA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "", "tribunal": "TJGO", "type": "A\u00c7\u00c3O DE RESCIS\u00c3O CONTRATUAL"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
+"imobiliario": {"fase": {"colors": ["#2874a6"], "data": [3], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1, 1], "labels": ["Aluguel", "Execu\u00e7\u00e3o De T\u00edtulo Extrajudicial", "A\u00e7\u00e3o De Rescis\u00e3o Contratual"]}, "tribunal": {"data": [3], "labels": ["TJGO"]}},
 "civel": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [2], "labels": ["Corretagem"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
-"imobiliario": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Aluguel", "Execu\u00e7\u00e3o De T\u00edtulo Extrajudicial"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
 "civel-e-empresarial": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Execu\u00e7\u00e3o De T\u00edtulo Extrajudicial"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}}
 }</script>
 

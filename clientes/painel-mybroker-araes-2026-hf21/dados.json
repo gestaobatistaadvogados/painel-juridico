@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:46:00-03:00",
-    "gerado_em_humano": "28/06/2026 07:46",
+    "gerado_em": "2026-12-21T11:25:31-03:00",
+    "gerado_em_humano": "21/12/2026 11:25",
     "slug_url": "painel-mybroker-araes-2026-hf21",
     "departamento": "direito_imobiliario"
   },
@@ -28,54 +28,54 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
-          "date": "2026-05-25",
+          "date": "2026-12-14",
           "header": "TJMT",
-          "title": "Petição\nJuntada de Petição de impugnação à contestação"
+          "title": "Determinado o bloqueio, penhora ou arresto"
         },
         {
-          "date": "2026-05-14",
+          "date": "2026-12-14",
           "header": "TJMT",
-          "title": "Petição\nJuntada de Petição de contestação"
+          "title": "Expedição de Outros documentos"
         },
         {
-          "date": "2026-05-12",
+          "date": "2026-12-11",
           "header": "TJMT",
-          "title": "Decurso de Prazo\nDecorrido prazo de MY BROKER ARAES LTDA em 11/05/2026 23:59  - expediente de n° 48658719"
+          "title": "Juntada de Petição de petição"
         },
         {
-          "date": "2026-05-12",
+          "date": "2026-12-09",
           "header": "TJMT",
-          "title": "Decurso de Prazo\nDecorrido prazo de DANIEL FRANCISCO DE OLIVEIRA em 11/05/2026 23:59  - expediente de n° 48658722"
+          "title": "Juntada de certidão de transferência de valores (sisbajud)"
         },
         {
-          "date": "2026-05-11",
+          "date": "2026-12-08",
           "header": "TJMT",
-          "title": "Ato ordinatório\nAto ordinatório praticado"
+          "title": "Juntada de certidão de bloqueio aguardando transferência (sisbajud)"
         },
         {
-          "date": "2026-05-11",
+          "date": "2026-12-02",
           "header": "TJMT",
-          "title": "Petição\nJuntada de Petição de manifestação"
+          "title": "Juntada de Petição de petição"
         },
         {
-          "date": "2026-05-11",
+          "date": "2026-11-26",
           "header": "TJMT",
-          "title": "Ato ordinatório\nAto ordinatório praticado"
+          "title": "Juntada de Petição de manifestação"
         },
         {
-          "date": "2026-05-11",
+          "date": "2026-11-25",
           "header": "TJMT",
-          "title": "Conclusão\nConclusos para julgamento"
+          "title": "Conclusos para decisão"
         },
         {
-          "date": "2026-05-11",
+          "date": "2026-11-21",
           "header": "TJMT",
-          "title": "Recebimento do CEJUSC ou Centros de Conciliação/Mediação\nRecebidos os autos do CEJUSC ou Centro de Conciliação/Mediação"
+          "title": "Decorrido prazo de DANIEL FRANCISCO DE OLIVEIRA em 19/11/2026 23:59  - expediente de n° 54126689"
         },
         {
-          "date": "2026-05-11",
+          "date": "2026-11-01",
           "header": "TJMT",
-          "title": "de Conciliação\nAudiência de conciliação realizada em/para 11/05/2026 16:00, 1º JUIZADO ESPECIAL CÍVEL DE CUIABÁ"
+          "title": "Juntada de entregue (ecarta)"
         }
       ],
       "partes_adversarias": [
@@ -109,6 +109,85 @@
       "partes_adversarias": [],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
+    },
+    {
+      "id": 17043763,
+      "process_number": "5567291-17.2026.8.09.0007",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "INCIDENTE DE DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-07-30 09:49:47",
+      "process_date": "2026-07-30",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "LVD GESTÃO IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER ALPHAMALL LTDA"
+        },
+        {
+          "name": "MY BROKER EDUCACAO LTDA"
+        },
+        {
+          "name": "MY BROKER EXPANSÃO LTDA"
+        },
+        {
+          "name": "MY BROKER FRANCHISING LTDA"
+        },
+        {
+          "name": "MY BROKER IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS AREIAO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BELO HORIZONTE LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BUENA VISTA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS CAMPO GRANDE"
+        },
+        {
+          "name": "MY BROKER IMOVEIS FLORIPA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS GARAVELO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS MARINGA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS PRAÇA DO SOL LTDA"
+        },
+        {
+          "name": "MY BROKER PARQUE AMAZONIA LTDA | L V GESTÃO IMOBILIÁRIA LTDA (MY BROOKER)"
+        },
+        {
+          "name": "MY BROKER SETOR SUL LTDA"
+        },
+        {
+          "name": "MY BROKER STORE LTDA"
+        },
+        {
+          "name": "MY BROKER VILA BRASILIA LTDA"
+        },
+        {
+          "name": "DIEGO MOURA BOAVENTURA"
+        },
+        {
+          "name": "PRISCILA MARIA DE JESUS RODRIGUES"
+        }
+      ],
+      "fase_grupo": "arquivados",
+      "tribunal": "TJGO"
     }
   ],
   "atividade_90d": {

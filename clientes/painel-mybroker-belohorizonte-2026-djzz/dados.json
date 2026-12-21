@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:47:06-03:00",
-    "gerado_em_humano": "28/06/2026 07:47",
+    "gerado_em": "2026-12-21T11:26:49-03:00",
+    "gerado_em_humano": "21/12/2026 11:26",
     "slug_url": "painel-mybroker-belohorizonte-2026-djzz",
     "departamento": "direito_imobiliario"
   },
@@ -28,54 +28,54 @@
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
-          "date": "2026-06-23",
+          "date": "2026-12-09",
           "header": "TJMG",
-          "title": "Evento: 103\nDescrição: Publicado no DJEN - no dia 12/03/2026 - Refer. aos Eventos: 60, 61, 62"
+          "title": "Recebidos os autos -  TJMG -> BHE 11 V.C. Número: 10462067220258130024/TJMG"
         },
         {
-          "date": "2026-06-23",
+          "date": "2026-12-09",
           "header": "TJMG",
-          "title": "Evento: 102\nDescrição: Disponibilizado no DJEN - no dia 11/03/2026 - Refer. aos Eventos: 60, 61, 62"
+          "title": "Baixa Definitiva"
         },
         {
-          "date": "2026-06-19",
+          "date": "2026-12-09",
           "header": "TJMG",
-          "title": "Evento: 101\nDescrição: Publicado no DJEN - no dia 19/06/2026 - Refer. ao Evento: 96"
+          "title": "Transitado em Julgado"
         },
         {
-          "date": "2026-06-19",
+          "date": "2026-12-09",
           "header": "TJMG",
-          "title": "Evento: 100\nDescrição: Publicado no DJEN - no dia 19/06/2026 - Refer. aos Eventos: 92, 93"
+          "title": "Baixa Definitiva - Remetido a(o) - BHE 11ª V.C."
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-12-05",
           "header": "TJMG",
-          "title": "Evento: 99\nDescrição: Disponibilizado no DJEN - no dia 18/06/2026 - Refer. ao Evento: 96"
+          "title": "Decorrido prazo - Refer. ao Evento: 37"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-12-02",
           "header": "TJMG",
-          "title": "Evento: 98\nDescrição: Disponibilizado no DJEN - no dia 18/06/2026 - Refer. aos Eventos: 92, 93"
+          "title": "PETIÇÃO PROTOCOLADA JUNTADA - Refer. aos Eventos: 35 e 36"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-11-13",
           "header": "TJMG",
-          "title": "Evento: 95\nDescrição: APELAÇÃO - Refer. aos Eventos: 85 e 86"
+          "title": "Juntada de certidão - alteração do prazo - 13/11/2026 - Motivo: SUSPENSÃO DE PRAZOS PROCESSUAIS - Portaria CNJ nº 551/26"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-11-10",
           "header": "TJMG",
-          "title": "Evento: 93\nDescrição: Expedida/certificada a intimação eletrônica - Contrarrazões\nRefer.  ao Evento 91\n(AUTOR -  CLAUBERTH DUARTE FIGUEIREDO)\nPrazo: 15 dias Status:ABERTO\nData inicial da contagem do prazo: 22/06/2026 00:00:00\nData final: 10/07/2026 23:59:59"
+          "title": "Publicado no DJEN - no dia 10/11/2026 - Refer. aos Eventos: 35, 36, 37"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-11-09",
           "header": "TJMG",
-          "title": "Evento: 94\nDescrição: Ato ordinatório praticado   Documento encaminhado à disponibilização no Diário Eletrônico - no dia 18/06/2026 - Refer. aos Eventos: 92, 93"
+          "title": "Disponibilizado no DJEN - no dia 09/11/2026 - Refer. aos Eventos: 35, 36, 37"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-11-06",
           "header": "TJMG",
-          "title": "Evento: 96\nDescrição: Expedida/certificada a intimação eletrônica - Contrarrazões\nRefer.  ao Evento 95\n(RÉU -  MY BROKER IMÓVEIS BELO HORIZONTE LTDA)\nPrazo: 15 dias Status:ABERTO\nData inicial da contagem do prazo: 22/06/2026 00:00:00\nData final: 10/07/2026 23:59:59"
+          "title": "Expedida/certificada a intimação eletrônica - Julgamento"
         }
       ],
       "partes_adversarias": [
@@ -102,13 +102,7 @@
       "created_at": "2024-12-16 00:00:00",
       "process_date": null,
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
-      "movements": [
-        {
-          "date": "2025-07-22",
-          "header": "TRT3",
-          "title": "MOVIMENTAÇÃO CONFIDENCIAL - PROCESSO EM SEGREDO DE JUSTIÇA, PRECATÓRIO OU RPV."
-        }
-      ],
+      "movements": [],
       "partes_adversarias": [
         {
           "name": "INGRID ALVES LUCIO"
@@ -122,11 +116,11 @@
       "process_number": null,
       "protocol_number": null,
       "folder": null,
-      "stage": "ANÁLISE DO CASO",
-      "step": "NEGOCIAÇÃO",
+      "stage": "PROCESSOS ADMINISTRATIVOS PÚBLICO",
+      "step": "ADMINISTRATIVO",
       "type": "ADMINISTRATIVO",
       "group": "ADMINISTRATIVO",
-      "status_closure": null,
+      "status_closure": "2026-09-03 09:41:31",
       "created_at": "2026-06-15 17:28:39",
       "process_date": null,
       "responsible": "LEONARDO VASCONCELOS",
@@ -134,18 +128,249 @@
       "partes_adversarias": [],
       "fase_grupo": "conhecimento",
       "tribunal": "—"
+    },
+    {
+      "id": 17043763,
+      "process_number": "5567291-17.2026.8.09.0007",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "ARQUIVADO/ENCERRADO",
+      "step": "ARQUIVAMENTO",
+      "type": "INCIDENTE DE DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-07-30 09:49:47",
+      "process_date": "2026-07-30",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [],
+      "partes_adversarias": [
+        {
+          "name": "LVD GESTÃO IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER ALPHAMALL LTDA"
+        },
+        {
+          "name": "MY BROKER ARAES LTDA"
+        },
+        {
+          "name": "MY BROKER EDUCACAO LTDA"
+        },
+        {
+          "name": "MY BROKER EXPANSÃO LTDA"
+        },
+        {
+          "name": "MY BROKER FRANCHISING LTDA"
+        },
+        {
+          "name": "MY BROKER IMOBILIÁRIA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS AREIAO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS BUENA VISTA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS CAMPO GRANDE"
+        },
+        {
+          "name": "MY BROKER IMOVEIS FLORIPA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS GARAVELO LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS MARINGA LTDA"
+        },
+        {
+          "name": "MY BROKER IMOVEIS PRAÇA DO SOL LTDA"
+        },
+        {
+          "name": "MY BROKER PARQUE AMAZONIA LTDA | L V GESTÃO IMOBILIÁRIA LTDA (MY BROOKER)"
+        },
+        {
+          "name": "MY BROKER SETOR SUL LTDA"
+        },
+        {
+          "name": "MY BROKER STORE LTDA"
+        },
+        {
+          "name": "MY BROKER VILA BRASILIA LTDA"
+        },
+        {
+          "name": "DIEGO MOURA BOAVENTURA"
+        },
+        {
+          "name": "PRISCILA MARIA DE JESUS RODRIGUES"
+        }
+      ],
+      "fase_grupo": "arquivados",
+      "tribunal": "TJGO"
+    },
+    {
+      "id": 18044896,
+      "process_number": "1131194-89.2026.8.13.0024",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "CARTA PRECATÓRIA",
+      "group": "IMOBILIÁRIO",
+      "status_closure": null,
+      "created_at": "2026-09-04 16:18:55",
+      "process_date": "2026-07-20",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [
+        {
+          "date": "2026-09-16",
+          "header": "TJMG",
+          "title": "Juntada de Carta de Ordem/Precatória/Rogatória cumprida"
+        },
+        {
+          "date": "2026-09-16",
+          "header": "TJMG",
+          "title": "Baixa Definitiva"
+        },
+        {
+          "date": "2026-08-28",
+          "header": "TJMG",
+          "title": "Juntada de Mandado - Cumprido - Refer. ao Evento: 8"
+        },
+        {
+          "date": "2026-08-04",
+          "header": "TJMG",
+          "title": "Expedição de mandado - CEMAN"
+        },
+        {
+          "date": "2026-08-04",
+          "header": "TJMG",
+          "title": "Recebido o mandado para cumprimento pelo oficial de justiça - Refer. ao Evento: 8"
+        },
+        {
+          "date": "2026-07-21",
+          "header": "TJMG",
+          "title": "PETIÇÃO PROTOCOLADA JUNTADA"
+        },
+        {
+          "date": "2026-07-21",
+          "header": "TJMG",
+          "title": "Expedição de Certidão"
+        },
+        {
+          "date": "2026-07-21",
+          "header": "TJMG",
+          "title": "Recebidos os Autos"
+        },
+        {
+          "date": "2026-07-21",
+          "header": "TJMG",
+          "title": "Remetidos os Autos (outros motivos) para a Vara/Turma de Origem - BHE DISTR -> BHE V.PR.CV"
+        },
+        {
+          "date": "2026-07-20",
+          "header": "TJMG",
+          "title": "Distribuído por sorteio"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "PATRICIA PARDINI MELO"
+        },
+        {
+          "name": "WILLIAM CARVALHO DO CARMO"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJMG"
+    },
+    {
+      "id": 18414582,
+      "process_number": "4023195-32.2026.8.26.0002",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "AÇÃO DECLARATÓRIA DE NULIDADE",
+      "group": "PRIVADO",
+      "status_closure": null,
+      "created_at": "2026-09-21 09:32:27",
+      "process_date": "2026-09-21",
+      "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
+      "movements": [
+        {
+          "date": "2026-12-17",
+          "header": "TJSP",
+          "title": "Decorrido prazo - Refer. ao Evento: 95"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJSP",
+          "title": "Decorrido prazo - Refer. aos Eventos: 71 e 87"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJSP",
+          "title": "Conclusos para julgamento"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJSP",
+          "title": "Publicado no DJ Eletrônico - no dia 15/12/2026 - Refer. aos Eventos: 95, 96"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJSP",
+          "title": "PETIÇÃO"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJSP",
+          "title": "PETIÇÃO - Refer. aos Eventos: 88 e 96"
+        },
+        {
+          "date": "2026-12-14",
+          "header": "TJSP",
+          "title": "Disponibilizado no DJ Eletrônico - no dia 14/12/2026 - Refer. aos Eventos: 95, 96"
+        },
+        {
+          "date": "2026-12-12",
+          "header": "TJSP",
+          "title": "Juntada de certidão - suspensão do prazo - 07/01/2027 até 20/01/2027 - Motivo: SUSPENSÃO DE PRAZOS (SEM AFETAR SESSÕES DE JULGAMENTO E DIÁRIO ELETRÔNICO)"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônica - Despacho/DecisãoRefer. ao Evento 94(RÉU - MY BROKER IMOVEIS BELO HORIZONTE LTDA) Prazo: 1 dia Status:FECHADO Data inicial da contagem do prazo: 16/12/2026 00:00:00 Data final: 16/12/2026 23:59:59"
+        },
+        {
+          "date": "2026-12-10",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônica - Despacho/DecisãoRefer. ao Evento 94(AUTOR - PATRICIA PARDINI MELO) Prazo: 1 dia Status:FECHADO Data inicial da contagem do prazo: 16/12/2026 00:00:00 Data final: 16/12/2026 23:59:59"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "PATRICIA PARDINI MELO"
+        },
+        {
+          "name": "WILLIAN CARVALHO DO CARMO"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJSP"
     }
   ],
   "atividade_90d": {
     "total": 4,
     "categorias": {
-      "Peças": 1,
+      "Peças": 2,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 1,
       "Diligências": 0,
       "Outras": 1
     },
-    "ultima_data": "2026-06-25"
+    "ultima_data": "2026-10-22"
   }
 }

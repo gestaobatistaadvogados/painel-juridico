@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:47:34-03:00",
-    "gerado_em_humano": "28/06/2026 07:47",
+    "gerado_em": "2026-12-21T11:27:21-03:00",
+    "gerado_em_humano": "21/12/2026 11:27",
     "slug_url": "painel-mybroker-curitiba-2026-isx9",
     "departamento": "direito_imobiliario"
   },
@@ -28,14 +28,44 @@
       "responsible": "LEONARDO VASCONCELOS",
       "movements": [
         {
-          "date": "2026-06-18",
+          "date": "2026-11-27",
           "header": "TJPR",
-          "title": "JUNTADA DE ATO ORDINATÓRIO"
+          "title": "CONCLUSOS PARA DECISÃO Responsável: Lilian Resende Castanho Schelbauer"
         },
         {
-          "date": "2026-06-18",
+          "date": "2026-10-30",
           "header": "TJPR",
-          "title": "EXPEDIÇÃO DE INTIMAÇÃO Referente ao evento (seq. 147) JUNTADA DE ATO ORDINATÓRIO (18/06/2026)."
+          "title": "JUNTADA DE PETIÇÃO DE CUMPRIMENTO DE INTIMAÇÃO Cumprimento de intimação - Referente ao evento PROFERIDO DESPACHO DE MERO EXPEDIENTE (24/09/2026)"
+        },
+        {
+          "date": "2026-10-10",
+          "header": "TJPR",
+          "title": "CONFIRMADA A INTIMAÇÃO ELETRÔNICA Referente ao evento (seq. 152) PROFERIDO DESPACHO DE MERO EXPEDIENTE (24/09/2026) e ao evento de expedição seq. 153."
+        },
+        {
+          "date": "2026-09-29",
+          "header": "TJPR",
+          "title": "EXPEDIÇÃO DE INTIMAÇÃO Referente ao evento (seq. 152) PROFERIDO DESPACHO DE MERO EXPEDIENTE (24/09/2026)."
+        },
+        {
+          "date": "2026-09-24",
+          "header": "TJPR",
+          "title": "PROFERIDO DESPACHO DE MERO EXPEDIENTE . Veiculado no DJEN em 08/10/2026."
+        },
+        {
+          "date": "2026-08-04",
+          "header": "TJPR",
+          "title": "CONCLUSOS PARA DECISÃO Responsável: Lilian Resende Castanho Schelbauer"
+        },
+        {
+          "date": "2026-06-30",
+          "header": "TJPR",
+          "title": "JUNTADA DE PETIÇÃO DE MANIFESTAÇÃO DA PARTE Cumprimento de intimações - Referente aos eventos JUNTADA DE ATO ORDINATÓRIO (29/05/2026), JUNTADA DE ATO ORDINATÓRIO (18/06/2026), JUNTADA DE ATO ORDINATÓRIO (09/06/2026)"
+        },
+        {
+          "date": "2026-06-29",
+          "header": "TJPR",
+          "title": "CONFIRMADA A INTIMAÇÃO ELETRÔNICA Referente ao evento (seq. 147) JUNTADA DE ATO ORDINATÓRIO (18/06/2026) e ao evento de expedição seq. 148."
         },
         {
           "date": "2026-06-18",
@@ -43,39 +73,9 @@
           "title": "JUNTADA DE COMPROVANTE Devolução sem Leitura - Referente a CITAÇÃO expedida em 14/05/2026 para LEONARDO VICENTE SCHEWTSCHIK"
         },
         {
-          "date": "2026-06-15",
-          "header": "TJPR",
-          "title": "CONFIRMADA A INTIMAÇÃO ELETRÔNICA Referente ao evento (seq. 143) JUNTADA DE ATO ORDINATÓRIO (09/06/2026) e ao evento de expedição seq. 144."
-        },
-        {
-          "date": "2026-06-09",
-          "header": "TJPR",
-          "title": "CONFIRMADA A INTIMAÇÃO ELETRÔNICA Referente ao evento (seq. 139) JUNTADA DE ATO ORDINATÓRIO (29/05/2026) e ao evento de expedição seq. 140."
-        },
-        {
-          "date": "2026-06-09",
-          "header": "TJPR",
-          "title": "EXPEDIÇÃO DE INTIMAÇÃO Referente ao evento (seq. 143) JUNTADA DE ATO ORDINATÓRIO (09/06/2026)."
-        },
-        {
-          "date": "2026-06-09",
+          "date": "2026-06-18",
           "header": "TJPR",
           "title": "JUNTADA DE ATO ORDINATÓRIO"
-        },
-        {
-          "date": "2026-06-09",
-          "header": "TJPR",
-          "title": "JUNTADA DE COMPROVANTE Devolução sem Leitura - Referente a CITAÇÃO expedida em 14/05/2026 para LEONARDO VICENTE SCHEWTSCHIK"
-        },
-        {
-          "date": "2026-05-29",
-          "header": "TJPR",
-          "title": "JUNTADA DE COMPROVANTE Devolução sem Leitura - De MANDADO expedido(a) (seq. 130) em 13/05/2026 - Referente ao evento JUNTADA DE PETIÇÃO DE MANIFESTAÇÃO DA PARTE (13/04/2026). Parte: LEONARDO VICENTE SCHEWTSCHIK"
-        },
-        {
-          "date": "2026-05-29",
-          "header": "TJPR",
-          "title": "EXPEDIÇÃO DE INTIMAÇÃO Referente ao evento (seq. 139) JUNTADA DE ATO ORDINATÓRIO (29/05/2026)."
         }
       ],
       "partes_adversarias": [
@@ -103,22 +103,7 @@
         {
           "date": "2026-04-16",
           "header": "TJPR",
-          "title": "ARQUIVADO DEFINITIVAMENTE"
-        },
-        {
-          "date": "2026-04-16",
-          "header": "TJPR",
-          "title": "RECEBIDOS OS AUTOS Recebido do(a) DISTRIBUIDOR"
-        },
-        {
-          "date": "2026-04-16",
-          "header": "TJPR",
-          "title": "JUNTADA DE ANOTAÇÃO DE BAIXA DEFINITIVA"
-        },
-        {
-          "date": "2026-04-16",
-          "header": "TJPR",
-          "title": "REMETIDOS OS AUTOS PARA DISTRIBUIDOR Baixa"
+          "title": "DECORRIDO PRAZO DE MY BROKER IMOVEIS CURITIBA LTDA (P/ advgs. de MY BROKER IMOVEIS CURITIBA LTDA *Referente ao evento (seq. 37) INDEFERIDA A PETIÇÃO INICIAL (19/03/2026) e ao evento de expedição seq. 38."
         },
         {
           "date": "2026-04-16",
@@ -128,7 +113,22 @@
         {
           "date": "2026-04-16",
           "header": "TJPR",
-          "title": "DECORRIDO PRAZO DE MY BROKER IMOVEIS CURITIBA LTDA (P/ advgs. de MY BROKER IMOVEIS CURITIBA LTDA *Referente ao evento (seq. 37) INDEFERIDA A PETIÇÃO INICIAL (19/03/2026) e ao evento de expedição seq. 38."
+          "title": "REMETIDOS OS AUTOS PARA DISTRIBUIDOR Baixa"
+        },
+        {
+          "date": "2026-04-16",
+          "header": "TJPR",
+          "title": "JUNTADA DE ANOTAÇÃO DE BAIXA DEFINITIVA"
+        },
+        {
+          "date": "2026-04-16",
+          "header": "TJPR",
+          "title": "RECEBIDOS OS AUTOS Recebido do(a) DISTRIBUIDOR"
+        },
+        {
+          "date": "2026-04-16",
+          "header": "TJPR",
+          "title": "ARQUIVADO DEFINITIVAMENTE"
         }
       ],
       "partes_adversarias": [

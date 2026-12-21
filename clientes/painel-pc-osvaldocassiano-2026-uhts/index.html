@@ -966,8 +966,8 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 08:24</div>
-            <div><span class="ativos">1</span> processos ativos</div>
+            <div class="data">21/12/2026 12:16</div>
+            <div><span class="ativos">3</span> processos ativos</div>
         </div>
     </div>
 </header>
@@ -1056,18 +1056,18 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
                 <h3>Cível</h3>
                 <div class="area-contador">
-                    2 processos
+                    4 processos
                 </div>
                 <div class="area-tags">
                     
                     
+                    <span class="area-tag atencao">2 atenção</span>
                     
-                    <span class="area-tag ok">✓ sem pendências</span>
                     
                 </div>
                 <div class="area-resumo">
-                    1 ativo
-                    e 1 arquivado.
+                    2 ativos
+                    e 2 arquivados.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
@@ -1080,17 +1080,17 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
                 <h3>Criminal</h3>
                 <div class="area-contador">
-                    1 processo
+                    2 processos
                 </div>
                 <div class="area-tags">
                     
                     
+                    <span class="area-tag atencao">1 atenção</span>
                     
-                    <span class="area-tag ok">✓ sem pendências</span>
                     
                 </div>
                 <div class="area-resumo">
-                    0 ativos
+                    1 ativo
                     e 1 arquivado.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
@@ -1156,10 +1156,10 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <div>
                 <h2>Cível</h2>
                 <div class="total-area">
-                    Total da área: <strong>2</strong>
+                    Total da área: <strong>4</strong>
                     processos
-                    · 1 ativo
-                    · 1 arquivado
+                    · 2 ativos
+                    · 2 arquivados
                 </div>
             </div>
             <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
@@ -1170,12 +1170,12 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-kpis">
             <div class="card-kpi">
                 <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">2</div>
+                <div class="card-kpi-numero">4</div>
                 <div class="card-kpi-detalhe">processos cadastrados</div>
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
@@ -1185,7 +1185,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             </div>
             <div class="card-kpi favoravel">
                 <div class="card-kpi-rotulo">Resolvidos</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">com encerramento registrado</div>
             </div>
             <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
@@ -1212,10 +1212,21 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟡</span>
                     <h4>Atenção</h4>
-                    <span class="contador">0</span>
+                    <span class="contador">2</span>
                 </div>
                 
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('18973805')">
+                    <div class="card-alerta-numero">6012204-77.2026.8.09.0117</div>
+                    <div class="card-alerta-descricao">Aguardando Julgamento Do Recurso</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('19051339')">
+                    <div class="card-alerta-numero">5859318-93.2026.8.09.0117</div>
+                    <div class="card-alerta-descricao">Aguardando Julgamento</div>
+                </div>
+                
+                
                 
             </div>
             
@@ -1224,13 +1235,18 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟢</span>
                     <h4>Resolvidos / Favoráveis</h4>
-                    <span class="contador">1</span>
+                    <span class="contador">2</span>
                 </div>
                 
                 
                 <div class="card-alerta" onclick="abrirModalProcesso('13414075')">
                     <div class="card-alerta-numero">5200429-35.2025.8.09.0117</div>
                     <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
+                </div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('14791677')">
+                    <div class="card-alerta-numero">5418215-74.2026.8.09.0117</div>
+                    <div class="card-alerta-descricao">Recurso Protocolado/iniciado</div>
                 </div>
                 
                 
@@ -1284,106 +1300,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">10/06/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Citação Efetivada - Citação aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda.
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">09/06/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Despacho -&gt; Mero Expediente
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">09/06/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Mandado Expedido - Para Palmeiras de Goiás - Central de Mandados (Mandado nº 7579102 / Para: Ademir Luiz Lemes Godoy)
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">09/06/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Mandado Expedido - Para Palmeiras de Goiás - Central de Mandados (Mandado nº 7579125 / Para: Melk Janay Da Costa De Almeida Batista)
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">09/06/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Citação Expedida - Via Domicílio Eletrônico para (Polo Passivo) FSOBL (comunicação: 109087635432563873103954071)
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">13/05/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Autos Conclusos - P/ DESPACHO
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/05/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Ato Ordinatório - Relatório de Possíveis Conexões
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/05/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Processo Distribuído - Palmeiras de Goiás - Juizado Especial Cível e Criminal (Normal) - Distribuído para: ANA CLÁUDIA PACHECO DAS CHAGAS
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">12/05/2026</div>
-                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Peticão Enviada
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">28/04/2026</div>
+                    <div class="timeline-data">17/12/2026</div>
                     <div class="timeline-cnj">5200429-35.2025.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
@@ -1394,56 +1311,155 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">27/04/2026</div>
-                    <div class="timeline-cnj">5200429-35.2025.8.09.0117</div>
+                    <div class="timeline-data">10/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Decorrido Prazo - para Meta Servicos Ltda em 24/04/2026 23:59:59 (Referente à Mov. Despacho -&gt; Mero Expediente (13/04/2026 14:33:55))
+                        Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento (09/12/2026 14:13:53))
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">27/04/2026</div>
-                    <div class="timeline-cnj">5200429-35.2025.8.09.0117</div>
+                    <div class="timeline-data">10/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Decorrido Prazo - para Constantino Pires Abadia Jayme em 24/04/2026 23:59:59 (Referente à Mov. Despacho -&gt; Mero Expediente (13/04/2026 14:33:55))
+                        Habilitação Responsável - Promotor Responsável Habilitado: Flavian Cristiane Viga da Silveira
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">27/04/2026</div>
-                    <div class="timeline-cnj">5200429-35.2025.8.09.0117</div>
+                    <div class="timeline-data">10/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Decorrido Prazo - para Maid Alcione Macedo E Silva Faria em 24/04/2026 23:59:59 (Referente à Mov. Despacho -&gt; Mero Expediente (13/04/2026 14:33:55))
+                        Desabilitação de Responsável - Promotor Responsável Desabilitado: Cyro Terra Peres
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">27/04/2026</div>
-                    <div class="timeline-cnj">5200429-35.2025.8.09.0117</div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Decorrido Prazo - para Osvaldo Cassiano De Faria em 24/04/2026 23:59:59 (Referente à Mov. Despacho -&gt; Mero Expediente (13/04/2026 14:33:55))
+                        Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - (Sessão do dia 01/02/2027 10:00:00 (Virtual) - PROCESSO CÍVEL E DO TRABALHO -&gt; Recursos -&gt; Agravos -&gt; Agravo Interno Cível - Cabe Pedido de Sustentação Oral )
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">13/04/2026</div>
-                    <div class="timeline-cnj">5200429-35.2025.8.09.0117</div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Despacho -&gt; Mero Expediente -
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - 09/12/2026 14:13:53)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - On-line para Procuradoria Geral de Justiça - Cível (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - 09/12/2026 14:13:53)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - On-line para Superintendência Judiciária do 1° Grau - MP/GO (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento - 09/12/2026 14:13:53)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento (09/12/2026 14:13:53))
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">05/12/2026</div>
+                    <div class="timeline-cnj">6012204-77.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Relatório -&gt; Pauta -&gt; Pedido de inclusão em pauta - Providência.
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/12/2026</div>
+                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Decisão -&gt; Não-Recebimento -&gt; Recurso
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/12/2026</div>
+                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Decisão -&gt; Não-Recebimento -&gt; Recurso (CNJ:804) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/12/2026</div>
+                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ademir Luiz Lemes Godoy (Referente à Mov. Decisão -&gt; Não-Recebimento -&gt; Recurso (CNJ:804) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/12/2026</div>
+                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Melk Janay Da Costa De Almeida Batista (Referente à Mov. Decisão -&gt; Não-Recebimento -&gt; Recurso (CNJ:804) - )
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">04/12/2026</div>
+                    <div class="timeline-cnj">5418215-74.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de FSOBL (Referente à Mov. Decisão -&gt; Não-Recebimento -&gt; Recurso (CNJ:804) - )
                     </div>
                 </div>
                 
@@ -1505,7 +1521,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
                             <td class="ultimo-cell">
                                 
-                                <div class="data">28/04/2026</div>
+                                <div class="data">17/12/2026</div>
                                 <div class="desc">
                                     <strong>Tjgo</strong>
                                      — 
@@ -1518,7 +1534,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                         
                         
                         <tr data-id="14791677"
-                            data-fase-grupo="conhecimento"
+                            data-fase-grupo="recursal"
                             data-busca="5418215-74.2026.8.09.0117 obrigação de fazer osvaldo cassiano de faria parte sob sigilo legal parte sob sigilo legal parte sob sigilo legal"
                             onclick="abrirModalProcesso('14791677')">
                             <td class="cnj-cell">5418215-74.2026.8.09.0117</td>
@@ -1536,14 +1552,82 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             </td>
                             <td class="tribunal-cell">TJGO</td>
                             <td class="acao-cell">Obrigação De Fazer</td>
-                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td><span class="badge badge-fase-recursal">Recurso Protocolado/iniciado</span></td>
                             <td class="ultimo-cell">
                                 
-                                <div class="data">10/06/2026</div>
+                                <div class="data">04/12/2026</div>
                                 <div class="desc">
                                     <strong>Tjgo</strong>
                                      — 
-                                    Citação Efetivada - Citação aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda.
+                                    Decisão -&gt; Não-Recebimento -&gt; Recurso
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="18973805"
+                            data-fase-grupo="recursal"
+                            data-busca="6012204-77.2026.8.09.0117 agravo de instrumento osvaldo cassiano de faria parte sob sigilo legal ministério público do estado de goiás"
+                            onclick="abrirModalProcesso('18973805')">
+                            <td class="cnj-cell">6012204-77.2026.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">OSVALDO CASSIANO DE FARIA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    Parte sob sigilo legal, MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Agravo De Instrumento</td>
+                            <td><span class="badge badge-fase-recursal">Aguardando Julgamento Do Recurso</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">10/12/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Intimação Lida - Por Rúbian Corrêa Coutinho (Referente à Mov. Pauta -&gt; Inclusão em Pauta de Sessão -&gt; Para Julgamento (09/12/2026 14:13:53))
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="19051339"
+                            data-fase-grupo="conhecimento"
+                            data-busca="5859318-93.2026.8.09.0117 ação civil de improbidade administrativa osvaldo cassiano de faria parte sob sigilo legal goias mp procuradoria geral de justiça"
+                            onclick="abrirModalProcesso('19051339')">
+                            <td class="cnj-cell">5859318-93.2026.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">OSVALDO CASSIANO DE FARIA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    Parte sob sigilo legal, GOIAS MP PROCURADORIA GERAL DE JUSTIÇA
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Ação Civil De Improbidade Administrativa</td>
+                            <td><span class="badge badge-fase-conhecimento">Aguardando Julgamento</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">09/11/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Certidão Expedida - CERTIDÃO DE MANIFESTAÇÃO E CONCLUSÃO
                                 </div>
                                 
                             </td>
@@ -1553,7 +1637,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 </table>
             </div>
             <div class="relacao-rodape">
-                <span id="rodape-civel">Mostrando 2 de 2 processos da área</span>
+                <span id="rodape-civel">Mostrando 4 de 4 processos da área</span>
             </div>
         </div>
     </section>
@@ -1565,9 +1649,9 @@ table.tabela-relacao tbody tr.escondido { display: none; }
             <div>
                 <h2>Criminal</h2>
                 <div class="total-area">
-                    Total da área: <strong>1</strong>
-                    processo
-                    · 0 ativos
+                    Total da área: <strong>2</strong>
+                    processos
+                    · 1 ativo
                     · 1 arquivado
                 </div>
             </div>
@@ -1579,12 +1663,12 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         <div class="grade-kpis">
             <div class="card-kpi">
                 <div class="card-kpi-rotulo">Total na Área</div>
-                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-numero">2</div>
                 <div class="card-kpi-detalhe">processos cadastrados</div>
             </div>
             <div class="card-kpi ativos">
                 <div class="card-kpi-rotulo">Ativos</div>
-                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-numero">1</div>
                 <div class="card-kpi-detalhe">em andamento</div>
             </div>
             <div class="card-kpi urgente">
@@ -1621,10 +1705,16 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="coluna-alerta-cabecalho">
                     <span class="indicador-emoji">🟡</span>
                     <h4>Atenção</h4>
-                    <span class="contador">0</span>
+                    <span class="contador">1</span>
                 </div>
                 
-                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('19808657')">
+                    <div class="card-alerta-numero">6259702-88.2026.8.09.0117</div>
+                    <div class="card-alerta-descricao">Aguardando Julgamento</div>
+                </div>
+                
+                
                 
             </div>
             
@@ -1693,51 +1783,150 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">03/06/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-data">17/12/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Autos Conclusos - P/ DECISÃO
+                        Despacho -&gt; Mero Expediente
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">09/05/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-data">16/12/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Prazo Decorrido - prazo decorrido sem manifestação da parte promovida
+                        Decisão -&gt; Declaração -&gt; Incompetência
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/03/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-data">16/12/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Citação Efetivada - Citação aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda.
+                        Processo Redistribuído - Palmeiras de Goiás - Vara Criminal (Direcionada Magistrado) - Distribuído para: JOSE CASSIO DE SOUSA FREITAS
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">23/03/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-data">16/12/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Citação Expedida - Via Domicílio Eletrônico para (Polo Passivo) FSOBL (comunicação: 109687645432563873130682770)
+                        Autos Conclusos - P/ DESPACHO
                     </div>
                 </div>
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">03/02/2026</div>
+                    <div class="timeline-data">26/11/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Peticão Enviada
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">26/11/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Processo Distribuído - (Normal)Palmeiras de Goiás - Juizado Especial Cível e Criminal - Distribuído para: Luciana Oliveira de Almeida Maia da Silveira
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">26/11/2026</div>
+                    <div class="timeline-cnj">6259702-88.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Conclusos - P/ DESPACHO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">29/10/2026</div>
+                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Certidão Expedida - diligência
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">29/10/2026</div>
+                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Certidão Expedida - conclusão
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">29/10/2026</div>
+                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Conclusos - P/ DECISÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">27/10/2026</div>
+                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição - Pedido de revelia e julgamento antecipado parcial do mérito
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">07/10/2026</div>
+                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição -&gt; Procuração/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">07/10/2026</div>
+                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Habilitação Admitida pela Serventia - Advogado Habilitado: SOFIA ROCHA RAMOS - Parte: Osvaldo Cassiano De Faria (Polo Ativo)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">30/09/2026</div>
                     <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
@@ -1748,56 +1937,12 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
-                    <div class="timeline-data">03/02/2026</div>
+                    <div class="timeline-data">03/06/2026</div>
                     <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Despacho -&gt; Mero Expediente -
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">30/01/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Autos Conclusos - P/ DESPACHO
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">19/01/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Juntada -&gt; Petição - Emenda a Inicial
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">16/01/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -&gt; Mero Expediente (16/01/2026 06:10:03))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">16/01/2026</div>
-                    <div class="timeline-cnj">5025513-85.2026.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Despacho -&gt; Mero Expediente -
+                        Autos Conclusos - P/ DECISÃƒO
                     </div>
                 </div>
                 
@@ -1859,11 +2004,45 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
                             <td class="ultimo-cell">
                                 
-                                <div class="data">03/06/2026</div>
+                                <div class="data">29/10/2026</div>
                                 <div class="desc">
                                     <strong>Tjgo</strong>
                                      — 
-                                    Autos Conclusos - P/ DECISÃO
+                                    Certidão Expedida - diligência
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                        
+                        
+                        <tr data-id="19808657"
+                            data-fase-grupo="conhecimento"
+                            data-busca="6259702-88.2026.8.09.0117 interpelação criminal - explicação judicial osvaldo cassiano de faria parte sob sigilo legal parte sob sigilo legal parte sob sigilo legal parte sob sigilo legal"
+                            onclick="abrirModalProcesso('19808657')">
+                            <td class="cnj-cell">6259702-88.2026.8.09.0117</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">OSVALDO CASSIANO DE FARIA</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    Parte sob sigilo legal, Parte sob sigilo legal
+                                    <span class="mais-partes"> ...e 2 outras partes</span>
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TJGO</td>
+                            <td class="acao-cell">Interpelação Criminal - Explicação Judicial</td>
+                            <td><span class="badge badge-fase-conhecimento">Aguardando Julgamento</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">17/12/2026</div>
+                                <div class="desc">
+                                    <strong>Tjgo</strong>
+                                     — 
+                                    Despacho -&gt; Mero Expediente
                                 </div>
                                 
                             </td>
@@ -1873,7 +2052,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 </table>
             </div>
             <div class="relacao-rodape">
-                <span id="rodape-criminal">Mostrando 1 de 1 processos da área</span>
+                <span id="rodape-criminal">Mostrando 2 de 2 processos da área</span>
             </div>
         </div>
     </section>
@@ -2013,6 +2192,94 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 
                 <div class="timeline-item">
                     <div class="timeline-ponto"></div>
+                    <div class="timeline-data">11/12/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Certidão Expedida - retificação de polo passivo
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">11/12/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Conclusos - P/ DECISÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">16/11/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Despacho -&gt; Mero Expediente
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">27/10/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição -&gt; Impugnação - Impugnação à contestação e manifestação sobre os embargos de declaração
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">07/10/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Juntada -&gt; Petição -&gt; Procuração/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">07/10/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Habilitação Admitida pela Serventia - Advogado Habilitado: SOFIA ROCHA RAMOS - Partes: Osvaldo Cassiano De Faria (Polo Ativo); Katia Pereira Coelho Camargo (Polo Ativo)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/08/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Prazo Decorrido - prazo decorrido sem manifestação da parte requerente
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/08/2026</div>
+                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Tjgo</span>
+                         — 
+                        Autos Conclusos - P/ DECISÃO
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
                     <div class="timeline-data">16/06/2026</div>
                     <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
                     <div class="timeline-titulo">
@@ -2029,95 +2296,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                     <div class="timeline-titulo">
                         <span class="timeline-cabecalho-mov">Tjgo</span>
                          — 
-                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -&gt; Mero Expediente (16/06/2026 16:32:41))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">16/06/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Katia Pereira Coelho Camargo (Referente à Mov. Despacho -&gt; Mero Expediente (16/06/2026 16:32:41))
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">16/06/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
                         Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente à Mov. Despacho -&gt; Mero Expediente (CNJ:11010) - )
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">16/06/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Katia Pereira Coelho Camargo (Referente à Mov. Despacho -&gt; Mero Expediente (CNJ:11010) - )
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">02/03/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Juntada -&gt; Petição -&gt; Contestação - contestação
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">24/02/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Juntada -&gt; Petição - Petição
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">19/02/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Autos Conclusos - P/ DESPACHO
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">18/02/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Juntada -&gt; Petição
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-ponto"></div>
-                    <div class="timeline-data">18/02/2026</div>
-                    <div class="timeline-cnj">5919863-66.2025.8.09.0117</div>
-                    <div class="timeline-titulo">
-                        <span class="timeline-cabecalho-mov">Tjgo</span>
-                         — 
-                        Juntada -&gt; Petição -
                     </div>
                 </div>
                 
@@ -2179,11 +2358,11 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                             <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
                             <td class="ultimo-cell">
                                 
-                                <div class="data">16/06/2026</div>
+                                <div class="data">11/12/2026</div>
                                 <div class="desc">
                                     <strong>Tjgo</strong>
                                      — 
-                                    Despacho -&gt; Mero Expediente
+                                    Certidão Expedida - retificação de polo passivo
                                 </div>
                                 
                             </td>
@@ -2441,15 +2620,15 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 08:24 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 12:16 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"13414075": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-01-22 00:00:00", "fase_grupo": "conhecimento", "folder": "4019", "movements_top5": [{"date": "2026-04-28", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-04-27", "header": "TJGO", "title": "Decorrido Prazo - para Meta Servicos Ltda em 24/04/2026 23:59:59 (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (13/04/2026 14:33:55))"}, {"date": "2026-04-27", "header": "TJGO", "title": "Decorrido Prazo - para Constantino Pires Abadia Jayme em 24/04/2026 23:59:59 (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (13/04/2026 14:33:55))"}, {"date": "2026-04-27", "header": "TJGO", "title": "Decorrido Prazo - para Maid Alcione Macedo E Silva Faria em 24/04/2026 23:59:59 (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (13/04/2026 14:33:55))"}, {"date": "2026-04-27", "header": "TJGO", "title": "Decorrido Prazo - para Osvaldo Cassiano De Faria em 24/04/2026 23:59:59 (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (13/04/2026 14:33:55))"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-03-17", "process_number": "5200429-35.2025.8.09.0117", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2026-01-22 00:00:00", "tribunal": "TJGO", "type": "TUTELA ANTECIPADA ANTECEDENTE"}, "13414076": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-01-19 00:00:00", "fase_grupo": "conhecimento", "folder": "4006", "movements_top5": [{"date": "2026-06-03", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3\u0083O"}, {"date": "2026-05-09", "header": "TJGO", "title": "Prazo Decorrido - prazo decorrido sem manifesta\u00e7\u00e3o da parte promovida"}, {"date": "2026-03-24", "header": "TJGO", "title": "Cita\u00e7\u00e3o Efetivada - Cita\u00e7\u00e3o aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda."}, {"date": "2026-03-23", "header": "TJGO", "title": "Cita\u00e7\u00e3o Expedida - Via Domic\u00edlio Eletr\u00f4nico para (Polo Passivo) FSOBL (comunica\u00e7\u00e3o: 109687645432563873130682770)"}, {"date": "2026-02-03", "header": "TJGO", "title": "Despacho -\u003e Mero Expediente"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2026-01-14", "process_number": "5025513-85.2026.8.09.0117", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2026-01-19 00:00:00", "tribunal": "TJGO", "type": "CRIMES DE CAL\u00daNIA, INJ\u00daRIA E DIFAMA\u00c7\u00c3O / COMPET\u00caNCIA DO JUIZ SINGULAR"}, "13414077": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2025-11-07 00:00:00", "fase_grupo": "conhecimento", "folder": "3859", "movements_top5": [{"date": "2026-06-16", "header": "TJGO", "title": "Despacho -\u003e Mero Expediente"}, {"date": "2026-06-16", "header": "TJGO", "title": "Intima\u00e7\u00e3o Efetivada - Disponibilizada no primeiro e publicada no segundo dia \u00fatil (Lei 11.419/2006, art. 4\u00ba, \u00a7\u00a7 3\u00ba e 4\u00ba) - Adv(s). de Osvaldo Cassiano De Faria (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (16/06/2026 16:32:41))"}, {"date": "2026-06-16", "header": "TJGO", "title": "Intima\u00e7\u00e3o Efetivada - Disponibilizada no primeiro e publicada no segundo dia \u00fatil (Lei 11.419/2006, art. 4\u00ba, \u00a7\u00a7 3\u00ba e 4\u00ba) - Adv(s). de Katia Pereira Coelho Camargo (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (16/06/2026 16:32:41))"}, {"date": "2026-06-16", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (CNJ:11010) - )"}, {"date": "2026-06-16", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Katia Pereira Coelho Camargo (Referente \u00e0 Mov. Despacho -\u003e Mero Expediente (CNJ:11010) - )"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-11-07", "process_number": "5919863-66.2025.8.09.0117", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-11-07 00:00:00", "tribunal": "TJGO", "type": "PROCEDIMENTO DO JUIZADO ESPECIAL"}, "13414078": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2025-02-20 00:00:00", "fase_grupo": "conhecimento", "folder": "2131", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2024-12-20", "process_number": "0000853-41.2024.5.23.0086", "responsible": "CAIO IGOR PUREZA DE FARIA REIS", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2025-02-20 00:00:00", "tribunal": "TRT23", "type": "RECLAMAT\u00d3RIA TRABALHISTA"}, "14791677": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-05-12 15:53:55", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-06-10", "header": "TJGO", "title": "Cita\u00e7\u00e3o Efetivada - Cita\u00e7\u00e3o aberta pelo Domicilio Eletronico (Polo Passivo) Facebook Servicos Online Do Brasil Ltda."}, {"date": "2026-06-09", "header": "TJGO", "title": "Despacho -\u003e Mero Expediente"}, {"date": "2026-06-09", "header": "TJGO", "title": "Mandado Expedido - Para Palmeiras de Goi\u00e1s - Central de Mandados (Mandado n\u00ba 7579102 / Para: Ademir Luiz Lemes Godoy)"}, {"date": "2026-06-09", "header": "TJGO", "title": "Mandado Expedido - Para Palmeiras de Goi\u00e1s - Central de Mandados (Mandado n\u00ba 7579125 / Para: Melk Janay Da Costa De Almeida Batista)"}, {"date": "2026-06-09", "header": "TJGO", "title": "Cita\u00e7\u00e3o Expedida - Via Domic\u00edlio Eletr\u00f4nico para (Polo Passivo) FSOBL (comunica\u00e7\u00e3o: 109087635432563873103954071)"}], "partes_adversarias": ["Parte sob sigilo legal", "Parte sob sigilo legal", "Parte sob sigilo legal"], "process_date": "2026-05-12", "process_number": "5418215-74.2026.8.09.0117", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "", "tribunal": "TJGO", "type": "OBRIGA\u00c7\u00c3O DE FAZER"}}</script>
+<script type="application/json" id="dados-processos-modal">{"13414075": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-01-22 00:00:00", "fase_grupo": "conhecimento", "folder": "4019", "movements_top5": [{"date": "2026-12-17", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-11-24", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o"}, {"date": "2026-11-18", "header": "TJGO", "title": "Certid\u00e3o Expedida - dilig\u00eancia processual"}, {"date": "2026-11-18", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente \u00e0 Mov. Decis\u00e3o -\u003e Outras Decis\u00f5es - 17/11/2026 17:50:53)"}, {"date": "2026-11-18", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Maid Alcione Macedo E Silva Faria (Referente \u00e0 Mov. Decis\u00e3o -\u003e Outras Decis\u00f5es - 17/11/2026 17:50:53)"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-03-17", "process_number": "5200429-35.2025.8.09.0117", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2026-01-22 00:00:00", "tribunal": "TJGO", "type": "TUTELA ANTECIPADA ANTECEDENTE"}, "13414076": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-01-19 00:00:00", "fase_grupo": "conhecimento", "folder": "4006", "movements_top5": [{"date": "2026-10-29", "header": "TJGO", "title": "Certid\u00e3o Expedida - dilig\u00eancia"}, {"date": "2026-10-29", "header": "TJGO", "title": "Certid\u00e3o Expedida - conclus\u00e3o"}, {"date": "2026-10-29", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-10-27", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o - Pedido de revelia e julgamento antecipado parcial do m\u00e9rito"}, {"date": "2026-10-07", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o -\u003e Procura\u00e7\u00e3o/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2026-01-14", "process_number": "5025513-85.2026.8.09.0117", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2026-01-19 00:00:00", "tribunal": "TJGO", "type": "CRIMES DE CAL\u00daNIA, INJ\u00daRIA E DIFAMA\u00c7\u00c3O / COMPET\u00caNCIA DO JUIZ SINGULAR"}, "13414077": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2025-11-07 00:00:00", "fase_grupo": "conhecimento", "folder": "3859", "movements_top5": [{"date": "2026-12-11", "header": "TJGO", "title": "Certid\u00e3o Expedida - retifica\u00e7\u00e3o de polo passivo"}, {"date": "2026-12-11", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-11-16", "header": "TJGO", "title": "Despacho -\u003e Mero Expediente"}, {"date": "2026-10-27", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o -\u003e Impugna\u00e7\u00e3o - Impugna\u00e7\u00e3o \u00e0 contesta\u00e7\u00e3o e manifesta\u00e7\u00e3o sobre os embargos de declara\u00e7\u00e3o"}, {"date": "2026-10-07", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o -\u003e Procura\u00e7\u00e3o/substabelecimento sem reserva de poderes - SUBSTABELECIMENTO"}], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2025-11-07", "process_number": "5919863-66.2025.8.09.0117", "responsible": "MYREYA ALVES DOS SANTOS", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2025-11-07 00:00:00", "tribunal": "TJGO", "type": "PROCEDIMENTO DO JUIZADO ESPECIAL"}, "13414078": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2025-02-20 00:00:00", "fase_grupo": "conhecimento", "folder": "2131", "movements_top5": [], "partes_adversarias": ["Parte sob sigilo legal"], "process_date": "2024-12-20", "process_number": "0000853-41.2024.5.23.0086", "responsible": "CAIO IGOR PUREZA DE FARIA REIS", "stage": "ANALISADO E N\u00c3O DISTRIBU\u00cdDO", "status_closure": "2025-02-20 00:00:00", "tribunal": "TRT23", "type": "RECLAMAT\u00d3RIA TRABALHISTA"}, "14791677": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-05-12 15:53:55", "fase_grupo": "recursal", "folder": "", "movements_top5": [{"date": "2026-12-04", "header": "TJGO", "title": "Decis\u00e3o -\u003e N\u00e3o-Recebimento -\u003e Recurso"}, {"date": "2026-12-04", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente \u00e0 Mov. Decis\u00e3o -\u003e N\u00e3o-Recebimento -\u003e Recurso (CNJ:804) - )"}, {"date": "2026-12-04", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Ademir Luiz Lemes Godoy (Referente \u00e0 Mov. Decis\u00e3o -\u003e N\u00e3o-Recebimento -\u003e Recurso (CNJ:804) - )"}, {"date": "2026-12-04", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Melk Janay Da Costa De Almeida Batista (Referente \u00e0 Mov. Decis\u00e3o -\u003e N\u00e3o-Recebimento -\u003e Recurso (CNJ:804) - )"}, {"date": "2026-12-04", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de FSOBL (Referente \u00e0 Mov. Decis\u00e3o -\u003e N\u00e3o-Recebimento -\u003e Recurso (CNJ:804) - )"}], "partes_adversarias": ["Parte sob sigilo legal", "Parte sob sigilo legal", "Parte sob sigilo legal"], "process_date": "2026-05-12", "process_number": "5418215-74.2026.8.09.0117", "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA", "stage": "RECURSO PROTOCOLADO/INICIADO", "status_closure": "2026-11-24 10:54:47", "tribunal": "TJGO", "type": "OBRIGA\u00c7\u00c3O DE FAZER"}, "18973805": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-10-20 11:55:12", "fase_grupo": "recursal", "folder": "", "movements_top5": [{"date": "2026-12-10", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por R\u00fabian Corr\u00eaa Coutinho (Referente \u00e0 Mov. Pauta -\u003e Inclus\u00e3o em Pauta de Sess\u00e3o -\u003e Para Julgamento (09/12/2026 14:13:53))"}, {"date": "2026-12-10", "header": "TJGO", "title": "Habilita\u00e7\u00e3o Respons\u00e1vel - Promotor Respons\u00e1vel Habilitado: Flavian Cristiane Viga da Silveira"}, {"date": "2026-12-10", "header": "TJGO", "title": "Desabilita\u00e7\u00e3o de Respons\u00e1vel - Promotor Respons\u00e1vel Desabilitado: Cyro Terra Peres"}, {"date": "2026-12-09", "header": "TJGO", "title": "Pauta -\u003e Inclus\u00e3o em Pauta de Sess\u00e3o -\u003e Para Julgamento - (Sess\u00e3o do dia 01/02/2027 10:00:00 (Virtual) - PROCESSO C\u00cdVEL E DO TRABALHO -\u003e Recursos -\u003e Agravos -\u003e Agravo Interno C\u00edvel - Cabe Pedido de Sustenta\u00e7\u00e3o Oral )"}, {"date": "2026-12-09", "header": "TJGO", "title": "Intima\u00e7\u00e3o Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Osvaldo Cassiano De Faria (Referente \u00e0 Mov. Pauta -\u003e Inclus\u00e3o em Pauta de Sess\u00e3o -\u003e Para Julgamento - 09/12/2026 14:13:53)"}], "partes_adversarias": ["Parte sob sigilo legal", "MINIST\u00c9RIO P\u00daBLICO DO ESTADO DE GOI\u00c1S"], "process_date": "2026-10-07", "process_number": "6012204-77.2026.8.09.0117", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "AGUARDANDO JULGAMENTO DO RECURSO", "status_closure": "", "tribunal": "TJGO", "type": "AGRAVO DE INSTRUMENTO"}, "19051339": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-10-23 11:07:17", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-11-09", "header": "TJGO", "title": "Certid\u00e3o Expedida - CERTID\u00c3O DE MANIFESTA\u00c7\u00c3O E CONCLUS\u00c3O"}, {"date": "2026-11-09", "header": "TJGO", "title": "Autos Conclusos - P/ DECIS\u00c3O"}, {"date": "2026-11-06", "header": "TJGO", "title": "Juntada de Documento - Of\u00edcio Comunicat\u00f3rio"}, {"date": "2026-10-28", "header": "TJGO", "title": "Intima\u00e7\u00e3o Lida - Por (Polo Passivo) JAKELINY DE SOUSA AMARAL (Referente \u00e0 Mov. Certid\u00e3o Expedida (20/10/2026 10:47:27))"}, {"date": "2026-10-23", "header": "TJGO", "title": "Juntada -\u003e Peti\u00e7\u00e3o"}], "partes_adversarias": ["Parte sob sigilo legal", "GOIAS MP PROCURADORIA GERAL DE JUSTI\u00c7A"], "process_date": "2026-09-09", "process_number": "5859318-93.2026.8.09.0117", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "AGUARDANDO JULGAMENTO", "status_closure": "", "tribunal": "TJGO", "type": "A\u00c7\u00c3O CIVIL DE IMPROBIDADE ADMINISTRATIVA"}, "19808657": {"cliente_name": "OSVALDO CASSIANO DE FARIA", "created_at": "2026-11-26 15:05:54", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-12-17", "header": "TJGO", "title": "Despacho -\u003e Mero Expediente"}, {"date": "2026-12-16", "header": "TJGO", "title": "Decis\u00e3o -\u003e Declara\u00e7\u00e3o -\u003e Incompet\u00eancia"}, {"date": "2026-12-16", "header": "TJGO", "title": "Processo Redistribu\u00eddo - Palmeiras de Goi\u00e1s - Vara Criminal (Direcionada Magistrado) - Distribu\u00eddo para: JOSE CASSIO DE SOUSA FREITAS"}, {"date": "2026-12-16", "header": "TJGO", "title": "Autos Conclusos - P/ DESPACHO"}, {"date": "2026-11-26", "header": "TJGO", "title": "Petic\u00e3o Enviada"}], "partes_adversarias": ["Parte sob sigilo legal", "Parte sob sigilo legal", "Parte sob sigilo legal", "Parte sob sigilo legal"], "process_date": "2026-11-26", "process_number": "6259702-88.2026.8.09.0117", "responsible": "SEBASTIANA DE OLIVEIRA BATISTA", "stage": "AGUARDANDO JULGAMENTO", "status_closure": "", "tribunal": "TJGO", "type": "INTERPELA\u00c7\u00c3O CRIMINAL - EXPLICA\u00c7\u00c3O JUDICIAL"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"civel": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Tutela Antecipada Antecedente", "Obriga\u00e7\u00e3o De Fazer"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
-"criminal": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Crimes De Cal\u00fania, Inj\u00faria E Difama\u00e7\u00e3o / Compet\u00eancia Do Juiz Singular"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}},
+"civel": {"fase": {"colors": ["#2874a6", "#884ea0"], "data": [2, 2], "labels": ["Conhecimento", "Recursal"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [2, 2], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1, 1, 1], "labels": ["Tutela Antecipada Antecedente", "Obriga\u00e7\u00e3o De Fazer", "Agravo De Instrumento", "A\u00e7\u00e3o Civil De Improbidade Administrativa"]}, "tribunal": {"data": [4], "labels": ["TJGO"]}},
+"criminal": {"fase": {"colors": ["#2874a6"], "data": [2], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1, 1], "labels": ["Crimes De Cal\u00fania, Inj\u00faria E Difama\u00e7\u00e3o / Compet\u00eancia Do Juiz Singular", "Interpela\u00e7\u00e3o Criminal - Explica\u00e7\u00e3o Judicial"]}, "tribunal": {"data": [2], "labels": ["TJGO"]}},
 "publico": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Procedimento Do Juizado Especial"]}, "tribunal": {"data": [1], "labels": ["TJGO"]}},
 "trabalhista-e-previdenciario": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Reclamat\u00f3ria Trabalhista"]}, "tribunal": {"data": [1], "labels": ["TRT23"]}}
 }</script>

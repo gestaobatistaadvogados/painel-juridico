@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:52:31-03:00",
-    "gerado_em_humano": "28/06/2026 07:52",
+    "gerado_em": "2026-12-21T11:33:26-03:00",
+    "gerado_em_humano": "21/12/2026 11:33",
     "slug_url": "painel-energynempilhad-2026-6j6w",
     "departamento": "direito_privado"
   },
@@ -18,64 +18,64 @@
       "process_number": "0802182-43.2025.8.10.0050",
       "protocol_number": null,
       "folder": null,
-      "stage": "AGUARDANDO AUDIÊNCIA",
-      "step": "JUDICIAL",
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
+      "step": "RECURSAL",
       "type": "OBRIGAÇÃO DE FAZER",
       "group": "PRIVADO",
-      "status_closure": null,
+      "status_closure": "2026-10-26 13:06:22",
       "created_at": "2026-04-29 10:20:19",
       "process_date": "2025-08-25",
-      "responsible": "FELLIPE LOPES",
+      "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
-          "date": "2026-06-12",
+          "date": "2026-11-03",
           "header": "TJMA",
-          "title": "Conclusos para julgamento"
+          "title": "Conclusos para decisão"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-11-03",
           "header": "TJMA",
-          "title": "Juntada de Petição de petição"
+          "title": "Juntada de Certidão"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-11-03",
           "header": "TJMA",
-          "title": "Decorrido prazo de GLOBAL WF COMERCIO LTDA em 10/06/2026 10:00."
+          "title": "Juntada de Petição de contrarrazões"
         },
         {
-          "date": "2026-06-09",
+          "date": "2026-10-30",
           "header": "TJMA",
-          "title": "Expedição de informações pessoalmente."
+          "title": "Publicado Ato Ordinatório em 29/10/2026."
         },
         {
-          "date": "2026-06-08",
+          "date": "2026-10-30",
           "header": "TJMA",
-          "title": "Audiência de conciliação   realizada conduzida por Juiz(a) em/para 08/06/2026 10:00,  Juizado Especial Cível e Criminal de Paço do Lumiar."
+          "title": "Disponibilizado no DJ Eletrônico em 28/10/2026"
         },
         {
-          "date": "2026-05-26",
+          "date": "2026-10-29",
           "header": "TJMA",
-          "title": "Disponibilizado no DJ Eletrônico em  25/05/2026"
+          "title": "Juntada de Certidão"
         },
         {
-          "date": "2026-05-26",
-          "header": "TJMA",
-          "title": "Publicado Intimação em 26/05/2026."
-        },
-        {
-          "date": "2026-05-25",
-          "header": "TJMA",
-          "title": "Juntada de Petição de petição"
-        },
-        {
-          "date": "2026-05-22",
+          "date": "2026-10-29",
           "header": "TJMA",
           "title": "Enviado ao Diário da Justiça Eletrônico"
         },
         {
-          "date": "2026-05-21",
+          "date": "2026-10-27",
           "header": "TJMA",
-          "title": "Indeferido o pedido de GLOBAL WF COMERCIO LTDA - CNPJ: 34.862.513/0001-23 (REU)"
+          "title": "Enviado ao Diário da Justiça Eletrônico"
+        },
+        {
+          "date": "2026-10-27",
+          "header": "TJMA",
+          "title": "Expedição de Ato Ordinatório."
+        },
+        {
+          "date": "2026-10-27",
+          "header": "TJMA",
+          "title": "Juntada de Certidão"
         }
       ],
       "partes_adversarias": [
@@ -83,8 +83,160 @@
           "name": "LEONARDO SERRA CANTANHEDE"
         }
       ],
-      "fase_grupo": "conhecimento",
+      "fase_grupo": "recursal",
       "tribunal": "TJMA"
+    },
+    {
+      "id": 16733845,
+      "process_number": "4126677-90.2026.8.26.0100",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AGUARDANDO JULGAMENTO",
+      "step": "JUDICIAL",
+      "type": "OBRIGAÇÃO DE FAZER",
+      "group": "PRIVADO",
+      "status_closure": null,
+      "created_at": "2026-07-20 14:15:58",
+      "process_date": "2026-07-13",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-10-22",
+          "header": "TJSP",
+          "title": "Publicado no DJ Eletrônico - no dia 22/10/2026 - Refer. aos Eventos: 77, 78, 79"
+        },
+        {
+          "date": "2026-10-21",
+          "header": "TJSP",
+          "title": "Disponibilizado no DJ Eletrônico - no dia 21/10/2026 - Refer. aos Eventos: 77, 78, 79"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Decisão interlocutória"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Concedida em parte a Tutela Provisória - Complementar ao evento nº 75"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 75(REQUERENTE - FENIX MAIOR PARTICIPACOES LTDA) Prazo: 15 dias Status:ABERTO Data inicial da contagem do prazo: 23/10/2026 00:00:00 Data final: 16/11/2026 23:59:59"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 75(REQUERIDO - GLOBAL WF COMERCIO LTDA) Prazo: 15 dias Status:ABERTO Data inicial da contagem do prazo: 23/10/2026 00:00:00 Data final: 16/11/2026 23:59:59"
+        },
+        {
+          "date": "2026-10-20",
+          "header": "TJSP",
+          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 75(REQUERIDO - PELICULAS FACIL INDUSTRIA E COMERCIO DE FILMES DE ALTA PERFORMANCE LTDA) Prazo: 15 dias Status:ABERTO Data inicial da contagem do prazo: 23/10/2026 00:00:00 Data final: 16/11/2026 23:59:59"
+        },
+        {
+          "date": "2026-10-19",
+          "header": "TJSP",
+          "title": "Conclusos para decisão"
+        },
+        {
+          "date": "2026-10-16",
+          "header": "TJSP",
+          "title": "PETIÇÃO"
+        },
+        {
+          "date": "2026-10-15",
+          "header": "TJSP",
+          "title": "Decorrido prazo - Refer. aos Eventos: 65 e 66"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "GLOBALTEK WINDOW FILMS BRASIL - IMPORTACAO E DISTRIBUICAO LTDA / PELICULAS FACIL INDUSTRIA E COMERCIO DE FILMES DE ALTA"
+        },
+        {
+          "name": "FENIX MAIOR PARTICIPACOES LTDA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TJSP"
+    },
+    {
+      "id": 17726457,
+      "process_number": "5792612-35.2026.8.09.0051",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "RECURSO JULGADO (ENTRE EM CONTATO CONOSCO)",
+      "step": "RECURSAL",
+      "type": "AGRAVO DE INSTRUMENTO",
+      "group": "PRIVADO",
+      "status_closure": "2026-11-05 10:20:31",
+      "created_at": "2026-08-25 11:20:20",
+      "process_date": "2026-08-25",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-11-06",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
+          "date": "2026-10-30",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS BIZCAPITAL EMPÍRICA PME (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (29/10/2026 13:23:29))"
+        },
+        {
+          "date": "2026-10-30",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de L M De Oliveira E Silva (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento (29/10/2026 13:23:29))"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Extrato da Ata de Julgamento Inserido - (Sessão do dia 29/10/2026 09:00)"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Julgamento -> Com Resolução do Mérito -> Não-Provimento - (Sessão do dia 29/10/2026 09:00)"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Ofício(s) Expedido(s) - Ofício Comunicatório"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS BIZCAPITAL EMPÍRICA PME (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento - 29/10/2026 13:23:29)"
+        },
+        {
+          "date": "2026-10-29",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de L M De Oliveira E Silva (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Provimento - 29/10/2026 13:23:29)"
+        },
+        {
+          "date": "2026-10-27",
+          "header": "TJGO",
+          "title": "Certidão Expedida - Link de Acesso à Sessão Híbrida do dia 29.10.2026 e subsequentes"
+        },
+        {
+          "date": "2026-10-06",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS BIZCAPITAL EMPÍRICA PME (Referente à Mov. Sessão Julgamento Adiado - 02/10/2026 16:42:23)"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "LM DE OLIVEIRA E SILVA"
+        },
+        {
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS BIZCAPITAL EMPIRICA PME RESPONSABILIDADE LIMITADA"
+        }
+      ],
+      "fase_grupo": "recursal",
+      "tribunal": "TJGO"
     }
   ],
   "atividade_90d": {

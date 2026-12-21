@@ -966,7 +966,7 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
         <div class="info-atualizacao">
             <div>Última atualização</div>
-            <div class="data">28/06/2026 08:18</div>
+            <div class="data">21/12/2026 12:09</div>
             <div><span class="ativos">1</span> processos ativos</div>
         </div>
     </div>
@@ -1068,6 +1068,30 @@ table.tabela-relacao tbody tr.escondido { display: none; }
                 <div class="area-resumo">
                     1 ativo
                     e 0 arquivados.
+                </div>
+                <div class="area-explorar">explorar painel →</div>
+            </article>
+            
+            <article class="card-area"
+                     data-area-id="trabalhista-e-previdenciario"
+                     role="button" tabindex="0"
+                     onclick="entrarArea('trabalhista-e-previdenciario')"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();entrarArea('trabalhista-e-previdenciario');}">
+                <div class="area-icone-circ"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+                <h3>Trabalhista e Previdenciário</h3>
+                <div class="area-contador">
+                    1 processo
+                </div>
+                <div class="area-tags">
+                    
+                    
+                    
+                    <span class="area-tag ok">✓ sem pendências</span>
+                    
+                </div>
+                <div class="area-resumo">
+                    0 ativos
+                    e 1 arquivado.
                 </div>
                 <div class="area-explorar">explorar painel →</div>
             </article>
@@ -1266,6 +1290,326 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </section>
     
+    <section class="area-detalhe" id="area-trabalhista-e-previdenciario" data-area="trabalhista-e-previdenciario">
+
+        <div class="area-cabecalho">
+            <div class="icone-grande"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+            <div>
+                <h2>Trabalhista e Previdenciário</h2>
+                <div class="total-area">
+                    Total da área: <strong>1</strong>
+                    processo
+                    · 0 ativos
+                    · 1 arquivado
+                </div>
+            </div>
+            <button class="btn-voltar" type="button" onclick="voltarAreas()">← Voltar para áreas</button>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Indicadores</h3></div>
+        <div class="grade-kpis">
+            <div class="card-kpi">
+                <div class="card-kpi-rotulo">Total na Área</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">processos cadastrados</div>
+            </div>
+            <div class="card-kpi ativos">
+                <div class="card-kpi-rotulo">Ativos</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">em andamento</div>
+            </div>
+            <div class="card-kpi urgente">
+                <div class="card-kpi-rotulo">Ação Urgente</div>
+                <div class="card-kpi-numero">0</div>
+                <div class="card-kpi-detalhe">processos sinalizados</div>
+            </div>
+            <div class="card-kpi favoravel">
+                <div class="card-kpi-rotulo">Resolvidos</div>
+                <div class="card-kpi-numero">1</div>
+                <div class="card-kpi-detalhe">com encerramento registrado</div>
+            </div>
+            <!-- 5o KPI desativado por D1 (cobertura 0% de contingency no piloto) -->
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Alertas e Ações Necessárias</h3></div>
+        <div class="alertas-grid">
+            
+            
+            <div class="coluna-alerta urgente">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🔴</span>
+                    <h4>Ação Urgente</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta atencao">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟡</span>
+                    <h4>Atenção</h4>
+                    <span class="contador">0</span>
+                </div>
+                
+                <div class="card-alerta-vazio">Nenhum item nesta categoria.</div>
+                
+            </div>
+            
+            
+            <div class="coluna-alerta favoravel">
+                <div class="coluna-alerta-cabecalho">
+                    <span class="indicador-emoji">🟢</span>
+                    <h4>Resolvidos / Favoráveis</h4>
+                    <span class="contador">1</span>
+                </div>
+                
+                
+                <div class="card-alerta" onclick="abrirModalProcesso('19052443')">
+                    <div class="card-alerta-numero">0001073-06.2026.5.18.0281</div>
+                    <div class="card-alerta-descricao">Ação Protocolada/iniciada</div>
+                </div>
+                
+                
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Distribuição</h3></div>
+        <div class="grade-graficos">
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Fase Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-fase-trabalhista-e-previdenciario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tribunal</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tribunal-trabalhista-e-previdenciario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Por Tipo de Ação</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-tipo-trabalhista-e-previdenciario"></canvas>
+                    
+                </div>
+            </div>
+            <div class="card-grafico">
+                <div class="card-grafico-titulo">Status Processual</div>
+                <div class="card-grafico-canvas-container">
+                    
+                    <canvas id="grafico-status-trabalhista-e-previdenciario"></canvas>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Andamentos Recentes</h3></div>
+        <div class="timeline-wrap">
+            
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Remetidos os autos para Vara do Trabalho por encerradas as atribuições do CEJUSC
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Audiência inicial por videoconferência cancelada (10/11/2026 10:20 INHUMAS - CEJUSC DIGITAL - VARA DO TRABALHO DE INHUMAS)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Audiência de instrução por videoconferência designada (15/04/2027 09:30 SALA DE INSTRUÇÕES E CONCILIAÇÕES - VARA DO TRABALHO DE INHUMAS)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Juntada a petição de Solicitação de Habilitação
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Juntada a petição de Contestação
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Juntada a petição de Apresentação de Procuração
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Ata da Audiência
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">10/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Audiência inicial por videoconferência realizada (10/11/2026 10:20 Tarde - VT INHUMAS - CEJUSC DIGITAL)
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Remetidos os autos para Centro Judiciário de Métodos Consensuais de Solução de Disputas - CEJUSC-JT (1º Grau) para tentativa de conciliação
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-ponto"></div>
+                    <div class="timeline-data">09/11/2026</div>
+                    <div class="timeline-cnj">0001073-06.2026.5.18.0281</div>
+                    <div class="timeline-titulo">
+                        <span class="timeline-cabecalho-mov">Trt18</span>
+                         — 
+                        Juntada a petição de Solicitação de Habilitação
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+
+        
+        <div class="secao-titulo"><h3>Relação de Processos</h3></div>
+        <div class="tabela-container">
+            <div class="tabela-controles">
+                <input type="search" class="pesquisa-input"
+                       placeholder="Buscar por número, parte ou ação"
+                       data-area="trabalhista-e-previdenciario"
+                       oninput="aplicarFiltros('trabalhista-e-previdenciario')">
+                <div class="filtros" data-area="trabalhista-e-previdenciario">
+                    <button class="filtro-btn ativo" data-fase="" type="button" onclick="filtrarFase('trabalhista-e-previdenciario', '', this)">Todos</button>
+                    <button class="filtro-btn" data-fase="conhecimento" type="button" onclick="filtrarFase('trabalhista-e-previdenciario', 'conhecimento', this)">Conhecimento</button>
+                    <button class="filtro-btn" data-fase="execucao" type="button" onclick="filtrarFase('trabalhista-e-previdenciario', 'execucao', this)">Execução</button>
+                    <button class="filtro-btn" data-fase="recursal" type="button" onclick="filtrarFase('trabalhista-e-previdenciario', 'recursal', this)">Recursal</button>
+                    <button class="filtro-btn" data-fase="arquivados" type="button" onclick="filtrarFase('trabalhista-e-previdenciario', 'arquivados', this)">Arquivados</button>
+                </div>
+            </div>
+            <div class="tabela-wrap">
+                <table class="tabela-relacao" data-area="trabalhista-e-previdenciario">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarTabela('trabalhista-e-previdenciario', 'cnj')">Nº CNJ <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('trabalhista-e-previdenciario', 'partes')">Partes <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('trabalhista-e-previdenciario', 'tribunal')">Tribunal <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('trabalhista-e-previdenciario', 'acao')">Ação <span class="seta">⇅</span></th>
+                            <th onclick="ordenarTabela('trabalhista-e-previdenciario', 'fase')">Fase <span class="seta">⇅</span></th>
+                            <th>Último Andamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-trabalhista-e-previdenciario">
+                        
+                        
+                        
+                        <tr data-id="19052443"
+                            data-fase-grupo="conhecimento"
+                            data-busca="0001073-06.2026.5.18.0281 ação civil pública municipio de santa rosa de goias associacao cultural brasileira sindicato dos profissionais de rodeio do estado de goias"
+                            onclick="abrirModalProcesso('19052443')">
+                            <td class="cnj-cell">0001073-06.2026.5.18.0281</td>
+                            <td class="partes-cell">
+                                <span class="cliente-side">MUNICIPIO DE SANTA ROSA DE GOIAS</span>
+                                
+                                <span class="vs">vs.</span>
+                                <span class="adv-side">
+                                    
+                                    
+                                    ASSOCIACAO CULTURAL BRASILEIRA, SINDICATO DOS PROFISSIONAIS DE RODEIO DO ESTADO DE GOIAS
+                                    
+                                </span>
+                                
+                            </td>
+                            <td class="tribunal-cell">TRT18</td>
+                            <td class="acao-cell">Ação Civil Pública</td>
+                            <td><span class="badge badge-fase-conhecimento">Ação Protocolada/iniciada</span></td>
+                            <td class="ultimo-cell">
+                                
+                                <div class="data">10/11/2026</div>
+                                <div class="desc">
+                                    <strong>Trt18</strong>
+                                     — 
+                                    Remetidos os autos para Vara do Trabalho por encerradas as atribuições do CEJUSC
+                                </div>
+                                
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <div class="relacao-rodape">
+                <span id="rodape-trabalhista-e-previdenciario">Mostrando 1 de 1 processos da área</span>
+            </div>
+        </div>
+    </section>
+    
 
 </main>
 
@@ -1306,14 +1650,15 @@ table.tabela-relacao tbody tr.escondido { display: none; }
         </div>
     </div>
     <div class="rodape-final">
-        Painel gerado em 28/06/2026 08:18 — Documento de uso restrito do cliente.
+        Painel gerado em 21/12/2026 12:09 — Documento de uso restrito do cliente.
     </div>
 </footer>
 
 
-<script type="application/json" id="dados-processos-modal">{"14543007": {"cliente_name": "MUNICIPIO DE SANTA ROSA DE GOIAS", "created_at": "2026-04-29 11:36:52", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "\u2014", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}}</script>
+<script type="application/json" id="dados-processos-modal">{"14543007": {"cliente_name": "MUNICIPIO DE SANTA ROSA DE GOIAS", "created_at": "2026-04-29 11:36:52", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [], "partes_adversarias": [], "process_date": null, "process_number": "\u2014", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "PROCESSOS ADMINISTRATIVOS P\u00daBLICO", "status_closure": "", "tribunal": "\u2014", "type": "ADMINISTRATIVO"}, "19052443": {"cliente_name": "MUNICIPIO DE SANTA ROSA DE GOIAS", "created_at": "2026-10-23 11:43:40", "fase_grupo": "conhecimento", "folder": "", "movements_top5": [{"date": "2026-11-10", "header": "TRT18", "title": "Remetidos os autos para Vara do Trabalho por encerradas as atribui\u00e7\u00f5es do CEJUSC"}, {"date": "2026-11-10", "header": "TRT18", "title": "Audi\u00eancia inicial por videoconfer\u00eancia cancelada (10/11/2026 10:20 INHUMAS - CEJUSC DIGITAL - VARA DO TRABALHO DE INHUMAS)"}, {"date": "2026-11-10", "header": "TRT18", "title": "Audi\u00eancia de instru\u00e7\u00e3o por videoconfer\u00eancia designada (15/04/2027 09:30 SALA DE INSTRU\u00c7\u00d5ES E CONCILIA\u00c7\u00d5ES - VARA DO TRABALHO DE INHUMAS)"}, {"date": "2026-11-10", "header": "TRT18", "title": "Juntada a peti\u00e7\u00e3o de Solicita\u00e7\u00e3o de Habilita\u00e7\u00e3o"}, {"date": "2026-11-10", "header": "TRT18", "title": "Juntada a peti\u00e7\u00e3o de Contesta\u00e7\u00e3o"}], "partes_adversarias": ["ASSOCIACAO CULTURAL BRASILEIRA", "SINDICATO DOS PROFISSIONAIS DE RODEIO DO ESTADO DE GOIAS"], "process_date": "2026-10-23", "process_number": "0001073-06.2026.5.18.0281", "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR", "stage": "A\u00c7\u00c3O PROTOCOLADA/INICIADA", "status_closure": "2026-10-23 11:46:44", "tribunal": "TRT18", "type": "A\u00c7\u00c3O CIVIL P\u00daBLICA"}}</script>
 <script type="application/json" id="dados-graficos-areas">{
-"administrativo": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Administrativo"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}}
+"administrativo": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [1, 0], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["Administrativo"]}, "tribunal": {"data": [1], "labels": ["\u2014"]}},
+"trabalhista-e-previdenciario": {"fase": {"colors": ["#2874a6"], "data": [1], "labels": ["Conhecimento"]}, "status": {"colors": ["#C9A84C", "#9ca3af"], "data": [0, 1], "labels": ["Ativos", "Arquivados"]}, "tipo_acao": {"data": [1], "labels": ["A\u00e7\u00e3o Civil P\u00fablica"]}, "tribunal": {"data": [1], "labels": ["TRT18"]}}
 }</script>
 
 <script>

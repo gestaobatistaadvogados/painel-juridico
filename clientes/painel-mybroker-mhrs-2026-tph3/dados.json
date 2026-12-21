@@ -1,15 +1,15 @@
 {
   "meta": {
-    "gerado_em": "2026-06-28T07:44:31-03:00",
-    "gerado_em_humano": "28/06/2026 07:44",
+    "gerado_em": "2026-12-21T11:23:30-03:00",
+    "gerado_em_humano": "21/12/2026 11:23",
     "slug_url": "painel-mybroker-mhrs-2026-tph3",
     "departamento": "direito_imobiliario"
   },
   "cliente": {
-    "name": "MHRS GESTAO IMOBILIARIA LTDA",
+    "name": "MY BROKER FLAMBOYANT LTDA",
     "identification": "**.***.***/****-72",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "identification_tipo": "PJ"
   },
   "processos": [
@@ -18,64 +18,64 @@
       "process_number": "5599860-07.2024.8.09.0051",
       "protocol_number": null,
       "folder": null,
-      "stage": "AGUARDANDO AUDIÊNCIA",
+      "stage": "HOMOLOGADO ACORDO",
       "step": "JUDICIAL",
       "type": "EXECUÇÃO DE TÍTULO EXTRAJUDICIAL",
       "group": "IMOBILIÁRIO",
-      "status_closure": null,
+      "status_closure": "2026-09-27 00:13:54",
       "created_at": "2026-02-12 10:35:17",
       "process_date": null,
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
-          "date": "2026-06-17",
+          "date": "2026-12-02",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Diego Leonardo Santana Daher (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Procedência (CNJ:219) - )"
+          "title": "Cálculo de Custas"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-10-29",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Diego Leonardo Santana Daher (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Procedência (17/06/2026 18:04:35))"
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Diego Leonardo Santana Daher (Referente à Mov. Cálculo de Custas (28/10/2026 15:00:36))"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-10-28",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Mhrs Gestão Imobiliária Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Procedência (17/06/2026 18:04:35))"
+          "title": "Cálculo de Custas - - Certidão de Crédito Judicial: Guia 11042003950"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-10-28",
           "header": "TJGO",
-          "title": "Julgamento -> Com Resolução do Mérito -> Procedência - Sentença - procedência"
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Diego Leonardo Santana Daher (Referente à Mov. Cálculo de Custas (28/10/2026 15:00:36) - Prazo de 15 (quinze) dias para pagar a guia mencionada, sob pena de início das providências para protesto.)"
         },
         {
-          "date": "2026-06-17",
+          "date": "2026-10-22",
           "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Mhrs Gestão Imobiliária Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Procedência (CNJ:219) - )"
+          "title": "Processo Arquivado"
         },
         {
-          "date": "2026-04-05",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Juntada -> Petição - Petição"
+          "title": "Transitado em Julgado"
         },
         {
-          "date": "2026-03-27",
+          "date": "2026-10-21",
           "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
+          "title": "Processo baixado à origem/devolvido"
         },
         {
-          "date": "2026-03-26",
+          "date": "2026-09-24",
           "header": "TJGO",
-          "title": "Juntada -> Petição -"
+          "title": "Juntada -> Petição - Termo de Acordo Judicial"
         },
         {
-          "date": "2026-03-26",
+          "date": "2026-09-24",
           "header": "TJGO",
-          "title": "Juntada -> Petição"
+          "title": "Juntada -> Petição - Procuração"
         },
         {
-          "date": "2026-03-17",
+          "date": "2026-09-24",
           "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Diego Leonardo Santana Daher (Referente à Mov. Audiência de Instrução e Julgamento (17/03/2026 20:01:30))"
+          "title": "Autos Conclusos - P/ O RELATOR"
         }
       ],
       "partes_adversarias": [
@@ -194,15 +194,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 1,
+    "total": 2,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
       "Acompanhamento": 1,
       "Diligências": 0,
-      "Outras": 0
+      "Outras": 1
     },
-    "ultima_data": "2026-06-26"
+    "ultima_data": "2026-09-27"
   }
 }
