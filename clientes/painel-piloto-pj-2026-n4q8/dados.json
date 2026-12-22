@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T11:07:37-03:00",
-    "gerado_em_humano": "21/12/2026 11:07",
+    "gerado_em": "2026-12-22T12:46:32-03:00",
+    "gerado_em_humano": "22/12/2026 12:46",
     "slug_url": "painel-piloto-pj-2026-n4q8",
     "departamento": "direito_privado"
   },
@@ -2625,6 +2625,16 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de HOSPITAL AMPARO LTDA em 18/12/2026"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de ANA CLAUDIA RODRIGUES FERNANDES                              em 18/12/2026"
+        },
+        {
           "date": "2026-12-10",
           "header": "TRT18",
           "title": "Publicado(a) o(a) intimação em 11/12/2026"
@@ -2663,16 +2673,6 @@
           "date": "2026-12-09",
           "header": "TRT18",
           "title": "Alterado o tipo de petição de Impugnação (ID: 35674bb) para Impugnação aos Cálculos de Liquidação"
-        },
-        {
-          "date": "2026-12-09",
-          "header": "TRT18",
-          "title": "Despacho"
-        },
-        {
-          "date": "2026-12-09",
-          "header": "TRT18",
-          "title": "Proferido despacho de mero expediente"
         }
       ],
       "partes_adversarias": [
@@ -4540,6 +4540,21 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de HOSPITAL AMPARO LTDA em 18/12/2026"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de RH3 EMPREENDIMENTOS E PARTICIPACOES LTDA em 18/12/2026"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de HOSPITAL RENAISSANCE LTDA - EM RECUPERACAO JUDICIAL em 18/12/2026"
+        },
+        {
           "date": "2026-12-10",
           "header": "TRT18",
           "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 10/12/2026"
@@ -4573,21 +4588,6 @@
           "date": "2026-12-09",
           "header": "TRT18",
           "title": "Expedido(a) intimação a(o) RH3 EMPREENDIMENTOS E PARTICIPACOES LTDA"
-        },
-        {
-          "date": "2026-12-09",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) HOSPITAL RENAISSANCE LTDA - EM RECUPERACAO JUDICIAL"
-        },
-        {
-          "date": "2026-12-09",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
-        },
-        {
-          "date": "2026-12-09",
-          "header": "TRT18",
-          "title": "Suspenso o processo por homologação de acordo ou transação"
         }
       ],
       "partes_adversarias": [
@@ -10906,6 +10906,11 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TRT18",
+          "title": "Recebido o mandado pelo Oficial de Justiça para cumprimento"
+        },
+        {
           "date": "2026-12-20",
           "header": "TRT18",
           "title": "Expedido(a) mandado  a(o) HOSPITAL AMPARO LTDA"
@@ -10949,11 +10954,6 @@
           "date": "2026-11-17",
           "header": "TRT18",
           "title": "Publicado(a) o(a) intimação em 17/11/2026"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 16/11/2026"
         }
       ],
       "partes_adversarias": [
@@ -12378,6 +12378,16 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-19",
+          "header": "TJDFT",
+          "title": "Publicado Intimação em 18/12/2026."
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TJDFT",
+          "title": "Disponibilizado no DJ Eletrônico em 17/12/2026"
+        },
+        {
           "date": "2026-12-15",
           "header": "TJDFT",
           "title": "Embargos de Declaração Não-acolhidos"
@@ -12416,16 +12426,6 @@
           "date": "2026-12-02",
           "header": "TJDFT",
           "title": "Julgado procedente em parte do pedido"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TJDFT",
-          "title": "Recebidos os autos"
-        },
-        {
-          "date": "2026-11-23",
-          "header": "TJDFT",
-          "title": "Expedição de Certidão."
         }
       ],
       "partes_adversarias": [
@@ -13927,6 +13927,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TRT18",
+          "title": "Juntada a petição de Manifestação"
+        },
+        {
           "date": "2026-12-14",
           "header": "TRT18",
           "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 14/12/2026"
@@ -13970,11 +13975,6 @@
           "date": "2026-12-11",
           "header": "TRT18",
           "title": "Expedido(a) intimação a(o) HOSPITAL RENAISSANCE LTDA - EM RECUPERACAO JUDICIAL"
-        },
-        {
-          "date": "2026-12-11",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
         }
       ],
       "partes_adversarias": [
@@ -21104,6 +21104,16 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de HOSPITAL AMPARO LTDA em 18/12/2026"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT18",
+          "title": "Decorrido o prazo de WESLIEY CLAYTON BARBOSA DE MATOS em 18/12/2026"
+        },
+        {
           "date": "2026-12-03",
           "header": "TRT18",
           "title": "Publicado(a) o(a) intimação em 04/12/2026"
@@ -21142,16 +21152,6 @@
           "date": "2026-12-02",
           "header": "TRT18",
           "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) WESLIEY CLAYTON BARBOSA DE MATOS"
-        },
-        {
-          "date": "2026-11-13",
-          "header": "TRT18",
-          "title": "Arbitradas e não dispensadas as custas processuais no valor de R$ 10,64"
         }
       ],
       "partes_adversarias": [
@@ -24340,6 +24340,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TRF01",
+          "title": "Juntada de Certidão (AR ENVIADO)"
+        },
+        {
           "date": "2026-12-11",
           "header": "TRF01",
           "title": "Expedição de Citação."
@@ -24383,11 +24388,6 @@
           "date": "2026-08-25",
           "header": "TRF01",
           "title": "Distribuído por sorteio"
-        },
-        {
-          "date": "2026-08-25",
-          "header": "TRF01",
-          "title": "Juntada de Certidão"
         }
       ],
       "partes_adversarias": [
@@ -25002,6 +25002,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TRT18",
+          "title": "Juntada a petição de Manifestação"
+        },
+        {
           "date": "2026-12-18",
           "header": "TRT18",
           "title": "Juntada a petição de Manifestação"
@@ -25045,11 +25050,6 @@
           "date": "2026-12-15",
           "header": "TRT18",
           "title": "Juntada a petição de Contestação"
-        },
-        {
-          "date": "2026-12-15",
-          "header": "TRT18",
-          "title": "Juntada a petição de Manifestação"
         }
       ],
       "partes_adversarias": [

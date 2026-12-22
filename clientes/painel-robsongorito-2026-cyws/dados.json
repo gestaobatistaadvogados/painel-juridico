@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T11:11:45-03:00",
-    "gerado_em_humano": "21/12/2026 11:11",
+    "gerado_em": "2026-12-22T12:50:33-03:00",
+    "gerado_em_humano": "22/12/2026 12:50",
     "slug_url": "painel-robsongorito-2026-cyws",
     "departamento": "direito_privado"
   },
@@ -2270,54 +2270,54 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
-          "date": "2026-12-11",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Conclusos os autos para despacho (genérica) a ALCIANE MARGARIDA DE CARVALHO"
+          "title": "Alterado o tipo de petição de Manifestação (ID: 9d04617) para Apresentação de Cálculos"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Juntada a petição de Manifestação"
+          "title": "Alterado o tipo de petição de Apresentação de Cálculos (ID: 9d04617) para Apresentação de Cálculos"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Publicado(a) o(a) intimação em 03/12/2026"
+          "title": "Alterado o tipo de petição de Apresentação de Cálculos (ID: 9d04617) para Apresentação de Cálculos"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 02/12/2026"
+          "title": "Alterado o tipo de petição de Apresentação de Cálculos (ID: 9d04617) para Apresentação de Cálculos"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Despacho"
+          "title": "Alterado o tipo de petição de Apresentação de Cálculos (ID: 9d04617) para Apresentação de Cálculos"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Proferido despacho de mero expediente"
+          "title": "Alterado o tipo de petição de Apresentação de Cálculos (ID: 9d04617) para Apresentação de Cálculos"
         },
         {
-          "date": "2026-12-01",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) FLAVIANE CANDIDO BERNARDES"
-        },
-        {
-          "date": "2026-11-19",
+          "date": "2026-12-21",
           "header": "TRT18",
           "title": "Encerrada a conclusão"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Conclusos os autos para despacho (genérica) a ALCIANE MARGARIDA DE CARVALHO"
+          "title": "Conclusos os autos para decisão (genérica) a JOSE LUCIANO LEONEL DE CARVALHO"
         },
         {
-          "date": "2026-11-12",
+          "date": "2026-12-21",
           "header": "TRT18",
-          "title": "Juntada a petição de Manifestação"
+          "title": "Decisão"
+        },
+        {
+          "date": "2026-12-21",
+          "header": "TRT18",
+          "title": "Homologada a liquidação"
         }
       ],
       "partes_adversarias": [
@@ -3532,6 +3532,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TRT18",
+          "title": "Juntada a petição de Manifestação"
+        },
+        {
           "date": "2026-12-14",
           "header": "TRT18",
           "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 14/12/2026"
@@ -3575,11 +3580,6 @@
           "date": "2026-12-11",
           "header": "TRT18",
           "title": "Expedido(a) intimação a(o) HOSPITAL RENAISSANCE LTDA - EM RECUPERACAO JUDICIAL"
-        },
-        {
-          "date": "2026-12-11",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
         }
       ],
       "partes_adversarias": [

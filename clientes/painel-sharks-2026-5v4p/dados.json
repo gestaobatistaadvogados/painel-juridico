@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T12:13:20-03:00",
-    "gerado_em_humano": "21/12/2026 12:13",
+    "gerado_em": "2026-12-22T13:52:23-03:00",
+    "gerado_em_humano": "22/12/2026 13:52",
     "slug_url": "painel-sharks-2026-5v4p",
     "departamento": "direito_imobiliario"
   },
@@ -4947,6 +4947,16 @@
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TJGO",
+          "title": "Alvará Cumprido - Caixa Econômica Federal - 202732502026 (Referente à Mov. Despacho -> Expedição de alvará de levantamento)"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Retificação dados bancários"
+        },
+        {
           "date": "2026-12-10",
           "header": "TJGO",
           "title": "Certidão Expedida - CEAGO - Certidão - Minuta do Alvará"
@@ -4985,16 +4995,6 @@
           "date": "2026-12-02",
           "header": "TJGO",
           "title": "Processo Reativado"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TJGO",
-          "title": "Certidão Expedida - Valores vinculados ao processo"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TJGO",
-          "title": "Autos Conclusos - P/ DESPACHO"
         }
       ],
       "partes_adversarias": [

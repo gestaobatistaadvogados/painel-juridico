@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T11:27:10-03:00",
-    "gerado_em_humano": "21/12/2026 11:27",
+    "gerado_em": "2026-12-22T13:06:06-03:00",
+    "gerado_em_humano": "22/12/2026 13:06",
     "slug_url": "painel-mybroker-cuiaba-2026-r6gf",
     "departamento": "direito_imobiliario"
   },
@@ -170,6 +170,16 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-16",
+          "header": "TJMT",
+          "title": "Disponibilizado no DJ Eletrônico em 14/12/2026"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJMT",
+          "title": "Publicado Sentença em 15/12/2026."
+        },
+        {
           "date": "2026-12-11",
           "header": "TJMT",
           "title": "Embargos de Declaração Não-acolhidos"
@@ -208,16 +218,6 @@
           "date": "2026-10-23",
           "header": "TJMT",
           "title": "Juntada de Petição de manifestação"
-        },
-        {
-          "date": "2026-10-23",
-          "header": "TJMT",
-          "title": "Conclusos para despacho"
-        },
-        {
-          "date": "2026-10-22",
-          "header": "TJMT",
-          "title": "Juntada de Petição de embargos de declaração"
         }
       ],
       "partes_adversarias": [

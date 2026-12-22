@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T11:20:34-03:00",
-    "gerado_em_humano": "21/12/2026 11:20",
+    "gerado_em": "2026-12-22T12:59:24-03:00",
+    "gerado_em_humano": "22/12/2026 12:59",
     "slug_url": "painel-aprovecapv-2026-4gqy",
     "departamento": "direito_privado"
   },
@@ -3212,6 +3212,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TJTO",
+          "title": "Decisão - Determinação - Bloqueio, Penhora ou Arresto"
+        },
+        {
           "date": "2026-10-01",
           "header": "TJTO",
           "title": "Conclusão para decisão"
@@ -3255,11 +3260,6 @@
           "date": "2026-09-14",
           "header": "TJTO",
           "title": "Disponibilizado no DJEN - no dia 14/09/2026 - Refer. ao Evento: 93"
-        },
-        {
-          "date": "2026-09-11",
-          "header": "TJTO",
-          "title": "Despacho - Mero expediente"
         }
       ],
       "partes_adversarias": [
@@ -3897,6 +3897,36 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-18",
+          "header": "TJDFT",
+          "title": "Proferido despacho de mero expediente"
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TJDFT",
+          "title": "Expedição de Outros documentos."
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TJDFT",
+          "title": "Recebidos os autos"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJDFT",
+          "title": "Remetidos os Autos (em diligência) para 6º Juizado Especial Cível de Brasília"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJDFT",
+          "title": "Conclusos para decisão para Juiz(a) JULIO CESAR LERIAS RIBEIRO"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJDFT",
+          "title": "Recebidos os autos"
+        },
+        {
           "date": "2026-12-09",
           "header": "TJDFT",
           "title": "Conclusos para decisão para Juiz(a) JULIO CESAR LERIAS RIBEIRO"
@@ -3915,36 +3945,6 @@
           "date": "2026-12-03",
           "header": "TJDFT",
           "title": "Recebidos os autos"
-        },
-        {
-          "date": "2026-11-13",
-          "header": "TJDFT",
-          "title": "Remetidos os Autos (em diligência) para Núcleo Permanente de Cálculos Judiciais Cíveis I"
-        },
-        {
-          "date": "2026-11-12",
-          "header": "TJDFT",
-          "title": "Proferido despacho de mero expediente"
-        },
-        {
-          "date": "2026-11-12",
-          "header": "TJDFT",
-          "title": "Recebidos os autos"
-        },
-        {
-          "date": "2026-11-06",
-          "header": "TJDFT",
-          "title": "Conclusos para decisão para Juiz(a) JULIO CESAR LERIAS RIBEIRO"
-        },
-        {
-          "date": "2026-11-05",
-          "header": "TJDFT",
-          "title": "Remetidos os Autos (em diligência) para 6º Juizado Especial Cível de Brasília"
-        },
-        {
-          "date": "2026-10-22",
-          "header": "TJDFT",
-          "title": "Juntada de Petição de substabelecimento"
         }
       ],
       "partes_adversarias": [
@@ -4338,6 +4338,11 @@
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Mandado Expedido - Para Goiânia - Central de Mandados (Mandado nº 10096576 / Para: Aprovec Associacao De Apoio Aos Proprietarios De Veiculos Do Estado De Goiás)"
+        },
+        {
           "date": "2026-12-01",
           "header": "TJGO",
           "title": "Decorrido Prazo - para Aprovec Associacao De Apoio Aos Proprietarios De Veiculos Do Estado De Goiás em 26/11/2026 23:59:59 (Referente à Mov. Decisão -> Indeferimento (29/10/2026 13:23:44))"
@@ -4381,11 +4386,6 @@
           "date": "2026-10-29",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Wallakys Fernandes De Carvalho (Referente à Mov. Decisão -> Indeferimento (CNJ:12455) - )"
-        },
-        {
-          "date": "2026-10-29",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Aprovec Associacao De Apoio Aos Proprietarios De Veiculos Do Estado De Goiás (Referente à Mov. Decisão -> Indeferimento (CNJ:12455) - )"
         }
       ],
       "partes_adversarias": [
@@ -4490,6 +4490,21 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-18",
+          "header": "TJMT",
+          "title": "Juntada de Certidão"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJMT",
+          "title": "Remetidos os Autos outros motivos para Central de Arrecadação e Arquivamento"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJMT",
+          "title": "Recebidos os autos"
+        },
+        {
           "date": "2026-11-24",
           "header": "TJMT",
           "title": "Decorrido prazo de ASSOCIACAO DE APOIO AOS PROPRIETARIOS DE VEICULOS DO ESTADO DE GOIAS em 23/11/2026 23:59  - expediente de n° 55228551"
@@ -4523,21 +4538,6 @@
           "date": "2026-11-17",
           "header": "TJMT",
           "title": "Transitado em Julgado em 08/03/2024"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TJMT",
-          "title": "Ato ordinatório praticado"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TJMT",
-          "title": "Expedição de Outros documentos"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TJMT",
-          "title": "Arquivado Definitivamente"
         }
       ],
       "partes_adversarias": [
@@ -4956,6 +4956,21 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TJDFT",
+          "title": "Evoluída a classe de AGRAVO INTERNO CÍVEL (1208) para EMBARGOS DE DECLARAÇÃO CÍVEL (1689)"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJDFT",
+          "title": "Juntada de ato ordinatório"
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TJDFT",
+          "title": "Juntada de Petição de embargos de declaração"
+        },
+        {
           "date": "2026-12-10",
           "header": "TJDFT",
           "title": "Disponibilizado no DJ Eletrônico em 07/12/2026"
@@ -4989,21 +5004,6 @@
           "date": "2026-11-10",
           "header": "TJDFT",
           "title": "Recebidos os autos"
-        },
-        {
-          "date": "2026-11-06",
-          "header": "TJDFT",
-          "title": "Conclusos para decisão - Magistrado(a) MARIA LEONOR LEIKO AGUENA"
-        },
-        {
-          "date": "2026-11-06",
-          "header": "TJDFT",
-          "title": "Decorrido prazo de FRANCISCO ARISTIDES ARAUJO em 05/11/2026 23:59."
-        },
-        {
-          "date": "2026-10-16",
-          "header": "TJDFT",
-          "title": "Juntada de certidão"
         }
       ],
       "partes_adversarias": [

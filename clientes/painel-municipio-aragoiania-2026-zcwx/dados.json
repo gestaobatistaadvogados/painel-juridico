@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T12:09:40-03:00",
-    "gerado_em_humano": "21/12/2026 12:09",
+    "gerado_em": "2026-12-22T13:48:41-03:00",
+    "gerado_em_humano": "22/12/2026 13:48",
     "slug_url": "painel-municipio-aragoiania-2026-zcwx",
     "departamento": "direito_publico"
   },
@@ -9710,6 +9710,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TRF01",
+          "title": "Processo Suspenso ou Sobrestado Por decisão judicial"
+        },
+        {
           "date": "2026-11-20",
           "header": "TRF01",
           "title": "Decorrido prazo de MUNICIPIO DE ARAGOIANIA em 19/11/2026 23:59."
@@ -9753,11 +9758,6 @@
           "date": "2026-09-22",
           "header": "TRF01",
           "title": "Juntada de ciência"
-        },
-        {
-          "date": "2026-08-18",
-          "header": "TRF01",
-          "title": "Ato ordinatório praticado"
         }
       ],
       "partes_adversarias": [
@@ -12424,6 +12424,16 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TRF01",
+          "title": "Decorrido prazo de UNIÃO FEDERAL em 16/12/2026 23:59."
+        },
+        {
+          "date": "2026-12-16",
+          "header": "TRF01",
+          "title": "Decorrido prazo de VALDEMAR LIBANO DA SILVA em 15/12/2026 23:59."
+        },
+        {
           "date": "2026-11-30",
           "header": "TRF01",
           "title": "Publicado Intimação em 30/11/2026."
@@ -12462,16 +12472,6 @@
           "date": "2026-11-26",
           "header": "TRF01",
           "title": "Expedição de Publicação ao Diário de Justiça Eletrônico Nacional."
-        },
-        {
-          "date": "2026-11-19",
-          "header": "TRF01",
-          "title": "Decorrido prazo de VALDEMAR LIBANO DA SILVA em 18/11/2026 23:59."
-        },
-        {
-          "date": "2026-11-10",
-          "header": "TRF01",
-          "title": "Juntada de Petição intercorrente"
         }
       ],
       "partes_adversarias": [
@@ -15855,6 +15855,26 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-22",
+          "header": "STJ",
+          "title": "Disponibilizado no DJ Eletrônico - DJEN (CNJ)"
+        },
+        {
+          "date": "2026-12-21",
+          "header": "STJ",
+          "title": "Ato ordinatório praticado (VISTA à(s) parte(s) agravada(s) para impugnação do Agravo Interno (AgInt) - PETIÇÃO Nº 1378264/2026. Publicação prevista para 23/12/2026)"
+        },
+        {
+          "date": "2026-12-20",
+          "header": "STJ",
+          "title": "Protocolizada Petição 1378264/2026 (AgInt - AGRAVO INTERNO) em 20/12/2026"
+        },
+        {
+          "date": "2026-12-20",
+          "header": "STJ",
+          "title": "Juntada de Petição de AGRAVO INTERNO nº 1378264/2026"
+        },
+        {
           "date": "2026-12-17",
           "header": "STJ",
           "title": "Publicado DESPACHO / DECISÃO em 17/12/2026"
@@ -15883,26 +15903,6 @@
           "date": "2026-12-15",
           "header": "STJ",
           "title": "Conheço do agravo de VALDIVINO DE OLIVEIRA TERRA para conhecer em parte o recurso especial e negar provimento"
-        },
-        {
-          "date": "2026-10-23",
-          "header": "STJ",
-          "title": "MUNICIPIO DE ARAGOIANIA intimado eletronicamente da(o) Decisões e Vistas em 23/10/2026"
-        },
-        {
-          "date": "2026-10-23",
-          "header": "STJ",
-          "title": "MINISTÉRIO PÚBLICO FEDERAL intimado eletronicamente da(o) Decisões e Vistas em 23/10/2026"
-        },
-        {
-          "date": "2026-10-19",
-          "header": "STJ",
-          "title": "Protocolizada Petição 1114633/2026 (MEMO - MEMORIAL) em 19/10/2026"
-        },
-        {
-          "date": "2026-10-19",
-          "header": "STJ",
-          "title": "Juntada de Petição de MEMORIAL nº 1114633/2026"
         }
       ],
       "partes_adversarias": [
@@ -17761,6 +17761,26 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-15",
+          "header": "TRF01",
+          "title": "Juntada de Certidão"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "TRF01",
+          "title": "Conclusos para despacho"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "TRF01",
+          "title": "Proferido despacho de mero expediente"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "TRF01",
+          "title": "Processo devolvido à Secretaria"
+        },
+        {
           "date": "2026-11-14",
           "header": "TRF01",
           "title": "Juntada de Petição intercorrente (Petição - redesignar perícia - urgente)"
@@ -17789,26 +17809,6 @@
           "date": "2026-10-29",
           "header": "TRF01",
           "title": "Decorrido prazo de UNIÃO FEDERAL em 28/10/2026 23:59."
-        },
-        {
-          "date": "2026-10-27",
-          "header": "TRF01",
-          "title": "Decorrido prazo de PETHERSON ALVES OLIVEIRA em 26/10/2026 23:59."
-        },
-        {
-          "date": "2026-10-27",
-          "header": "TRF01",
-          "title": "Decorrido prazo de MUNICIPIO DE ARAGOIANIA em 26/10/2026 23:59."
-        },
-        {
-          "date": "2026-10-27",
-          "header": "TRF01",
-          "title": "Decorrido prazo de UNIÃO FEDERAL em 26/10/2026 23:59."
-        },
-        {
-          "date": "2026-10-27",
-          "header": "TRF01",
-          "title": "Decorrido prazo de ESTADO DE GOIAS em 26/10/2026 23:59."
         }
       ],
       "partes_adversarias": [
