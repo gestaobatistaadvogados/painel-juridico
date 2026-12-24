@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T13:04:11-03:00",
-    "gerado_em_humano": "23/12/2026 13:04",
+    "gerado_em": "2026-12-24T12:56:50-03:00",
+    "gerado_em_humano": "24/12/2026 12:56",
     "slug_url": "painel-mybroker-office-2026-7409",
     "departamento": "direito_imobiliario"
   },
@@ -1606,6 +1606,16 @@
       "responsible": "MATEUS TRAVASSOS DE AMORIM ARAUJO",
       "movements": [
         {
+          "date": "2026-12-23",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - manifestação da defesa DA DEFESA DA REQUERENTE/ RATIFICAÇÃO DE TERMO DE ACORDO"
+        },
+        {
+          "date": "2026-12-22",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Termo de Acordo Judicial"
+        },
+        {
           "date": "2026-12-11",
           "header": "TJGO",
           "title": "Juntada -> Petição -> Impugnação ao cumprimento de sentença"
@@ -1644,16 +1654,6 @@
           "date": "2026-11-13",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de HABITASEC SECURITIZADORA S.A. (Referente à Mov. - )"
-        },
-        {
-          "date": "2026-11-13",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de HGM SERVICOS ADMINISTRATIVOS LTDA (Referente à Mov. - )"
-        },
-        {
-          "date": "2026-11-13",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de OGIL (Referente à Mov. - )"
         }
       ],
       "partes_adversarias": [

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T12:59:43-03:00",
-    "gerado_em_humano": "23/12/2026 12:59",
+    "gerado_em": "2026-12-24T12:52:34-03:00",
+    "gerado_em_humano": "24/12/2026 12:52",
     "slug_url": "painel-mybroker-araes-2026-hf21",
     "departamento": "direito_imobiliario"
   },
@@ -27,6 +27,11 @@
       "process_date": "2026-02-19",
       "responsible": "FELLIPE LOPES",
       "movements": [
+        {
+          "date": "2026-12-22",
+          "header": "TJMT",
+          "title": "Disponibilizado no DJ Eletrônico em 21/12/2026"
+        },
         {
           "date": "2026-12-18",
           "header": "TJMT",
@@ -71,11 +76,6 @@
           "date": "2026-12-11",
           "header": "TJMT",
           "title": "Juntada de Petição de petição"
-        },
-        {
-          "date": "2026-12-09",
-          "header": "TJMT",
-          "title": "Juntada de certidão de transferência de valores (sisbajud)"
         }
       ],
       "partes_adversarias": [

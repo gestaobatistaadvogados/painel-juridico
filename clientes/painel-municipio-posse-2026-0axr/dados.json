@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T13:28:36-03:00",
-    "gerado_em_humano": "23/12/2026 13:28",
+    "gerado_em": "2026-12-24T13:20:42-03:00",
+    "gerado_em_humano": "24/12/2026 13:20",
     "slug_url": "painel-municipio-posse-2026-0axr",
     "departamento": "direito_publico"
   },
@@ -6163,6 +6163,11 @@
       "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
       "movements": [
         {
+          "date": "2026-12-18",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Instituto Nacional Da Seguridade Social em 14/12/2026 23:59:59 (Referente à Mov. Decisão -> deferimento (23/11/2026 14:27:23))"
+        },
+        {
           "date": "2026-12-10",
           "header": "TJGO",
           "title": "Decorrido Prazo - para Instituto Nacional Da Seguridade Social em 03/12/2026 23:59:59 (Referente à Mov. Decisão -> deferimento (23/11/2026 14:27:23))"
@@ -6206,11 +6211,6 @@
           "date": "2026-11-23",
           "header": "TJGO",
           "title": "Autos Conclusos"
-        },
-        {
-          "date": "2026-11-23",
-          "header": "TJGO",
-          "title": "Decisão -> deferimento"
         }
       ],
       "partes_adversarias": [

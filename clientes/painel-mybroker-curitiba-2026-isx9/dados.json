@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T13:01:38-03:00",
-    "gerado_em_humano": "23/12/2026 13:01",
+    "gerado_em": "2026-12-24T12:54:21-03:00",
+    "gerado_em_humano": "24/12/2026 12:54",
     "slug_url": "painel-mybroker-curitiba-2026-isx9",
     "departamento": "direito_imobiliario"
   },
@@ -27,6 +27,11 @@
       "process_date": "2024-05-23",
       "responsible": "LEONARDO VASCONCELOS",
       "movements": [
+        {
+          "date": "2026-12-23",
+          "header": "TJPR",
+          "title": "DEFERIDO O PEDIDO"
+        },
         {
           "date": "2026-11-27",
           "header": "TJPR",
@@ -71,11 +76,6 @@
           "date": "2026-06-18",
           "header": "TJPR",
           "title": "JUNTADA DE COMPROVANTE Devolução sem Leitura - Referente a CITAÇÃO expedida em 14/05/2026 para LEONARDO VICENTE SCHEWTSCHIK"
-        },
-        {
-          "date": "2026-06-18",
-          "header": "TJPR",
-          "title": "JUNTADA DE ATO ORDINATÓRIO"
         }
       ],
       "partes_adversarias": [

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T13:43:22-03:00",
-    "gerado_em_humano": "23/12/2026 13:43",
+    "gerado_em": "2026-12-24T13:35:06-03:00",
+    "gerado_em_humano": "24/12/2026 13:35",
     "slug_url": "painel-municipio-aragoiania-2026-zcwx",
     "departamento": "direito_publico"
   },
@@ -2530,6 +2530,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-15",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ DECISÃO"
+        },
+        {
           "date": "2026-12-14",
           "header": "TJGO",
           "title": "Juntada -> Petição - Manifestação"
@@ -2573,11 +2578,6 @@
           "date": "2026-09-22",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Municipio De Aragoiania - Polo Passivo (Referente à Mov. Intimação Expedida - 22/09/2026 08:45:48)"
-        },
-        {
-          "date": "2026-09-22",
-          "header": "TJGO",
-          "title": "Habilitação Admitida pela Serventia - Advogado Habilitado: Caio Igor Pureza de Faria Reis - Parte: Municipio De Aragoiania (Polo Passivo)"
         }
       ],
       "partes_adversarias": [
@@ -4784,6 +4784,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Processo Arquivado"
+        },
+        {
           "date": "2026-12-10",
           "header": "TJGO",
           "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Valdivino De Oliveira Terra - Polo Ativo (Referente à Mov. Juntada de Documento - 27/11/2026 16:00:33)"
@@ -4827,11 +4832,6 @@
           "date": "2026-11-13",
           "header": "TJGO",
           "title": "Juntada de Documento - COMP DE ENVIO DO ALVARA JUDICIAL CAIXA ECONOMICA FEDERAL"
-        },
-        {
-          "date": "2026-11-13",
-          "header": "TJGO",
-          "title": "Juntada de Documento - Edital disponível dia 17-11-26 edição 4558"
         }
       ],
       "partes_adversarias": [
@@ -5669,6 +5669,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-22",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Contrarrazões"
+        },
+        {
           "date": "2026-12-16",
           "header": "TJGO",
           "title": "Publicado \"Ato Publicado\" em \"Data da Publicação\". - PUBLICAÇÃO DIÁRIO DEJEN DO DIA 16/12/2026"
@@ -5712,11 +5717,6 @@
           "date": "2026-12-03",
           "header": "TJGO",
           "title": "Intimação Lida - Automaticamente para Procuradoria Da União (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Provimento Monocrático (20/11/2026 18:42:20))"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TJGO",
-          "title": "Juntada -> Petição - MANIFESTAÇÃO DA UNIÃO"
         }
       ],
       "partes_adversarias": [
@@ -15855,6 +15855,21 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-23",
+          "header": "STJ",
+          "title": "Publicado VISTA à(s) parte(s) agravada(s) para impugnação do Agravo Interno (AgInt) em 23/12/2026 Petição Nº 1378264/2026 -"
+        },
+        {
+          "date": "2026-12-23",
+          "header": "STJ",
+          "title": "Disponibilizada intimação eletrônica (Decisões e Vistas) ao(à) MINISTÉRIO PÚBLICO FEDERAL"
+        },
+        {
+          "date": "2026-12-23",
+          "header": "STJ",
+          "title": "Disponibilizada intimação eletrônica (Decisões e Vistas) ao(à) MUNICIPIO DE ARAGOIANIA"
+        },
+        {
           "date": "2026-12-22",
           "header": "STJ",
           "title": "Disponibilizado no DJ Eletrônico - DJEN (CNJ)"
@@ -15888,21 +15903,6 @@
           "date": "2026-12-17",
           "header": "STJ",
           "title": "Disponibilizada intimação eletrônica (Decisões e Vistas) ao(à) MUNICIPIO DE ARAGOIANIA"
-        },
-        {
-          "date": "2026-12-16",
-          "header": "STJ",
-          "title": "Disponibilizado no DJ Eletrônico - DJEN (CNJ)"
-        },
-        {
-          "date": "2026-12-15",
-          "header": "STJ",
-          "title": "Ato ordinatório praticado - Documento encaminhado à publicação - Publicação prevista para 17/12/2026"
-        },
-        {
-          "date": "2026-12-15",
-          "header": "STJ",
-          "title": "Conheço do agravo de VALDIVINO DE OLIVEIRA TERRA para conhecer em parte o recurso especial e negar provimento"
         }
       ],
       "partes_adversarias": [
@@ -18308,6 +18308,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Ato cooperativo - não sujeição à RJ - prescindibilidade de impugnação - OUTROS"
+        },
+        {
           "date": "2026-12-18",
           "header": "TJGO",
           "title": "Certidão Expedida - Ofício encaminhado a 1ª Vara Cível da Comarca de Unaí/MG"
@@ -18351,11 +18356,6 @@
           "date": "2026-12-16",
           "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Sta Techcana Ltda (Referente à Mov. Ato Ordinatório (16/12/2026 15:34:26))"
-        },
-        {
-          "date": "2026-12-16",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Sta Maquinas Ltda (Referente à Mov. Ato Ordinatório (16/12/2026 15:34:26))"
         }
       ],
       "partes_adversarias": [

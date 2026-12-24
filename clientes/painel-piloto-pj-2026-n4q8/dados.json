@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T12:42:16-03:00",
-    "gerado_em_humano": "23/12/2026 12:42",
+    "gerado_em": "2026-12-24T12:35:27-03:00",
+    "gerado_em_humano": "24/12/2026 12:35",
     "slug_url": "painel-piloto-pj-2026-n4q8",
     "departamento": "direito_privado"
   },
@@ -11828,6 +11828,11 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-21",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - Pedido de Expedição de Alvará"
+        },
+        {
           "date": "2026-12-18",
           "header": "TJGO",
           "title": "Certidão Expedida - PROMOVER ANDAMENTO FEITO (suspensão) - UPJ"
@@ -11871,11 +11876,6 @@
           "date": "2026-09-30",
           "header": "TJGO",
           "title": "Certidão Expedida - PENHORA ONLINE - CENTRAL SISBAJUD"
-        },
-        {
-          "date": "2026-09-29",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Hospfar Indústria E Comércio De Produtos Hospitalares S/a. (Referente à Mov. Certidão Expedida - 18/09/2026 14:17:28)"
         }
       ],
       "partes_adversarias": [
@@ -14138,6 +14138,11 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-23",
+          "header": "TRT18",
+          "title": "Remetidos os autos para Contadoria para elaborar cálculos"
+        },
+        {
           "date": "2026-11-26",
           "header": "TRT18",
           "title": "Decorrido o prazo de GLAUBER ALVES FELISBINO em 25/11/2026"
@@ -14181,11 +14186,6 @@
           "date": "2026-11-05",
           "header": "TRT18",
           "title": "Publicado(a) o(a) intimação em 04/11/2026"
-        },
-        {
-          "date": "2026-11-05",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 03/11/2026"
         }
       ],
       "partes_adversarias": [
@@ -18736,6 +18736,21 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-22",
+          "header": "TJGO",
+          "title": "Decisão -> deferimento"
+        },
+        {
+          "date": "2026-12-22",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Buritis Fomento Mercantil Ltda (Referente à Mov. Decisão -> deferimento (CNJ:12444) - )"
+        },
+        {
+          "date": "2026-12-22",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Buritis Fomento Mercantil Ltda (Referente à Mov. Decisão -> deferimento (22/12/2026 22:45:10))"
+        },
+        {
           "date": "2026-12-14",
           "header": "TJGO",
           "title": "Autos Conclusos - P/ DESPACHO"
@@ -18769,21 +18784,6 @@
           "date": "2026-11-27",
           "header": "TJGO",
           "title": "Juntada -> Petição - MANIFESTAÇÃO"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TJGO",
-          "title": "Intimação Não Efetivada - (Referente à Mov. Juntada de Documento (18/11/2026 15:40:35)) (Polo Passivo)"
-        },
-        {
-          "date": "2026-11-26",
-          "header": "TJGO",
-          "title": "Mandado Expedido - Para Goiânia - Central de Mandados (Mandado nº 9943745 / Para: Urano Ribeiro Guimaraes)"
-        },
-        {
-          "date": "2026-11-26",
-          "header": "TJGO",
-          "title": "Juntada -> Petição -> Impugnação"
         }
       ],
       "partes_adversarias": [
@@ -20346,6 +20346,26 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-14",
+          "header": "TJGO",
+          "title": "Juntada de Documento - Devolução Central SISBAJUD - Penhora parcial com transferência"
+        },
+        {
+          "date": "2026-12-14",
+          "header": "TJGO",
+          "title": "Certidão Expedida - INTIMAÇÃO DO RÉU PARA MANIFESTAÇÃO DA PENHORA"
+        },
+        {
+          "date": "2026-12-14",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Hospital Amparo Ltda (Referente à Mov. Certidão Expedida (CNJ:60) - )"
+        },
+        {
+          "date": "2026-12-14",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Hospital Amparo Ltda (Referente à Mov. Certidão Expedida (14/12/2026 16:44:02))"
+        },
+        {
           "date": "2026-11-05",
           "header": "TJGO",
           "title": "Juntada -> Petição"
@@ -20374,26 +20394,6 @@
           "date": "2026-11-05",
           "header": "TJGO",
           "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Hospital Amparo Ltda (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Não-Acolhimento de Embargos de Declaração (05/11/2026 20:12:35))"
-        },
-        {
-          "date": "2026-11-04",
-          "header": "TJGO",
-          "title": "Autos Conclusos - P/ DECISÃO"
-        },
-        {
-          "date": "2026-11-03",
-          "header": "TJGO",
-          "title": "Juntada -> Petição"
-        },
-        {
-          "date": "2026-10-22",
-          "header": "TJGO",
-          "title": "Juntada -> Petição -> Embargos de declaração"
-        },
-        {
-          "date": "2026-10-22",
-          "header": "TJGO",
-          "title": "Certidão Expedida - Embargos de declaração tempestivos - Apresentar contrarrazões"
         }
       ],
       "partes_adversarias": [
@@ -21798,6 +21798,41 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Ato Ordinatório"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Autos Conclusos - P/ SENTENÇA"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Julgamento -> Sem Resolução de Mérito -> Extinção -> Incompetência territorial - Extinto por incompetência territorial: rés e serviços em Goiânia (art. 51, III)"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Law Servicos Medicos Ltda (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Incompetência territorial (CNJ:11378) - )"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Servico De Anestesiologia Amparo Ltda (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Incompetência territorial (CNJ:11378) - )"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Law Servicos Medicos Ltda (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Incompetência territorial (17/12/2026 18:00:24))"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Servico De Anestesiologia Amparo Ltda (Referente à Mov. Julgamento -> Sem Resolução de Mérito -> Extinção -> Incompetência territorial (17/12/2026 18:00:24))"
+        },
+        {
           "date": "2026-12-07",
           "header": "TJGO",
           "title": "Juntada -> Petição -> Impugnação"
@@ -21811,41 +21846,6 @@
           "date": "2026-12-03",
           "header": "TJGO",
           "title": "Decorrido Prazo - para Servico De Anestesiologia Amparo Ltda em 05/11/2026 23:59:59 (Referente à Mov. Audiência de Conciliação Cejusc (07/10/2026 14:34:34))"
-        },
-        {
-          "date": "2026-12-03",
-          "header": "TJGO",
-          "title": "Certidão Expedida - Intimação da Parte Autora"
-        },
-        {
-          "date": "2026-12-03",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Law Servicos Medicos Ltda (Referente à Mov. Certidão Expedida (CNJ:60) - )"
-        },
-        {
-          "date": "2026-12-03",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Law Servicos Medicos Ltda (Referente à Mov. Certidão Expedida (03/12/2026 16:41:04))"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TJGO",
-          "title": "Juntada -> Petição - Juntada de Carta de Preposto e Contrato Social"
-        },
-        {
-          "date": "2026-12-02",
-          "header": "TJGO",
-          "title": "Juntada -> Petição -> Impugnação"
-        },
-        {
-          "date": "2026-12-01",
-          "header": "TJGO",
-          "title": "Juntada -> Petição -> Contestação"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TJGO",
-          "title": "Audiência de Conciliação Cejusc - Realizada sem Acordo - 26/11/2026 15:30"
         }
       ],
       "partes_adversarias": [
@@ -22337,6 +22337,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TJGO",
+          "title": "Juntada -> Petição -> Impugnação - Impugnação a contestação"
+        },
+        {
           "date": "2026-11-30",
           "header": "TJGO",
           "title": "Habilitação Admitida pela Serventia - Advogado Habilitado: LEONARDO DE OLIVEIRA PEREIRA BATISTA - Parte: Hospital Amparo Ltda (Polo Passivo)"
@@ -22380,11 +22385,6 @@
           "date": "2026-11-10",
           "header": "TJGO",
           "title": "Autos Conclusos - P/ DECISÃO"
-        },
-        {
-          "date": "2026-11-10",
-          "header": "TJGO",
-          "title": "Decisão -> Outras Decisões - Recebe a inicial e determina a citação e intimação das partes."
         }
       ],
       "partes_adversarias": [
@@ -24073,6 +24073,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-22",
+          "header": "TRT18",
+          "title": "Juntada a petição de Apresentação de Quesitos"
+        },
+        {
           "date": "2026-12-18",
           "header": "TRT18",
           "title": "Decorrido o prazo de CRISLEY PIRES MENDANHA TAVARES em 17/12/2026"
@@ -24116,11 +24121,6 @@
           "date": "2026-12-11",
           "header": "TRT18",
           "title": "Expedido(a) intimação a(o) FLAVIA DUARTE SETUBAL NUNES DE CARVALHO"
-        },
-        {
-          "date": "2026-12-11",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) ALIPIO NUNES"
         }
       ],
       "partes_adversarias": [

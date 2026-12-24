@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T13:20:13-03:00",
-    "gerado_em_humano": "23/12/2026 13:20",
+    "gerado_em": "2026-12-24T13:12:29-03:00",
+    "gerado_em_humano": "24/12/2026 13:12",
     "slug_url": "painel-municipio-indiara-2026-4azl",
     "departamento": "direito_publico"
   },
@@ -2348,6 +2348,11 @@
       "responsible": "LEONEL NASCIMENTO CARVALHO JUNIOR",
       "movements": [
         {
+          "date": "2026-12-18",
+          "header": "TJGO",
+          "title": "Decorrido Prazo - para Andreia De Faria Durao em 17/12/2026 23:59:59 (Referente à Mov. Alvará Expedido (19/11/2026 13:56:59))"
+        },
+        {
           "date": "2026-12-04",
           "header": "TJGO",
           "title": "Alvará Cumprido - Caixa Econômica Federal - 202513102026 (Referente à Mov. Juntada -> Petição)"
@@ -2391,11 +2396,6 @@
           "date": "2026-11-19",
           "header": "TJGO",
           "title": "Alvará Expedido"
-        },
-        {
-          "date": "2026-11-19",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Andreia De Faria Durao - Polo Ativo (Referente à Mov. Alvará Expedido - 19/11/2026 13:56:59)"
         }
       ],
       "partes_adversarias": [
@@ -12893,15 +12893,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 14,
+    "total": 12,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 13,
+      "Acompanhamento": 11,
       "Diligências": 1,
       "Outras": 0
     },
-    "ultima_data": "2026-10-27"
+    "ultima_data": "2026-10-23"
   }
 }
