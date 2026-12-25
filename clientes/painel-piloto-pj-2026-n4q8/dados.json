@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-24T12:35:27-03:00",
-    "gerado_em_humano": "24/12/2026 12:35",
+    "gerado_em": "2026-12-25T12:40:43-03:00",
+    "gerado_em_humano": "25/12/2026 12:40",
     "slug_url": "painel-piloto-pj-2026-n4q8",
     "departamento": "direito_privado"
   },
@@ -18038,6 +18038,16 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-24",
+          "header": "TJGO",
+          "title": "Intimação Lida - Para (Polo Passivo) Hospital Amparo Ltda (Referente à Mov. Juntada -> Petição -> Diligencia Requerida (15/12/2026 11:59:26))"
+        },
+        {
+          "date": "2026-12-24",
+          "header": "TJGO",
+          "title": "Intimação Lida - Para (Polo Passivo) Nivaldo Dias Romao (Referente à Mov. Juntada -> Petição -> Diligencia Requerida (15/12/2026 11:59:26))"
+        },
+        {
           "date": "2026-12-18",
           "header": "TJGO",
           "title": "Intimação Expedida - Para (Polo Passivo) Nivaldo Dias Romao - Código de Rastreamento Correios: YH505085620BR idPendenciaCorreios109187605432015873964755817idPendenciaCorreios"
@@ -18076,16 +18086,6 @@
           "date": "2026-12-03",
           "header": "TJGO",
           "title": "Juntada -> Petição - Chamar o feito à ordem. CADASTRAR ADVOGADOS DOS EXECUTADOS."
-        },
-        {
-          "date": "2026-11-26",
-          "header": "TJGO",
-          "title": "Decisão -> Outras Decisões"
-        },
-        {
-          "date": "2026-11-26",
-          "header": "TJGO",
-          "title": "Decisão -> Concessão -> Gratuidade da Justiça"
         }
       ],
       "partes_adversarias": [
@@ -24778,6 +24778,26 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-24",
+          "header": "TRT18",
+          "title": "Juntada a petição de Solicitação de Habilitação"
+        },
+        {
+          "date": "2026-12-24",
+          "header": "TRT18",
+          "title": "Juntada a petição de Solicitação de Habilitação"
+        },
+        {
+          "date": "2026-12-24",
+          "header": "TRT18",
+          "title": "Juntada a petição de Solicitação de Habilitação"
+        },
+        {
+          "date": "2026-12-23",
+          "header": "TRT18",
+          "title": "Juntada a petição de Solicitação de Habilitação"
+        },
+        {
           "date": "2026-12-08",
           "header": "TRT18",
           "title": "Devolvido o mandado pelo Oficial de Justiça (cumprido com finalidade atingida)"
@@ -24806,26 +24826,6 @@
           "date": "2026-11-30",
           "header": "TRT18",
           "title": "Publicado(a) o(a) intimação em 01/12/2026"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TRT18",
-          "title": "Expedido(a) intimação a(o) JULIANA BERNARDO DA SILVA FERREIRA"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TRT18",
-          "title": "Expedido(a) notificação a(o) GRUPO RICARO LTDA"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TRT18",
-          "title": "Expedido(a) notificação a(o) HOSPITAL AMPARO LTDA"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TRT18",
-          "title": "Expedido(a) notificação a(o) CLINICA INFANTIL DE CAMPINAS LTDA"
         }
       ],
       "partes_adversarias": [

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-24T13:35:06-03:00",
-    "gerado_em_humano": "24/12/2026 13:35",
+    "gerado_em": "2026-12-25T13:40:28-03:00",
+    "gerado_em_humano": "25/12/2026 13:40",
     "slug_url": "painel-municipio-aragoiania-2026-zcwx",
     "departamento": "direito_publico"
   },
@@ -15099,6 +15099,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-22",
+          "header": "TJGO",
+          "title": "Mandado Cumprido - Para Município De Aragoiânia (Mandado nº 9900785 / Referente à Mov. Despacho -> Mero Expediente (23/11/2026 14:55:51))"
+        },
+        {
           "date": "2026-12-03",
           "header": "TJGO",
           "title": "Intimação Lida - Automaticamente para (Polo Passivo)Município De Aragoiânia (Referente à Mov. Despacho -> Mero Expediente (23/11/2026 14:55:51))"
@@ -15142,11 +15147,6 @@
           "date": "2026-10-02",
           "header": "TJGO",
           "title": "Juntada -> Petição - MPGO: Requer esclarecimentos."
-        },
-        {
-          "date": "2026-10-02",
-          "header": "TJGO",
-          "title": "Certidão Expedida - Ref. ao evento 82"
         }
       ],
       "partes_adversarias": [

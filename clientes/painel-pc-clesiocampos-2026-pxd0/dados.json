@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-24T13:40:02-03:00",
-    "gerado_em_humano": "24/12/2026 13:40",
+    "gerado_em": "2026-12-25T13:45:25-03:00",
+    "gerado_em_humano": "25/12/2026 13:45",
     "slug_url": "painel-pc-clesiocampos-2026-pxd0",
     "departamento": "direito_criminal"
   },
@@ -27,6 +27,11 @@
       "process_date": null,
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
       "movements": [
+        {
+          "date": "2026-12-19",
+          "header": "TJGO",
+          "title": "Mandado Não Cumprido - Para Divino Osório Vieira (Mandado nº 10105682 / Referente à Mov. Despacho -> Mero Expediente (10/11/2026 16:11:45))"
+        },
         {
           "date": "2026-12-18",
           "header": "TJGO",
@@ -71,11 +76,6 @@
           "date": "2026-12-15",
           "header": "TJGO",
           "title": "Certidão Expedida - Intimação (AIJ 26/02/2027) Testemunha - Vagner Carvalho Santos"
-        },
-        {
-          "date": "2026-12-15",
-          "header": "TJGO",
-          "title": "Certidão Expedida - Intimação não realizada (AIJ 26/02/2027) Testemunha - Divino Osório Vieira"
         }
       ],
       "partes_adversarias": [
