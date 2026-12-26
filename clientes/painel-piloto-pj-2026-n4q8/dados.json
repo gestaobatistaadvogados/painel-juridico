@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-25T12:40:43-03:00",
-    "gerado_em_humano": "25/12/2026 12:40",
+    "gerado_em": "2026-12-26T11:54:39-03:00",
+    "gerado_em_humano": "26/12/2026 11:54",
     "slug_url": "painel-piloto-pj-2026-n4q8",
     "departamento": "direito_privado"
   },
@@ -24778,6 +24778,16 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-25",
+          "header": "TRT18",
+          "title": "Juntada a petição de Solicitação de Habilitação"
+        },
+        {
+          "date": "2026-12-25",
+          "header": "TRT18",
+          "title": "Juntada a petição de Manifestação"
+        },
+        {
           "date": "2026-12-24",
           "header": "TRT18",
           "title": "Juntada a petição de Solicitação de Habilitação"
@@ -24816,16 +24826,6 @@
           "date": "2026-12-03",
           "header": "TRT18",
           "title": "Expedido(a) mandado  a(o) CLINICA INFANTIL DE CAMPINAS LTDA"
-        },
-        {
-          "date": "2026-11-30",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 30/11/2026"
-        },
-        {
-          "date": "2026-11-30",
-          "header": "TRT18",
-          "title": "Publicado(a) o(a) intimação em 01/12/2026"
         }
       ],
       "partes_adversarias": [
