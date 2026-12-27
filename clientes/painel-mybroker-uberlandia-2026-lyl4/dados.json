@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-26T12:12:09-03:00",
-    "gerado_em_humano": "26/12/2026 12:12",
+    "gerado_em": "2026-12-27T12:33:06-03:00",
+    "gerado_em_humano": "27/12/2026 12:33",
     "slug_url": "painel-mybroker-uberlandia-2026-lyl4",
     "departamento": "direito_imobiliario"
   },
@@ -713,6 +713,11 @@
       "responsible": "GABRIEL MACIEL ARAÚJO SOUZA",
       "movements": [
         {
+          "date": "2026-12-10",
+          "header": "TJMG",
+          "title": "Expedição de Carta pelo Correio - 1 carta"
+        },
+        {
           "date": "2026-11-26",
           "header": "TJMG",
           "title": "PETIÇÃO PROTOCOLADA JUNTADA - Refer. aos Eventos: 71 e 72"
@@ -756,11 +761,6 @@
           "date": "2026-10-26",
           "header": "TJMG",
           "title": "Disponibilizado no DJEN - no dia 26/10/2026 - Refer. aos Eventos: 65, 66"
-        },
-        {
-          "date": "2026-10-26",
-          "header": "TJMG",
-          "title": "PETIÇÃO PROTOCOLADA JUNTADA - Refer. aos Eventos: 57 e 58"
         }
       ],
       "partes_adversarias": [
@@ -898,15 +898,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 5,
+    "total": 4,
     "categorias": {
-      "Peças": 3,
+      "Peças": 2,
       "Audiências": 0,
       "Comunicações": 0,
       "Acompanhamento": 2,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-10-28"
+    "ultima_data": "2026-10-21"
   }
 }
