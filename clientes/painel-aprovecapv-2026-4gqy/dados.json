@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-27T12:28:30-03:00",
-    "gerado_em_humano": "27/12/2026 12:28",
+    "gerado_em": "2026-12-28T15:52:34-03:00",
+    "gerado_em_humano": "28/12/2026 15:52",
     "slug_url": "painel-aprovecapv-2026-4gqy",
     "departamento": "direito_privado"
   },
@@ -7821,6 +7821,16 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-17",
+          "header": "TJSC",
+          "title": "PETIÇÃO - Refer. ao Evento: 68"
+        },
+        {
+          "date": "2026-12-17",
+          "header": "TJSC",
+          "title": "PETIÇÃO - Refer. aos Eventos: 71, 70, 75 e 74"
+        },
+        {
           "date": "2026-12-10",
           "header": "TJSC",
           "title": "Ato ordinatório praticado"
@@ -7859,16 +7869,6 @@
           "date": "2026-12-03",
           "header": "TJSC",
           "title": "PETIÇÃO"
-        },
-        {
-          "date": "2026-12-03",
-          "header": "TJSC",
-          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 67(EXECUTADO - GIOVANNI CANDIDO IZIDORIO REIS) Prazo: 15 dias Status:AGUARD. ABERTURA"
-        },
-        {
-          "date": "2026-12-03",
-          "header": "TJSC",
-          "title": "Expedida/certificada a intimação eletrônicaRefer. ao Evento 67(EXECUTADO - MARIA APARECIDA IZIDORIA REIS) Prazo: 15 dias Status:AGUARD. ABERTURA"
         }
       ],
       "partes_adversarias": [
