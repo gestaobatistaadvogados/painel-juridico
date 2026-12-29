@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T16:44:07-03:00",
-    "gerado_em_humano": "28/12/2026 16:44",
+    "gerado_em": "2026-12-29T14:32:52-03:00",
+    "gerado_em_humano": "29/12/2026 14:32",
     "slug_url": "painel-pc-alanaluisa-2026-b2ih",
     "departamento": "direito_criminal"
   },
@@ -132,15 +132,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 0,
+    "total": 1,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 0,
+      "Acompanhamento": 1,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": null
+    "ultima_data": "2026-10-27"
   }
 }

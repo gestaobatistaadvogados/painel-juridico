@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T16:40:08-03:00",
-    "gerado_em_humano": "28/12/2026 16:40",
+    "gerado_em": "2026-12-29T14:28:45-03:00",
+    "gerado_em_humano": "29/12/2026 14:28",
     "slug_url": "painel-municipio-aragoiania-2026-zcwx",
     "departamento": "direito_publico"
   },
@@ -14177,6 +14177,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-29",
+          "header": "TJGO",
+          "title": "Intimação Não Efetivada - (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Pronúncia de Decadência ou Prescrição (03/09/2026 15:28:07)) (Polo Passivo)"
+        },
+        {
           "date": "2026-09-14",
           "header": "TJGO",
           "title": "Intimação Lida - Automaticamente para (Polo Ativo)Município De Aragoiânia (Referente à Mov. Julgamento -> Com Resolução do Mérito -> Pronúncia de Decadência ou Prescrição (03/09/2026 15:28:07))"
@@ -14220,11 +14225,6 @@
           "date": "2026-07-29",
           "header": "TJGO",
           "title": "Intimação Expedida - On-line para Adv(s). de Município De Aragoiânia - Polo Ativo (Referente à Mov. Intimação Expedida - 29/07/2026 08:07:20)"
-        },
-        {
-          "date": "2026-07-20",
-          "header": "TJGO",
-          "title": "Término da Suspensão do Processo"
         }
       ],
       "partes_adversarias": [

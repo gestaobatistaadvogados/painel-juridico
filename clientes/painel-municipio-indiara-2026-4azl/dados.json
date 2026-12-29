@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T16:17:25-03:00",
-    "gerado_em_humano": "28/12/2026 16:17",
+    "gerado_em": "2026-12-29T14:04:55-03:00",
+    "gerado_em_humano": "29/12/2026 14:04",
     "slug_url": "painel-municipio-indiara-2026-4azl",
     "departamento": "direito_publico"
   },
@@ -12893,15 +12893,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 12,
+    "total": 1,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 11,
+      "Acompanhamento": 0,
       "Diligências": 1,
       "Outras": 0
     },
-    "ultima_data": "2026-10-23"
+    "ultima_data": "2026-10-22"
   }
 }

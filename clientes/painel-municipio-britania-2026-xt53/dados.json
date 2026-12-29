@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T16:20:16-03:00",
-    "gerado_em_humano": "28/12/2026 16:20",
+    "gerado_em": "2026-12-29T14:07:56-03:00",
+    "gerado_em_humano": "29/12/2026 14:07",
     "slug_url": "painel-municipio-britania-2026-xt53",
     "departamento": "direito_publico"
   },
@@ -2540,6 +2540,11 @@
       "responsible": "MYREYA ALVES DOS SANTOS",
       "movements": [
         {
+          "date": "2026-12-27",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
+        {
           "date": "2026-12-17",
           "header": "TJGO",
           "title": "Despacho -> Mero Expediente"
@@ -2583,11 +2588,6 @@
           "date": "2026-12-14",
           "header": "TJGO",
           "title": "Juntada de documento - Decisão do STJ/STF - Manutenção do Acórdão - Juntada de Decisão do STJ/STF - Remessa Serventia de Origem"
-        },
-        {
-          "date": "2026-12-14",
-          "header": "TJGO",
-          "title": "Término da Suspensão do Processo"
         }
       ],
       "partes_adversarias": [
@@ -3461,15 +3461,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 1,
+    "total": 0,
     "categorias": {
       "Peças": 0,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 1,
+      "Acompanhamento": 0,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-10-20"
+    "ultima_data": null
   }
 }

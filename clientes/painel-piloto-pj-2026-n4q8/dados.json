@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T15:40:04-03:00",
-    "gerado_em_humano": "28/12/2026 15:40",
+    "gerado_em": "2026-12-29T13:26:03-03:00",
+    "gerado_em_humano": "29/12/2026 13:26",
     "slug_url": "painel-piloto-pj-2026-n4q8",
     "departamento": "direito_privado"
   },
@@ -7569,6 +7569,36 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Encerrada a conclusão"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Conclusos os autos para despacho (genérica) a ALCIANE MARGARIDA DE CARVALHO"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Proferido despacho de mero expediente"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Despacho"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Expedido(a) intimação a(o) EMERSON VINICIUS PEREIRA DA SILVA"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
+        },
+        {
           "date": "2026-12-04",
           "header": "TRT18",
           "title": "Conclusos os autos para despacho (genérica) a ALCIANE MARGARIDA DE CARVALHO"
@@ -7587,36 +7617,6 @@
           "date": "2026-11-27",
           "header": "TRT18",
           "title": "Conclusos os autos para despacho (genérica) a ALCIANE MARGARIDA DE CARVALHO"
-        },
-        {
-          "date": "2026-11-26",
-          "header": "TRT18",
-          "title": "Juntada a petição de Apresentação de Cálculos"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TRT18",
-          "title": "Publicado(a) o(a) intimação em 18/11/2026"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 17/11/2026"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TRT18",
-          "title": "Publicado(a) o(a) intimação em 18/11/2026"
-        },
-        {
-          "date": "2026-11-17",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 17/11/2026"
-        },
-        {
-          "date": "2026-11-16",
-          "header": "TRT18",
-          "title": "Despacho"
         }
       ],
       "partes_adversarias": [
@@ -11061,6 +11061,26 @@
       "responsible": "FELLIPE LOPES",
       "movements": [
         {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Decisão"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Homologada a liquidação"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
+        },
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Expedido(a) intimação a(o) MUCIO HENRIQUE MOREIRA"
+        },
+        {
           "date": "2026-11-23",
           "header": "TRT18",
           "title": "Transitado em julgado em 19/11/2026"
@@ -11089,26 +11109,6 @@
           "date": "2026-11-04",
           "header": "TRT18",
           "title": "Publicado(a) o(a) intimação em 05/11/2026"
-        },
-        {
-          "date": "2026-11-04",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 04/11/2026"
-        },
-        {
-          "date": "2026-11-04",
-          "header": "TRT18",
-          "title": "Publicado(a) o(a) intimação em 05/11/2026"
-        },
-        {
-          "date": "2026-11-04",
-          "header": "TRT18",
-          "title": "Disponibilizado\n(a) o(a) intimação no Diário da Justiça Eletrônico do dia 04/11/2026"
-        },
-        {
-          "date": "2026-11-03",
-          "header": "TRT18",
-          "title": "Julgado(s) procedente(s) em parte o(s) pedido(s) (Ação Trabalhista - Rito Ordinário (985) / \n ) de MUCIO HENRIQUE MOREIRA"
         }
       ],
       "partes_adversarias": [
@@ -26505,6 +26505,11 @@
       "responsible": "LUCAS MARINHO DA SILVA",
       "movements": [
         {
+          "date": "2026-12-28",
+          "header": "TJGO",
+          "title": "Juntada -> Petição - PETIÇÃO"
+        },
+        {
           "date": "2026-12-01",
           "header": "TJGO",
           "title": "Despacho -> Mero Expediente"
@@ -26548,11 +26553,6 @@
           "date": "2026-11-27",
           "header": "TJGO",
           "title": "Processo Distribuído - (Normal)Goiânia - 3ª UPJ Varas Cíveis: 6ª, 7ª, 8ª, 9ª, 10ª e 11ª - Distribuído para: Eduardo Alvares de Oliveira"
-        },
-        {
-          "date": "2026-11-27",
-          "header": "TJGO",
-          "title": "Autos Conclusos"
         }
       ],
       "partes_adversarias": [
@@ -26921,6 +26921,125 @@
         },
         {
           "name": "TARINA MOREIRA CESAR DA FONSECA"
+        }
+      ],
+      "fase_grupo": "conhecimento",
+      "tribunal": "TRT18"
+    },
+    {
+      "id": 20518699,
+      "process_number": "0000802-37.2023.5.10.0018",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "RECURSO PROTOCOLADO/INICIADO",
+      "step": "RECURSAL",
+      "type": "RECLAMAÇÃO TRABALHISTA",
+      "group": "PRIVADO",
+      "status_closure": null,
+      "created_at": "2026-12-29 11:29:28",
+      "process_date": "2026-12-29",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-12-25",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) HOSPITAL E MATERNIDADE SANTA LUZIA"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Proferido despacho de mero expediente"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Despacho"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) HOSPITAL SANTA LUCIA LTDA"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) HOSPITAL AMPARO LTDA"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) CAROLINE DA CUNHA DINIZ"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) RODRIGO CARVALHO COUTINHO GUEDES"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) BANCO SANTANDER (BRASIL) S.A."
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) RODRIGO CARVALHO COUTINHO GUEDES"
+        },
+        {
+          "date": "2026-12-19",
+          "header": "TRT10",
+          "title": "Expedido(a) intimação a(o) BANCO SANTANDER (BRASIL) S.A."
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "BANCO SANTANDER (BRASIL) S.A."
+        },
+        {
+          "name": "RODRIGO CARVALHO COUTINHO GUEDES"
+        }
+      ],
+      "fase_grupo": "recursal",
+      "tribunal": "TRT10"
+    },
+    {
+      "id": 20518789,
+      "process_number": "0002388-36.2026.5.18.0001",
+      "protocol_number": null,
+      "folder": null,
+      "stage": "AÇÃO PROTOCOLADA/INICIADA",
+      "step": "JUDICIAL",
+      "type": "RECLAMAÇÃO TRABALHISTA",
+      "group": "PRIVADO",
+      "status_closure": null,
+      "created_at": "2026-12-29 11:36:38",
+      "process_date": "2026-12-29",
+      "responsible": "LUCAS MARINHO DA SILVA",
+      "movements": [
+        {
+          "date": "2026-12-28",
+          "header": "TRT18",
+          "title": "Expedido(a) notificação a(o) HOSPITAL AMPARO LTDA"
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TRT18",
+          "title": "Distribuído por sorteio"
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TRT18",
+          "title": "Audiência inicial (rito sumaríssimo) por videoconferência designada (23/02/2027 10:20 SALA 01 - CEJUSC - AUD INICIAL - GRUPO 1 - 1ª VARA DO TRABALHO DE GOIÂNIA)"
+        },
+        {
+          "date": "2026-12-18",
+          "header": "TRT18",
+          "title": "Juntada a petição de Manifestação"
+        }
+      ],
+      "partes_adversarias": [
+        {
+          "name": "SILVAINE DE SOUZA ROSA"
         }
       ],
       "fase_grupo": "conhecimento",

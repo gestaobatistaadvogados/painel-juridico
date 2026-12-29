@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T15:57:15-03:00",
-    "gerado_em_humano": "28/12/2026 15:57",
+    "gerado_em": "2026-12-29T13:43:50-03:00",
+    "gerado_em_humano": "29/12/2026 13:43",
     "slug_url": "painel-mybroker-uberlandia-2026-lyl4",
     "departamento": "direito_imobiliario"
   },
@@ -898,15 +898,15 @@
     }
   ],
   "atividade_90d": {
-    "total": 3,
+    "total": 5,
     "categorias": {
-      "Peças": 1,
+      "Peças": 2,
       "Audiências": 0,
       "Comunicações": 0,
-      "Acompanhamento": 2,
+      "Acompanhamento": 3,
       "Diligências": 0,
       "Outras": 0
     },
-    "ultima_data": "2026-10-21"
+    "ultima_data": "2026-10-28"
   }
 }
