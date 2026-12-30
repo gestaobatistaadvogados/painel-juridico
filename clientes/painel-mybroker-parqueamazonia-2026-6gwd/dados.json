@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-29T13:44:57-03:00",
-    "gerado_em_humano": "29/12/2026 13:44",
+    "gerado_em": "2026-12-30T13:26:15-03:00",
+    "gerado_em_humano": "30/12/2026 13:26",
     "slug_url": "painel-mybroker-parqueamazonia-2026-6gwd",
     "departamento": "direito_imobiliario"
   },
@@ -313,6 +313,21 @@
       "responsible": "MATEUS TRAVASSOS DE AMORIM ARAUJO",
       "movements": [
         {
+          "date": "2026-12-29",
+          "header": "TJGO",
+          "title": "Decisão -> Deferimento em Parte"
+        },
+        {
+          "date": "2026-12-29",
+          "header": "TJGO",
+          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Lv Gestão Imobiliária (Referente à Mov. Decisão -> Deferimento em Parte (CNJ:15086) - )"
+        },
+        {
+          "date": "2026-12-29",
+          "header": "TJGO",
+          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Lv Gestão Imobiliária (Referente à Mov. Decisão -> Deferimento em Parte (29/12/2026 00:53:26))"
+        },
+        {
           "date": "2026-12-09",
           "header": "TJGO",
           "title": "Autos Conclusos - P/ DECISÃO"
@@ -346,21 +361,6 @@
           "date": "2026-11-12",
           "header": "TJGO",
           "title": "Ato Ordinatório - Parte autora dar andamento ao feito sob pena de suspensão/arquivamento"
-        },
-        {
-          "date": "2026-11-12",
-          "header": "TJGO",
-          "title": "Intimação Expedida - Aguardando processamento de envio para o DJEN - Adv(s). de Lv Gestão Imobiliária - Polo Ativo (Referente à Mov. Ato Ordinatório (CNJ:11383) - )"
-        },
-        {
-          "date": "2026-11-12",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Lv Gestão Imobiliária (Referente à Mov. Ato Ordinatório (12/11/2026 14:01:05))"
-        },
-        {
-          "date": "2026-10-30",
-          "header": "TJGO",
-          "title": "Intimação Efetivada - Disponibilizada no primeiro e publicada no segundo dia útil (Lei 11.419/2006, art. 4º, §§ 3º e 4º) - Adv(s). de Lv Gestão Imobiliária (Referente à Mov. Juntada de Documento (28/10/2026 15:52:07))"
         }
       ],
       "partes_adversarias": [

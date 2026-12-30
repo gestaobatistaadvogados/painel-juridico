@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-29T13:39:00-03:00",
-    "gerado_em_humano": "29/12/2026 13:39",
+    "gerado_em": "2026-12-30T13:20:36-03:00",
+    "gerado_em_humano": "30/12/2026 13:20",
     "slug_url": "painel-aprovecapv-2026-4gqy",
     "departamento": "direito_privado"
   },
@@ -5029,6 +5029,31 @@
       "responsible": "LEONARDO DE OLIVEIRA PEREIRA BATISTA",
       "movements": [
         {
+          "date": "2026-12-15",
+          "header": "TJBA",
+          "title": "Disponibilizado no DJ Eletrônico em 14/12/2026"
+        },
+        {
+          "date": "2026-12-15",
+          "header": "TJBA",
+          "title": "Publicado Despacho em 15/12/2026."
+        },
+        {
+          "date": "2026-12-12",
+          "header": "TJBA",
+          "title": "Juntada de Petição de petição"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "TJBA",
+          "title": "Expedida/certificada a comunicação eletrônica"
+        },
+        {
+          "date": "2026-12-11",
+          "header": "TJBA",
+          "title": "Expedição de despacho."
+        },
+        {
           "date": "2026-10-19",
           "header": "TJBA",
           "title": "Proferido despacho de mero expediente"
@@ -5052,31 +5077,6 @@
           "date": "2026-05-12",
           "header": "TJBA",
           "title": "Decorrido prazo de GILSON GUEDES LIMA em 11/05/2026 23:59."
-        },
-        {
-          "date": "2026-03-30",
-          "header": "TJBA",
-          "title": "Juntada de Petição de petição"
-        },
-        {
-          "date": "2026-03-16",
-          "header": "TJBA",
-          "title": "Publicado Intimação em 16/03/2026."
-        },
-        {
-          "date": "2026-03-14",
-          "header": "TJBA",
-          "title": "Disponibilizado no DJ Eletrônico em #{{data}"
-        },
-        {
-          "date": "2026-03-12",
-          "header": "TJBA",
-          "title": "Expedida/certificada a comunicação eletrônica"
-        },
-        {
-          "date": "2026-03-12",
-          "header": "TJBA",
-          "title": "Expedição de intimação."
         }
       ],
       "partes_adversarias": [
