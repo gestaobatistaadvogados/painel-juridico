@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-30T14:07:35-03:00",
-    "gerado_em_humano": "30/12/2026 14:07",
+    "gerado_em": "2026-12-31T14:12:10-03:00",
+    "gerado_em_humano": "31/12/2026 14:12",
     "slug_url": "painel-municipio-aragoiania-2026-zcwx",
     "departamento": "direito_publico"
   },
@@ -17262,6 +17262,11 @@
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
         {
+          "date": "2026-12-30",
+          "header": "TJGO",
+          "title": "Citação Não Efetivada - (Referente à Mov. Juntada -> Petição (12/11/2026 18:05:58))"
+        },
+        {
           "date": "2026-11-24",
           "header": "TJGO",
           "title": "Citação Expedida - Para DIEGO RODRIGUES DE OLIVEIRA - Código de Rastreamento Correios: YH464332939BR idPendenciaCorreios109287625432015873964742475idPendenciaCorreios"
@@ -17305,11 +17310,6 @@
           "date": "2026-09-22",
           "header": "TJGO",
           "title": "Juntada -> Petição - ENDEREÇO ATUALIZADO CONFINANTE"
-        },
-        {
-          "date": "2026-09-21",
-          "header": "TJGO",
-          "title": "Juntada -> Petição - MANIFESTAÇÃO"
         }
       ],
       "partes_adversarias": [
@@ -18779,6 +18779,11 @@
       "process_date": "2026-11-27",
       "responsible": "CAIO IGOR PUREZA DE FARIA REIS",
       "movements": [
+        {
+          "date": "2026-12-28",
+          "header": "TJGO",
+          "title": "Juntada -> Petição"
+        },
         {
           "date": "2026-12-01",
           "header": "TJGO",
