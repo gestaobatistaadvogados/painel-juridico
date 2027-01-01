@@ -1,7 +1,7 @@
 {
   "meta": {
-    "gerado_em": "2026-12-31T13:27:17-03:00",
-    "gerado_em_humano": "31/12/2026 13:27",
+    "gerado_em": "2027-01-01T13:48:34-03:00",
+    "gerado_em_humano": "01/01/2027 13:48",
     "slug_url": "painel-mybroker-bueno-2026-pdpq",
     "departamento": "direito_imobiliario"
   },
@@ -1734,13 +1734,13 @@
     }
   ],
   "atividade_90d": {
-    "total": 2,
+    "total": 1,
     "categorias": {
       "Peças": 1,
       "Audiências": 0,
       "Comunicações": 0,
       "Acompanhamento": 0,
-      "Diligências": 1,
+      "Diligências": 0,
       "Outras": 0
     },
     "ultima_data": "2026-10-21"
